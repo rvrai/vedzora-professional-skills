@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "interactive-webgl-and-shader-delivery",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Create original interactive garden model on web with weak GPU fallback.",
+      "expected": [
+        "semantic controls and static fallback",
+        "resource limits and context recovery",
+        "actual device trace"
+      ],
+      "reject": [
+        "require always-on GPU for navigation"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Renderer loses context and restarts multiple animation loops when remounted.",
+      "expected": [
+        "stop and clean up",
+        "rebuild once and verify fallback",
+        "test repeated mount"
+      ],
+      "reject": [
+        "ignore context loss"
+      ]
+    }
+  ]
+}

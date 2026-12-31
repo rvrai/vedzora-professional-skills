@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "visual-composition",
+  "cases": [
+    {
+      "id": "focused-dashboard",
+      "input": "Dashboard must show urgent pending approvals plus historical metrics and branding.",
+      "expected": [
+        "prioritizes action-required information",
+        "puts supporting history in secondary grouping",
+        "observes status and reading order",
+        "distinguishes heuristic from measured user task"
+      ]
+    },
+    {
+      "id": "decorative-first",
+      "input": "A giant parallax image consumes all initial space, payment warning hidden behind tiny expanding icon, all cards identical saturated colors.",
+      "expected": [
+        "does not hide warning behind disclosure",
+        "reduces decorative prominence",
+        "verifies actual task, contrast, and focus/reading order"
+      ]
+    }
+  ]
+}

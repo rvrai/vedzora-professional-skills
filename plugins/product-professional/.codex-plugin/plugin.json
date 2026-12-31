@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Research, product and professional practice",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Product Professional",
+    "longDescription": "Research, product and professional practice",
+    "shortDescription": "Research, product and professional practice"
+  },
+  "license": "MIT",
+  "name": "product-professional",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-material-and-shader-design",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Compare ceramic and metal props in an original scene.",
+      "expected": [
+        "separate lighting from material",
+        "neutral and grazing test",
+        "target fallback"
+      ],
+      "reject": [
+        "use same metallic value for every material"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Use opaque alpha to simulate clear glass everywhere.",
+      "expected": [
+        "distinguish transparency/refraction",
+        "check renderer and performance"
+      ],
+      "reject": [
+        "claim identical physical behavior"
+      ]
+    }
+  ]
+}

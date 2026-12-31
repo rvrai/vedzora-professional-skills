@@ -1,0 +1,67 @@
+[
+  {
+    "target": "claude-code",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "codex",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "cursor",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "gemini-cli",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "github-copilot",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "antigravity",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "kiro",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "opencode",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "autohand-code",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "capy",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "vs-code",
+    "selectedCopyAndCollision": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "orca",
+    "providerOnlyRefused": "pass",
+    "nativeClientInvocation": "Not Run"
+  },
+  {
+    "target": "t3-code",
+    "providerOnlyRefused": "pass",
+    "nativeClientInvocation": "Not Run"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-character-rigging",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Rig a toy robot for wave and walk.",
+      "expected": [
+        "joint map and range",
+        "rigid surface preservation",
+        "pose/export tests"
+      ],
+      "reject": [
+        "auto weights as final proof"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Rig fails shoulder extreme but only bind-pose checked.",
+      "expected": [
+        "test joint ranges",
+        "fix deformation and retest"
+      ],
+      "reject": [
+        "declare ready from rest pose"
+      ]
+    }
+  ]
+}

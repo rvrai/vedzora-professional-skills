@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Agent, AI and data specialist workflows",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Agent Data",
+    "longDescription": "Agent, AI and data specialist workflows",
+    "shortDescription": "Agent, AI and data specialist workflows"
+  },
+  "license": "MIT",
+  "name": "agent-data",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

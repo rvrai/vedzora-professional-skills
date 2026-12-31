@@ -1,0 +1,31 @@
+﻿screenshot_label,verified_url,identity_status,proposed_capability
+Karpathy Skills,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Anthropic Skills,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Claude Mem,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Agent Reach,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Agent Skills,https://github.com/agentskills/agentskills,"verified named repo metadata, specification not a skill catalogue",portable skill schema and validation
+Graphify,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Ponytail,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Everything Claude Code,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Matt Pocock Skills,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Superpowers,https://github.com/obra/superpowers,verified matching repo metadata; screenshot association not independently proven,software workflow and testing framework
+Craft Anything,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Diagram Design,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Open Montage,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Hyper Frames,https://github.com/heygen-com/hyperframes,verified matching repo metadata; video editor/tool not one skill; screenshot association not independently proven,HTML/video composition workflow
+Archify,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Impeccable,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Taste Skill,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Stageshow,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Hallmark,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+I Have ADHD,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Get Done,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Last 30 Days,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+AI Job Search,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Prompt Master,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Humanizer,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Marketing Skills,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Headroom,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Career Ops,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Understand Anything,,identity not independently verified; ambiguous,hold identity verification; no invented repo or mechanism
+Claude SEO,https://github.com/AgriciDaniel/claude-seo,owner exact repo and metadata verified,SEO capability families; inspect separately

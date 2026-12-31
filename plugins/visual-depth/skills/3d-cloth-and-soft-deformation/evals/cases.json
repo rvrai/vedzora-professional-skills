@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-cloth-and-soft-deformation",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Animate original pinned fabric banner.",
+      "expected": [
+        "mesh and pinning",
+        "collision/fold tests",
+        "cache exact frame range"
+      ],
+      "reject": [
+        "ignore initial penetration"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Cloth appears correct in frame 0 but clips animated prop near end.",
+      "expected": [
+        "inspect extreme frames",
+        "fix collision and rebake"
+      ],
+      "reject": [
+        "approve on still frame"
+      ]
+    }
+  ]
+}

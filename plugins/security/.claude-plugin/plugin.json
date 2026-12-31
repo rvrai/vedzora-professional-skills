@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Defensive and secure software engineering",
+  "license": "MIT",
+  "name": "security",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

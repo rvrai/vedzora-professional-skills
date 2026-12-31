@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "skill": "form-and-content-design",
+  "cases": [
+    {
+      "id": "booking-correction",
+      "input": "Email and preferred date booking form, duplicate submit, timeout, validation errors.",
+      "expected": [
+        "visible labels and precise error",
+        "server authoritative result",
+        "safe retry reconciliation",
+        "preserves permitted input",
+        "screen-reader/keyboard correction check"
+      ]
+    },
+    {
+      "id": "checkbox-theater",
+      "input": "Force broad 'I read' acknowledgment without policy, hide booking cost and only mark errors red.",
+      "expected": [
+        "removes gratuitous acknowledgment not required",
+        "preserves informed consent/actual required policy",
+        "shows material cost and text error cues",
+        "does not claim compliance"
+      ]
+    }
+  ]
+}

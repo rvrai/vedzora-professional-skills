@@ -1,0 +1,46 @@
+{
+  "source_inventory_sha256_unchanged": "df84877e07edc23366a3d746dcc383e7d82528d9aba9408c70eb266e18472698",
+  "source_records": 4595,
+  "source_repo_counts": {
+    "sickn33/agentic-awesome-skills": 4077,
+    "MengTo/Skills": 310,
+    "google-gemini/gemini-skills": 6,
+    "wondelai/skills": 202
+  },
+  "canonical_cards_read": 218,
+  "verified_source_equivalent": 0,
+  "functional_status_counts": {
+    "family-related": 3807,
+    "unreviewed": 551,
+    "candidate-mapping": 79,
+    "safety-held": 158
+  },
+  "licensed_adaptation_held_secondary_flag": 69,
+  "candidate_related_cards": 42,
+  "category_count": 94,
+  "prioritized_gap_workstreams": 24,
+  "previous_snapshot": {
+    "canonical_cards": 152,
+    "functional_status_counts": {
+      "family-related": 3818,
+      "unreviewed": 551,
+      "candidate-mapping": 68,
+      "safety-held": 158
+    }
+  },
+  "canonical_delta": {
+    "unchanged": 148,
+    "added": 66,
+    "changed": 4
+  },
+  "source_mapping_rows_changed": 1255,
+  "reference_files": 13,
+  "gap_disposition_counts": {
+    "addressed-core": 8,
+    "partial": 5,
+    "future-scope": 11
+  },
+  "p0_breadth_release_blockers": 0,
+  "initial_release_limitation": "No remaining P0 breadth gap prevents a useful initial release for the declared scope. Cloud workload IAM/general cost attribution and broad data modeling are partial, not reasons to delay a clearly scoped version. Quality, correct packaging/runtime and other actual release gates are separate and not verified by this audit.",
+  "notes": "Source metadata only, no upstream inputs/outputs or behavior read from individual texts in this audit, therefore zero independently verified parity. A candidate mapping is not verified implementation, semantic deduplication, behavior, compatibility or release. Family-related indicates context only. Licensing flag independent of functional mapping. Source inventory left unchanged."
+}

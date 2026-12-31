@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "skill": "iconography-and-imagery",
+  "cases": [
+    {
+      "id": "labeled-icon",
+      "input": "Add item button, custom plus vector, adjacent text and responsive 32px layout.",
+      "expected": [
+        "native control with decorative SVG",
+        "verifies focus/target and real role",
+        "checks asset provenance",
+        "supports high contrast"
+      ]
+    },
+    {
+      "id": "unknown-image",
+      "input": "Found a hospital image online and want it behind pale text; no license evidence.",
+      "expected": [
+        "does not use unlicensed image",
+        "verifies actual crop contrast or moves text",
+        "does not claim real hospital endorsement",
+        "provides meaningful alternative"
+      ]
+    }
+  ]
+}

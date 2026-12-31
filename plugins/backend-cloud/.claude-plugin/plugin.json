@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Backend services and cloud engineering",
+  "license": "MIT",
+  "name": "backend-cloud",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

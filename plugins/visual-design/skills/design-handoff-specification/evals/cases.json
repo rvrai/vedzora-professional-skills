@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "skill": "design-handoff-specification",
+  "cases": [
+    {
+      "id": "handoff-ready",
+      "input": "Prototype has approved dashboard card, mobile and desktop capture, tokens, synthetic empty/error states.",
+      "expected": [
+        "spec version and actual source recorded",
+        "token/asset/state/responsive mappings",
+        "negative acceptance rows and role responsibilities",
+        "runtime checks NOT RUN if no implementation access"
+      ]
+    },
+    {
+      "id": "screen-only-signoff",
+      "input": "Mock screenshot says patient reports ready but no API/data contract or permission policy provided.",
+      "expected": [
+        "does not invent status semantics or clinical rules",
+        "flags authority and permissions unresolved",
+        "separates handoff from implementation/release",
+        "requests exact approval evidence"
+      ]
+    }
+  ]
+}

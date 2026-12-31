@@ -1,0 +1,1912 @@
+[
+  {
+    "file": "skills/color-science-and-palette/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "e286731d94a9ce5d575a926dad7a4b3fc8f9085d6350ef62035e41f030c5493a"
+  },
+  {
+    "file": "skills/color-science-and-palette/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "19e1677eac67e6cad802e4b307f2a73eaeb30c18b79b5ad12f8d2c9db8ea40fb"
+  },
+  {
+    "file": "skills/component-state-design/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "aa66340470236ad9fdbd0eb5cbb33d5f0f384bfa8dbf97cdc361e35f1c8dc34a"
+  },
+  {
+    "file": "skills/component-state-design/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "8df002242376a3dac71b088cc0780f50be0b8f29fa53ed55477b2b1bb1952228"
+  },
+  {
+    "file": "skills/data-visualization-design/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "adcd8b1215734b097e3c2ab20f87b657b4dfae19cb38c56c8953e6b1e6b87bd2"
+  },
+  {
+    "file": "skills/data-visualization-design/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "5431a31824a6b132b7911fcd90c71f5246ebc502c366aa37d7f49c71aa949716"
+  },
+  {
+    "file": "skills/design-handoff-specification/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "11576cdfd862485c381094f846e002e8e45cd31b80a5e519abb40642134070aa"
+  },
+  {
+    "file": "skills/design-handoff-specification/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "c68fc493b4ff2d7e1cde57052a9c7b34383860b43148f075bf4282a135a24b49"
+  },
+  {
+    "file": "skills/design-token-engineering/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "8ecf4ea59f24ddfefc303834972d2afcb31dcf121b959cc84e735d936eb0a689"
+  },
+  {
+    "file": "skills/design-token-engineering/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "d5576ecf3ec55239c740887bdf16ff87a73a18a6171ba108b8cdc5392738fb2c"
+  },
+  {
+    "file": "skills/form-and-content-design/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "c7d8880c49619378da1f4e7b4fcb0e3489bd57b9f39195b80b1b51e5860c8386"
+  },
+  {
+    "file": "skills/form-and-content-design/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "3ed4cf00df2813fdc6d8ca100c538ad1a1872ad94c5acdbdb1d68585f336c3e5"
+  },
+  {
+    "file": "skills/iconography-and-imagery/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "a53b4a1ae0fec70f68c77be5c79908c1a687a08722e72d9379458b9b5ec0dbe9"
+  },
+  {
+    "file": "skills/iconography-and-imagery/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "2ca12c0d027aef8b76b0f009a4b4730c3fcbca83f195b2a21046ae44c60531ca"
+  },
+  {
+    "file": "skills/interaction-motion-design/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "eb188a46b6aaa4e5a8b376d3daeda44d998b3f7786f2a08c88b568d7f81afbe0"
+  },
+  {
+    "file": "skills/interaction-motion-design/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "35396cd3f0260cc0abd57a4490c5f6ab1f6b3ba8671b0dec1de6ceb34b881c58"
+  },
+  {
+    "file": "skills/interaction-motion-design/references/fluid-shapes-and-morphing.md",
+    "bundle": "visual-design",
+    "sha256": "ab8f4922aff222fdd3afbd5da83a8fbcad55a0e20644ea7fd14e681ac8010272"
+  },
+  {
+    "file": "skills/interaction-motion-design/references/pointer-magnetic-and-tilt-effects.md",
+    "bundle": "visual-design",
+    "sha256": "14f92ae68977b97978f812869644d91298dda712cf43d8381dd1c99769a28fc1"
+  },
+  {
+    "file": "skills/interaction-motion-design/references/route-and-section-transitions.md",
+    "bundle": "visual-design",
+    "sha256": "3ca0d1d930a14c21c6c30dc8fcafdc5b9326b79d8c53b321f7890e71a167e2dd"
+  },
+  {
+    "file": "skills/interaction-motion-design/references/async-state-and-confirmation-transitions.md",
+    "bundle": "visual-design",
+    "sha256": "9c10b6a4fe4d9d5087c359b5e1d0cbf46b929d74d78a504120baa173122ca2b0"
+  },
+  {
+    "file": "skills/interaction-motion-design/references/scroll-and-parallax-scenes.md",
+    "bundle": "visual-design",
+    "sha256": "f37f2b01dc36923455f9805c85f7d70e3b5417dd0a8277d1f81ab4d7671ae089"
+  },
+  {
+    "file": "skills/landing-page-critique/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "e69a99e2dae7d1ef760ac95888c9ffba51934a961fafbfef95dd0bfeea670c15"
+  },
+  {
+    "file": "skills/landing-page-critique/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "ec1b682f6bfe5c563102748b7233b9b64f4eba6ea2463d93c0a68cc711f461fc"
+  },
+  {
+    "file": "skills/navigation-and-component-patterns/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "4e1ea30da48f5a9fbb0aecefd12b9f758387372d5549a28a0078454d66f1b3bf"
+  },
+  {
+    "file": "skills/navigation-and-component-patterns/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "83e4ce9153037eb74adcbbbcc3f1c75c606c7467f6ae1a63e45fabb8341b5591"
+  },
+  {
+    "file": "skills/navigation-and-component-patterns/references/animated-tabs-and-menu-affordances.md",
+    "bundle": "visual-design",
+    "sha256": "fa092ecb12bf1ba01492b27db40d48b15e0bf36895ec714c051264522a5d2287"
+  },
+  {
+    "file": "skills/spacing-grid-and-density/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "a4867856bacff3522eda8e803d122cb764af3d2643870f27ca4a69972b1aa9e2"
+  },
+  {
+    "file": "skills/spacing-grid-and-density/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "4289919b50fcb2a0c1bdfc2f8439174a67553eebc5cc4cd2e29af5e69eebbb55"
+  },
+  {
+    "file": "skills/typography-and-type-scale/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "1e31b140fe98e9051c43e37eb3c2bc18b3fc1ad3be6c414111ac0d1a6a158459"
+  },
+  {
+    "file": "skills/typography-and-type-scale/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "a325be7f0dab2e66fd1c1a5f5768ceb69c1b083f81b55e4646f96d61557274d0"
+  },
+  {
+    "file": "skills/typography-and-type-scale/references/advanced-type-treatments.md",
+    "bundle": "visual-design",
+    "sha256": "4eb45667c80b05cd8a5076367db82a3fa56d3a0ca0cfb640ed7b6cedb712f11b"
+  },
+  {
+    "file": "skills/visual-composition/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "c9afaa371a24b7f849c4224025832221f78498cf55df6aa5fd1a5f8a4118484a"
+  },
+  {
+    "file": "skills/visual-composition/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "716abd5a1c66b239515f5d00059e2355b9bb479f3c30e92f56031bcf7c9380de"
+  },
+  {
+    "file": "skills/visual-qa-and-critique/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "57c312a9b9f5c92bf82333a49625d899848094b3d992a0412604c4c57af49755"
+  },
+  {
+    "file": "skills/visual-qa-and-critique/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "a3d9b33582159a203814c3590bab0b36c0d61166de78e6fd712707fe3557a017"
+  },
+  {
+    "file": "skills/visual-style-selection/SKILL.md",
+    "bundle": "visual-design",
+    "sha256": "641ff6f8735a6b3950aa672b119b21ad3b48b9e09f27694df1a6032b2b5c4f4b"
+  },
+  {
+    "file": "skills/visual-style-selection/evals/cases.json",
+    "bundle": "visual-design",
+    "sha256": "3feef88de50317b136171ef858ae97197c0c9002fec2a63dc8a582784a2b1aba"
+  },
+  {
+    "file": "skills/visual-style-selection/references/glass-materials-and-contrast.md",
+    "bundle": "visual-design",
+    "sha256": "b8b835cdccfab881d0ffc64888a1350e45197fa96e4a5e0442fbb46e818b0863"
+  },
+  {
+    "file": "skills/accessible-interaction/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "dda1ce677dfd696e6ca673b50eb6cbec516e5892e9382793aeb77545c120d5e3"
+  },
+  {
+    "file": "skills/accessible-interaction/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "fa6f6ec3c9d5e30e21b212fe67f83156790287385e1b1f22bc253e4d8d434581"
+  },
+  {
+    "file": "skills/accessible-interaction/references/ux-foundations.md",
+    "bundle": "design-engineering",
+    "sha256": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
+  },
+  {
+    "file": "skills/api-contract-design/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "96100d253e7328c89d8765e33955d0dd074467ab0e5e0f1d48d8c6fbdfcdeb89"
+  },
+  {
+    "file": "skills/api-contract-design/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "e14e6d794ec92caaf61034c032709bd0051f29edd88ffe5477e8404d3b4aedbf"
+  },
+  {
+    "file": "skills/browser-journey-testing/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "06cc7164f1b903bc5951f8f711784ed9e3658b030e0050ff091f8798487e101c"
+  },
+  {
+    "file": "skills/browser-journey-testing/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "0ac86e6053ffccc748af6a0d24d3d92014ceeb4d0d6e01cbc320cc6c570b30bf"
+  },
+  {
+    "file": "skills/code-review/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "775f327ecf5bd1b471cb6146ce257f47a69ff5b6119da10dc4185577077e0fad"
+  },
+  {
+    "file": "skills/code-review/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "6dead27facad5f4e44b97ec05f564f5cdf9dd40d8796622085c3498ca728fd49"
+  },
+  {
+    "file": "skills/concurrency-safety/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "8cd1adf76447ef63171282d82b1fd1f246b7968dac9969742ef8e3d0ed4e016b"
+  },
+  {
+    "file": "skills/concurrency-safety/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "5361478c877d4069e10460128934fcb34622e0c5cb7e0fb731ca6a3f625d2bae"
+  },
+  {
+    "file": "skills/dependency-boundary-review/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "2035d04d3b965dd77e1e1e238f7fdff9905b406729e40216b47f3a4a0083f503"
+  },
+  {
+    "file": "skills/dependency-boundary-review/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "668fb184c8a3e006e7a1ecdccc177a91f6423bdd42a8923b173898e4caa655a1"
+  },
+  {
+    "file": "skills/design-to-code/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "6a2a66042cd57e0f7e3262e5cc702def056badde5d262a214b7cd45594ff015e"
+  },
+  {
+    "file": "skills/design-to-code/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "03d3503f5cd7075f8f77ab6dba39cbaafb3269cbbc99f3b4ca935464bd8a5356"
+  },
+  {
+    "file": "skills/design-to-code/references/ux-foundations.md",
+    "bundle": "design-engineering",
+    "sha256": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
+  },
+  {
+    "file": "skills/responsive-layout/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "0dd61e21e6b1cbadeab65f5e717c3884fac52e50c9c5ca9fb88b1197870f3ca5"
+  },
+  {
+    "file": "skills/responsive-layout/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "d5be64c973a328ce64428773d3f701baa62734427cc127c5710486e1eea3b615"
+  },
+  {
+    "file": "skills/responsive-layout/references/ux-foundations.md",
+    "bundle": "design-engineering",
+    "sha256": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
+  },
+  {
+    "file": "skills/software-architecture/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "0945ccf51a53f580d7466cd68014832900e3d35ab77b5e6585d4aa8121e54e39"
+  },
+  {
+    "file": "skills/software-architecture/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "08aefa578af62a5cfd4002c66a85532c54d7a05bbac17469fff0a20674d7c486"
+  },
+  {
+    "file": "skills/state-machine-design/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "cfa1d264c9fb302aece7fd32bc55d42add83cef7458610051ed086f21c407e4b"
+  },
+  {
+    "file": "skills/state-machine-design/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "9aa6596aa6ccccfd71ae2dc38e981dc49519cfea9d4d851b4b7ae752137d4550"
+  },
+  {
+    "file": "skills/ui-system-design/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "a01802710770341aab6b229a9c7c1892d5f6e674960e0e9a57dcd519438a634b"
+  },
+  {
+    "file": "skills/ui-system-design/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "2ba1cc3008cb25d8f780861ec3e58f0cd25c5891fae5646162b33edf7b067c5e"
+  },
+  {
+    "file": "skills/ui-system-design/references/ux-foundations.md",
+    "bundle": "design-engineering",
+    "sha256": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
+  },
+  {
+    "file": "skills/usability-review/SKILL.md",
+    "bundle": "design-engineering",
+    "sha256": "820fb33763be27399ba03ba271cf629d8ed81e6185841c62ea96274811e19176"
+  },
+  {
+    "file": "skills/usability-review/evals/cases.md",
+    "bundle": "design-engineering",
+    "sha256": "4bd877b0e3d8dbbb5d318e82d7393584b67931d323a5ad07be7a91bd57c8c11f"
+  },
+  {
+    "file": "skills/usability-review/references/ux-foundations.md",
+    "bundle": "design-engineering",
+    "sha256": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
+  },
+  {
+    "file": "skills/atomic-ui-components/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "eb1a7d2edf7a5ab01a8d264a74ee74c55c71f05817856232fb3a6b092e7a1eb5"
+  },
+  {
+    "file": "skills/clean-code-refactoring/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "3f4f172cc2660ecd4d2e49d102f3ab6e2e0d1ac550df4f1b8ca217d9f8d3de3d"
+  },
+  {
+    "file": "skills/dependency-injection/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "621fa5660e72eb1c5418ec0aef5091dd1da6d07066a6a7ec658a7d9fd9ae313c"
+  },
+  {
+    "file": "skills/functional-collections-and-higher-order-functions/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "e416d9bea9e2ecb2bf46155784db9a4c13449505528c23dbae3a964d44b21dcf"
+  },
+  {
+    "file": "skills/kotlin-extension-functions/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "39828935a2af028eebe6f18b2cb148e05cbf309cf30ad154230c801802967dc2"
+  },
+  {
+    "file": "skills/language-idiom-review/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "2e50b436fd5094eddc41ff2b9fbaa5c8707eb56f2e5ffbce7bb5b3f13f693194"
+  },
+  {
+    "file": "skills/release-readiness/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "c105da8d5249ed771826a79b70312911f3248977bb3dfee266c0a83b454fc17e"
+  },
+  {
+    "file": "skills/reusable-api-components/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "d8d54806426ac16cbda4b1254744cd413b245922364119addb681f7d80e70b87"
+  },
+  {
+    "file": "skills/safe-legacy-refactoring/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "892d6e3ff38a6be3d1c162da903cdfc5a3ea3b002ace89a5cd186f99c3929e2a"
+  },
+  {
+    "file": "skills/solid-and-composition/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "d3d1fa930d2457c113cf9de4ffc8d23344a633594d4740a0aebd0a2193faf02a"
+  },
+  {
+    "file": "skills/state-and-side-effect-management/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "00e5c987c4c9206a54e4348d301d53f5045de6a88046d80ece89178d72feb81b"
+  },
+  {
+    "file": "skills/unit-boundary-testing/SKILL.md",
+    "bundle": "code-craft",
+    "sha256": "2aa0515f05fe0d24ff3a50a204d3be900be57e4e311c82cfd6d59f8b04fdc4e6"
+  },
+  {
+    "file": "skills/api-authentication/SKILL.md",
+    "bundle": "security",
+    "sha256": "9566a814337682db84e1596d1e4c22bc1ac698135c1c430ffc1e6bbddb189bd1"
+  },
+  {
+    "file": "skills/api-authentication/evals/cases.md",
+    "bundle": "security",
+    "sha256": "a5cbc2cf33c4e6ce69b0cad2e4bf4f20383c9f9ad74b5ac0e30fb70ee67d0599"
+  },
+  {
+    "file": "skills/audit-event-integrity/SKILL.md",
+    "bundle": "security",
+    "sha256": "bb79d09b3cf6c07fb1a792e3e1f12eec7b448502501ec5fba00c00f250cc8eca"
+  },
+  {
+    "file": "skills/audit-event-integrity/evals/cases.md",
+    "bundle": "security",
+    "sha256": "e89126918226bb1ea445f7cd857aeff0c6c759e01ff574bc85aef585f43e8508"
+  },
+  {
+    "file": "skills/dependency-provenance/SKILL.md",
+    "bundle": "security",
+    "sha256": "c8d880bef9060092e674e34a80ce10a088d9e3b4da7c25822500c57b37261bcb"
+  },
+  {
+    "file": "skills/dependency-provenance/evals/cases.md",
+    "bundle": "security",
+    "sha256": "46a403b9c9bcb375b45c1bd95aadc1469dfffa2f72f3772566b7a8e6dcc0a2d2"
+  },
+  {
+    "file": "skills/input-and-query-safety/SKILL.md",
+    "bundle": "security",
+    "sha256": "baa0fee3d7882998ec93a8c2ad91a01a97bedbf9f46486f2bbb2c65930404413"
+  },
+  {
+    "file": "skills/input-and-query-safety/evals/cases.md",
+    "bundle": "security",
+    "sha256": "e9b26f147c8613681c911f0691ffcb8fb235c2d5345547b1ff54a55c1809e530"
+  },
+  {
+    "file": "skills/privacy-data-flow/SKILL.md",
+    "bundle": "security",
+    "sha256": "ef36c9100ab8468a7d663c568404b2105322345ddea82c7844eca7123e34b56a"
+  },
+  {
+    "file": "skills/privacy-data-flow/evals/cases.md",
+    "bundle": "security",
+    "sha256": "1afc85bb6cfc657013082a7e4a37509526e41d65dc3e78e4aa72443ac8de8389"
+  },
+  {
+    "file": "skills/private-object-storage/SKILL.md",
+    "bundle": "security",
+    "sha256": "7ddb1ced26c3cd57d6fc06f79f13222aa708b099ab847f47978350d077680aa0"
+  },
+  {
+    "file": "skills/private-object-storage/evals/cases.md",
+    "bundle": "security",
+    "sha256": "27f9df94fb8516f8280a5f6c65a5277152afcb1e59a1feec9ee3b08afe6c2bda"
+  },
+  {
+    "file": "skills/rate-limit-and-abuse/SKILL.md",
+    "bundle": "security",
+    "sha256": "a9923f231ca5ff4464b4760a659333108ab1a2d5426f6ba227568ec5374eb555"
+  },
+  {
+    "file": "skills/rate-limit-and-abuse/evals/cases.md",
+    "bundle": "security",
+    "sha256": "822350e270d16b9d35b9b9589256f0ea6d25fc0e4416c8122b7b35b5e22aaa52"
+  },
+  {
+    "file": "skills/secure-config-audit/SKILL.md",
+    "bundle": "security",
+    "sha256": "eb1b48d1833198898afe252ee167ef35c28f6b645f3d478c5ea2652cd66023e5"
+  },
+  {
+    "file": "skills/secure-config-audit/evals/cases.md",
+    "bundle": "security",
+    "sha256": "aa250e71075fa1b6e3b6681ec03ee10b8ec9ebb911f15be09740c91165805dda"
+  },
+  {
+    "file": "skills/secure-file-uploads/SKILL.md",
+    "bundle": "security",
+    "sha256": "941756740ee2ecd8e4a5ac6a439c889c8d9e0fc92fda09f1cbcadd5f67029594"
+  },
+  {
+    "file": "skills/secure-file-uploads/evals/cases.md",
+    "bundle": "security",
+    "sha256": "2a599ea669419c6300822d9fbcdbc0e85ae8de3eba1f987cb3405f265ae0669c"
+  },
+  {
+    "file": "skills/security-review/SKILL.md",
+    "bundle": "security",
+    "sha256": "b6f8e809eaacee32882777d46bb69c9383e2bb36a8936bb019d7a2214d82ea9e"
+  },
+  {
+    "file": "skills/security-review/evals/cases.md",
+    "bundle": "security",
+    "sha256": "3060d18bc11d1009311b8e6c6933087f98524d3aeca941e48c90f1cce564f374"
+  },
+  {
+    "file": "skills/tenant-authorization/SKILL.md",
+    "bundle": "security",
+    "sha256": "69456a432639d27745e9a073bccc9dad84c6455d22b005ac4220937efa4f8629"
+  },
+  {
+    "file": "skills/tenant-authorization/evals/cases.md",
+    "bundle": "security",
+    "sha256": "0ae0ed414d08e3cb655d5c7a028cf9d9e5186d477c8e775bd71c8322aa707fbf"
+  },
+  {
+    "file": "skills/webhook-verification/SKILL.md",
+    "bundle": "security",
+    "sha256": "3ad2bd03704fa9f9fb99aa2b7027f8eeb2a332a0cb0bf1f4d73ea429dea72c52"
+  },
+  {
+    "file": "skills/webhook-verification/evals/cases.md",
+    "bundle": "security",
+    "sha256": "72bf0d8f607f8119ec29a3b9181c834bb94072b081d179e57405b03dd1d76ca5"
+  },
+  {
+    "file": "skills/backlog-prioritization/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "55073d3d815ec2c9b454babac218b215d93c8154842a20fd8f7117a4e2fcca25"
+  },
+  {
+    "file": "skills/career-research/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "7fc4689becd33528b10a0d5b4d2f18d785a06ace3cb48b6c4da697514d1afabc"
+  },
+  {
+    "file": "skills/evidence-based-research/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "7ee45ed7586fa301bd3c52e57beba7c89345e184d02e779eb52aa65be32645bc"
+  },
+  {
+    "file": "skills/experiment-design/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "08a614dd73d4a36b1e4eaa3dba78192bd0c7f5288206af8f970a73689f7283cd"
+  },
+  {
+    "file": "skills/organic-marketing-plan/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "dcd71cdc3b0b1d8ba669d69b1d908f606614a54d9e3f7612927cbd1fac00d267"
+  },
+  {
+    "file": "skills/product-analytics/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "26edb3c6501cf5306f9d30111ad010a190e63a128074747b8ce5a70689fd60b4"
+  },
+  {
+    "file": "skills/product-discovery/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "28cf756a2aab9e805c2355e1a8559a744e8cd559b3b4aa744209ee2c51c22301"
+  },
+  {
+    "file": "skills/professional-email-drafting/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "dce67031d7c8059cdceef42d2371ddf4539816d7213c7872ed099456df29be14"
+  },
+  {
+    "file": "skills/project-risk-review/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "4e0636288610c07538958070b1c601bd0a19f9574289f3403d931c0712ec6f7e"
+  },
+  {
+    "file": "skills/requirements-acceptance/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "df5751d1112b9cb0005f1d6f329c78b7cf11506a7f74baae530718bb9a592406"
+  },
+  {
+    "file": "skills/resume-evidence-review/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "b77f94fd691702fee000408c6e289bc1f3d89681287c1eab4214a900dd72e8c4"
+  },
+  {
+    "file": "skills/technical-documentation/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "c2ba5e18ada6b5d3d032f4c8666ff6c4512dfd6cd1f018973dc30d652ec08a86"
+  },
+  {
+    "file": "skills/technical-seo-audit/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "aaba2f44f66d3b1a12220cbe4dad78f11ba273c5cd4d3f1d1b92101a46585d55"
+  },
+  {
+    "file": "skills/ux-journey-mapping/SKILL.md",
+    "bundle": "product-professional",
+    "sha256": "9531f36cb9d0a64634908c43e2d4d3f127c8d17c3745feac6698668cd7d002ae"
+  },
+  {
+    "file": "skills/android-build-variants-signing/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "1bf79a4100625e420f102f1ffca2d0121d81f561b345c41895704d9753cc305c"
+  },
+  {
+    "file": "skills/android-lifecycle-restoration/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "592e245b0a57651e9abcd315a45550feb0c413cc174e87d3451464776041e66c"
+  },
+  {
+    "file": "skills/android-performance-profiling/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "eb4056767bae471790bb5badf95c23dcdb0e3f94b20872cf8b38e1e76df61175"
+  },
+  {
+    "file": "skills/android-view-list-binding/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "770a6795c1f710f21248734c0e3acc10aab5606e11058a19896a72e7dbed5146"
+  },
+  {
+    "file": "skills/ci-workflow-verification/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "edc6b8ccfa81d932e9b15d82d95acfe278807864f0ca60dbff71e15495e960ee"
+  },
+  {
+    "file": "skills/compose-render-performance/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "1a718ad985283c6f4f0b8f5455d1acedf821813d837f2af504b032824b7ebffb"
+  },
+  {
+    "file": "skills/container-image-build/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "7e156aff05c5ac8ce0101a3f3ce0e6c5ff7e68075ec343d8991432bbb9160d99"
+  },
+  {
+    "file": "skills/csv-ingestion-validation/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "01185edc8b71421dfef8df44050e0fd585ce2b6cf57155ff3c1a71f067d87aaf"
+  },
+  {
+    "file": "skills/git-regression-bisect/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "5b689bad1f54ff62e4c9a52c2ea897b99821289b30e772482fd35fe74bed9f40"
+  },
+  {
+    "file": "skills/git-safe-revert/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "f191fea21bb288a80e7afe28eaeef19708d45ecd97c67b6850afc9b452827dc4"
+  },
+  {
+    "file": "skills/http-cache-revalidation/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "cdb3cd6827e9b14fb81915bbbaa2ac4eb91211ff1334a9a360a1e553a85e5b29"
+  },
+  {
+    "file": "skills/incident-triage-and-recovery/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "d6c78c964cd886b3ad7df0ebec6cfd63ce1711d97c1d8a4ea2c60224d90c1fe9"
+  },
+  {
+    "file": "skills/ios-archive-distribution/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "0be9fe74c2681d658a493bcede1d1272d65df9c7f98dadec0d44172841117664"
+  },
+  {
+    "file": "skills/kotlin-multiplatform-boundaries/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "e067daf698a267d4937468e51838f8b51653df879c7b43349d17ce8e3a5eb0b2"
+  },
+  {
+    "file": "skills/kubernetes-rollout-validation/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "7bee968097c319813a9af365a0c2658938ece75d575152afd1a04a7428139043"
+  },
+  {
+    "file": "skills/node-event-loop-performance/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "d85bbbfad490d100f42c891a5d9de33ecf9619f28f9e3c1e96fc7a947af81042"
+  },
+  {
+    "file": "skills/observability-signal-design/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "f4aac0eaeecb0b74bc8966a7ce3fe16fa38f75553f6a9b9a49a4a5ac508b8e2c"
+  },
+  {
+    "file": "skills/playwright-test-fixture-isolation/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "7036e74e3910f83568ae1da62b3b9d8e64e456b8b4f7a946a666409c762ca220"
+  },
+  {
+    "file": "skills/postgres-online-schema-change/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "53b5178f5ee63ed5f3e404f1679de73f202084e720f4667509e3ff0ef89cbe60"
+  },
+  {
+    "file": "skills/postgres-query-plan-analysis/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "f3078c3b0593e632eb1a085571c0c2b29c4ff25527efa90b32ad13ed6c0ed834"
+  },
+  {
+    "file": "skills/react-hydration-diagnostics/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "a2eb013cb2ac77142152083a5fe09bb1f1de1934e4fe633fec2c87a47ea61f1c"
+  },
+  {
+    "file": "skills/react-native-native-bridge/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "a4e909004b4c4ff6f18c5439817e90cacdf7508e782c2ac0007d54b8d7e20aac"
+  },
+  {
+    "file": "skills/room-database-migration/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "94c88c0523cbb85d43fd8568a2c772262e078431efcca659c9e88d491b9b1593"
+  },
+  {
+    "file": "skills/swiftui-model-lifecycle/SKILL.md",
+    "bundle": "platform-engineering",
+    "sha256": "12e6cdb984f7305c2e4a9aeadaf63266e82f9d0c920838c793590c6ce7985668"
+  },
+  {
+    "file": "skills/agent-behavior-evaluation/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "628d5fffbd92e23e8ac1bb38ba7d80d1203167ed47e0163bc287a27046472732"
+  },
+  {
+    "file": "skills/agent-behavior-evaluation/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "0a0a43a05fdd90e35e63a00679e50cf5ca96b4ae3da8f4f44f6cb289f8b9e1db"
+  },
+  {
+    "file": "skills/agent-memory-lifecycle/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "731f6b540246165b1e6db3da69e9e7e1a7d6d95b66335202b42741ed47c88059"
+  },
+  {
+    "file": "skills/agent-memory-lifecycle/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "370a378cb0a9443431b1d82a94240e406f9cdc190b66550913cc0514e43f7cd4"
+  },
+  {
+    "file": "skills/agent-skill-authoring/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "91ec79608c0330528ba12b59455412ff334bb6792784e1a702275ffacbf66ad6"
+  },
+  {
+    "file": "skills/agent-skill-authoring/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "0d27e31d845d93b0fd48b911d52ad7ed9f918316dcde9930d96760ce179963a4"
+  },
+  {
+    "file": "skills/agent-workflow-orchestration/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "ebf5e8d03e3a96bef7fa97daa022f483d87193dabc9d2066596ad58e71611500"
+  },
+  {
+    "file": "skills/agent-workflow-orchestration/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "0e2b338b6e970a0db212553496fc177becd42073646ff537283629b43cf8f55a"
+  },
+  {
+    "file": "skills/ai-model-selection-and-routing/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "8d24fc08d751d4ec840ec3ce31e42b310f71a57cbfcbbc8eb5013defecfd7cae"
+  },
+  {
+    "file": "skills/ai-model-selection-and-routing/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "be2fdad196de3de9fd626c20fdb0908d868c84d1ec2658b9dae35b1ba36b9263"
+  },
+  {
+    "file": "skills/analytical-metric-validation/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "8b7ffabd675658d5a26b59406c271d4e0949ece9d550c459c6857650f818c836"
+  },
+  {
+    "file": "skills/analytical-metric-validation/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "6613f62a0f7301c1bff8957a07c434d2eaa21a89df000e1f38d497225f43a99a"
+  },
+  {
+    "file": "skills/browser-automation-boundaries/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "f132d94a0451f6078e358bdd2d16dc975b78d8deaef91eb46960a03ffa40cddc"
+  },
+  {
+    "file": "skills/browser-automation-boundaries/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "cd53a431671e9023f75e0dae635c6833c2f861f54d717e109b1723ac8167bcf5"
+  },
+  {
+    "file": "skills/data-lineage-and-provenance/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "470759e232cd9fb55ec8ff93a9618e645eed60a5f1bafceca373ed96c958f303"
+  },
+  {
+    "file": "skills/data-lineage-and-provenance/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "cbea0e87fd487fceffbb55f442f7bcbd34a976a1cf78ee9f8c0ef3bea8256a9f"
+  },
+  {
+    "file": "skills/data-pipeline-idempotency/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "76d88aea884885b086718deeeee035f53254457b762e6a07212e4033c2a42a28"
+  },
+  {
+    "file": "skills/data-pipeline-idempotency/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "d0be06c9b4b0c79696f327f55706b26390d2e69abfbc95e6d3815cbb537c89b3"
+  },
+  {
+    "file": "skills/data-quality-contract/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "2dedb2980eddf9692fbd6a975a5ee43fd767aca3c8bdb507857907b101af33bd"
+  },
+  {
+    "file": "skills/data-quality-contract/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "90b77809adcfc3b1332f4beb6e4441640b36395513a00a14eff0bfb4a1bb1209"
+  },
+  {
+    "file": "skills/llm-prompt-injection-defense/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "6be9ad0f0d75c182165c9dfd8982e9445a7748ffccba9cf894fb1068f21e1ebe"
+  },
+  {
+    "file": "skills/llm-prompt-injection-defense/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "2aae5716cbc518f9833cff1e7769b4be1c0965f1651a2253faf499d9b88af1fb"
+  },
+  {
+    "file": "skills/mcp-tool-integration-review/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "5875f113eab5a7b7a5a8d9d7c34d323b71cd1086166f9a75685b6c71553b2b7f"
+  },
+  {
+    "file": "skills/mcp-tool-integration-review/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "d8d1c493ce7bcc39233093e0124b242f3c6e24663cadbbf9225f0052cf9594e2"
+  },
+  {
+    "file": "skills/ml-experiment-reproducibility/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "92d57d1f6d4679d1b6664ba6c9608e04224a399722ece5cf9bbcca7e398cf6fe"
+  },
+  {
+    "file": "skills/ml-experiment-reproducibility/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "5333d34d7ebecf2da1cb305d3d5465483e97d62bd0deea8a251e16d7b4e886eb"
+  },
+  {
+    "file": "skills/model-drift-monitoring/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "0611207f18f6bd0dab33a4224df471b3e381c66f7b296736f63e654649afb71b"
+  },
+  {
+    "file": "skills/model-drift-monitoring/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "5ee313143dd003e482bae36800b0f32cc0ec345892946a2b66f561a7f9df6919"
+  },
+  {
+    "file": "skills/model-serving-readiness/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "710bca039ad56b67ca9fcaedb5f718059636a6354fb0ab2702225c8341babfe8"
+  },
+  {
+    "file": "skills/model-serving-readiness/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "2a820f665df3c850342bef3f2ceac8bf95800ccf82a9823c8cf4a883fdff62aa"
+  },
+  {
+    "file": "skills/prompt-contract-design/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "637e13ef7fdc24669e1dccdcaa4778d431caa2f230de6ada2aae62d80afd282a"
+  },
+  {
+    "file": "skills/prompt-contract-design/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "d88a4a5a7e8f0c51a475303b6c7436f0ffcd68f9b50f8d346d24cbe40f3a72be"
+  },
+  {
+    "file": "skills/rag-grounded-answer-review/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "d45da0c33d3dd57e53fb68e1bc27b0c71c9b2c6c5b8e22ded44b3e264393692a"
+  },
+  {
+    "file": "skills/rag-grounded-answer-review/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "69ad1a7bd8541e37430e74dc8e7c36e9a8a6b60cd721156c22bde7b7fd75f4c8"
+  },
+  {
+    "file": "skills/retrieval-index-design/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "41c5abf39c9046ce47bdc9c5bb6147d8b5220527bbb0964c32559a9710b26778"
+  },
+  {
+    "file": "skills/retrieval-index-design/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "be763328ce5da2502a24a32abb7f6e46c013de98f15f6afabbfc9eb37c896b1f"
+  },
+  {
+    "file": "skills/scheduled-automation-safety/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "b5af063757f7384678a1d146bb1d01fd3a6b08a7bb823464b184aa9744cbf920"
+  },
+  {
+    "file": "skills/scheduled-automation-safety/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "4524d756ca066a6de1a029e25189300572dff93c275f3ea3a65f06a548809e11"
+  },
+  {
+    "file": "skills/visualization-data-integrity/SKILL.md",
+    "bundle": "agent-data",
+    "sha256": "95a74c0c153694da8d10046be31de280c046897f0efeafbf0850a1f7d47e63b1"
+  },
+  {
+    "file": "skills/visualization-data-integrity/evals/cases.md",
+    "bundle": "agent-data",
+    "sha256": "c3a5dd1afbc953ba41d686dd9c919df296acadd6a31a368f9a2ba98c4bee0418"
+  },
+  {
+    "file": "skills/2d-character-animation/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "708a4d734f63c0a433a0d37f9895527f07137bb0be60970bcdacf7024f37ceb9"
+  },
+  {
+    "file": "skills/2d-character-animation/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "afaade3fcc490c5ea686db2f99f6e62a71a9e9391ce3593ec1e886a5aba922a4"
+  },
+  {
+    "file": "skills/3d-animation-and-render-pipeline/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "d94d4ce576cd06792944c97857b4aa3595cb63a6aa4c5603ec1c2029eeb8a0f1"
+  },
+  {
+    "file": "skills/3d-animation-and-render-pipeline/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "f028a9c66f98f9218fb6d871d37dfa2f63160bf0c35f3beb55541215de3b21ac"
+  },
+  {
+    "file": "skills/3d-character-rigging/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "d52d4a4c613f5532a79e4d514b18fffdcf8ece6d69199cf92b7d9c9afbb855ea"
+  },
+  {
+    "file": "skills/3d-character-rigging/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "e04ab5ab1f0cb6fc4422c991575f2abd242e641b864c3abe3eed3c6d0d563a60"
+  },
+  {
+    "file": "skills/3d-lighting-and-camera/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "fe0ca062d4ea3e91113355cbd49c059e9ca002908ec4d583f95bef5e586615ad"
+  },
+  {
+    "file": "skills/3d-lighting-and-camera/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "1b5abd46d9406496b25dbc37c9bc4ce5ee1374c3d128a862cd20fe32438d4ab9"
+  },
+  {
+    "file": "skills/3d-material-and-shader-design/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "d8f44cc76fe5b5452d26ffa580d8522d5750b7dacaeb37a28d08b19493859310"
+  },
+  {
+    "file": "skills/3d-material-and-shader-design/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "bf36dc4fbd044cc79c5ad51d0cd7d64e94c32aa15629f8378c9b731981db4bb0"
+  },
+  {
+    "file": "skills/3d-mesh-modeling/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "25167ae4c56c7c3bd76da25c9c74e7d9d12b9d68b85271cde9d29510eb405f35"
+  },
+  {
+    "file": "skills/3d-mesh-modeling/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "0d6b8b27944ecbad9f483296c9a16515719542c30b6bf6e1dcf256078606e314"
+  },
+  {
+    "file": "skills/3d-scene-planning/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "cd7965681a2f57cb2eb2a21dc6f24ecf41f3bb29838b323c5c4ede1ccfa344b5"
+  },
+  {
+    "file": "skills/3d-scene-planning/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "87a372d1ada1fce38b1a51bf025709fb749211f7bf86101a514eb1b1a04eeb37"
+  },
+  {
+    "file": "skills/3d-uv-and-texture-production/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "721af1437bc6f49196375923139194da9eea48d247c70ae3e274d4281f71a489"
+  },
+  {
+    "file": "skills/3d-uv-and-texture-production/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "6f2e7de1b5bf915fdd3c04402e2080989cf402f92073a931f6c4e41798efdd4d"
+  },
+  {
+    "file": "skills/creative-asset-rights-and-provenance/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "16e9c52e07dc1434a3a48e48c16fe701a8fd7bcacaf5d30af9743a3757b6340f"
+  },
+  {
+    "file": "skills/creative-asset-rights-and-provenance/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "bcb6ac74ca827ec95e6e348fd629966c794af8e343c71b0c167b994bb9718038"
+  },
+  {
+    "file": "skills/creative-media-release-qa/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "17c287af2c3a50808c61503602ae0021bd18b8108a12c1c5037dfcdf30ae67a4"
+  },
+  {
+    "file": "skills/creative-media-release-qa/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "2f2ab3613750a8ead9199c7fc9312b5b3933149edc519257c1dbfdfbdf63dd67"
+  },
+  {
+    "file": "skills/dialogue-recording-and-editing/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "99aa6601b672f0791f3298d436d35bb7640fac32cf42a52b4763c318b9a731aa"
+  },
+  {
+    "file": "skills/dialogue-recording-and-editing/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "77603628bb3ff6485bc6e62a049b8a2f3514abaac267ff1f334f833f9a59aa8b"
+  },
+  {
+    "file": "skills/game-interface-and-accessibility/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "fcfacaf3b8ea712d9b113b041df6c8bb4895cc6361090e0a6a06441a606dcf65"
+  },
+  {
+    "file": "skills/game-interface-and-accessibility/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "9db83408c54898b9552ffa0bfcff3a2248991b894dd0415fc20317473147ca10"
+  },
+  {
+    "file": "skills/illustration-and-character-development/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "7033f7829077b44849f348aa5f49c36976b560bf308212ab845802e584a44d77"
+  },
+  {
+    "file": "skills/illustration-and-character-development/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "061ba77300536e60415d2b184927a32b411ffd095f3ef154d863ead486495c4d"
+  },
+  {
+    "file": "skills/image-processing-and-retouching/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "469204bf12b8c463f4902654aadb3a324c6a88914ebcfda2ef454918bbc07d8d"
+  },
+  {
+    "file": "skills/image-processing-and-retouching/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "72b40fb7b1fa6a0ab61f29592bac1deaab032295ff761ef2e147e597574dbfed"
+  },
+  {
+    "file": "skills/motion-graphics-production/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "5f0786e4fa5e991cf4618cbe211a52c842b4c5a8db07c02b40c23a54ed82de97"
+  },
+  {
+    "file": "skills/motion-graphics-production/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "67b8b9a4fb30b11140f47d1367ba278765028e82570d5dec1d7b897a30b08929"
+  },
+  {
+    "file": "skills/nonviolent-game-loop-and-level-design/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "0096441ca1646b211ef7092e479e783646855b3049527fa6fcd360f4e64d363e"
+  },
+  {
+    "file": "skills/nonviolent-game-loop-and-level-design/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "de2fce72e00b82f6a66198a6a6b5a25cd23934ad78fae0b2787a5af9c2a0b533"
+  },
+  {
+    "file": "skills/presentation-and-document-layout/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "fa23f2ef208940593caabf794b53dd7b9ae9bc20f9e139e87badcf76757d9c60"
+  },
+  {
+    "file": "skills/presentation-and-document-layout/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "6171f40e2106fcf7882ce914c9dade2ab12b6bd342968395e0f7902f38562bfb"
+  },
+  {
+    "file": "skills/sound-design-and-mix-delivery/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "8d3ff231b075df30121618f1029d9752c96d9ad281f481bb62afb270147c4da3"
+  },
+  {
+    "file": "skills/sound-design-and-mix-delivery/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "715c55e1a75d1070b6ce6999f00360eeb81ac05cc13e63b4e8d2310015fe672e"
+  },
+  {
+    "file": "skills/storyboard-and-shot-design/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "9fb31e388760f641892b31842581888ea80d4c3d84aa6e74d6bb5089e60a71a6"
+  },
+  {
+    "file": "skills/storyboard-and-shot-design/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "8c1edc51464e97c2e9974dc24ed40dd5e9154bdf9ced38d989bdd49fcdd9fbe4"
+  },
+  {
+    "file": "skills/video-color-grading/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "cb2a700dec81f16cad27e6effe21d42ce264f5943db63273a2392356fb4ba3bf"
+  },
+  {
+    "file": "skills/video-color-grading/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "77c467d7c4b40d573c644ec5a250ef42deb595ff7f19d0cf5fb7cbb252a389bd"
+  },
+  {
+    "file": "skills/video-editing-and-continuity/SKILL.md",
+    "bundle": "creative-media",
+    "sha256": "0f976a37553f09476e53b0c6e4c3f55919ab47038c48c414eca52b87f0fcd67a"
+  },
+  {
+    "file": "skills/video-editing-and-continuity/evals/cases.json",
+    "bundle": "creative-media",
+    "sha256": "5ffa514ed0b48248d8981cfb328bacedb0ab040b5dfecc0d0239a6508bf5f6b4"
+  },
+  {
+    "file": "skills/accounting-record-reconciliation/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "9a147733803c56bde9be5c389f2f555a7ec9585e4b07e496049c43bec2c94fef"
+  },
+  {
+    "file": "skills/accounting-record-reconciliation/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "abceb857a10b6d7b2d0767e9364d0f4792cb6bc42475cadca835a5e67f582bc8"
+  },
+  {
+    "file": "skills/contract-and-policy-issue-spotting/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "1a1d67b824d78e2be07a31608c8a78cfdfbbc2cfa22b61e9bb904cbc83ffd084"
+  },
+  {
+    "file": "skills/contract-and-policy-issue-spotting/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "e40bc91852fe583e6a67b98f7a9a625353780c16e30cee1b6d37858c0612dc47"
+  },
+  {
+    "file": "skills/conversion-funnel-analysis/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "a331ef78ee41dcb0430ea2bc55d3b76ad1acc7a82dd835bfaaaca94c5e39be10"
+  },
+  {
+    "file": "skills/conversion-funnel-analysis/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "4b0900cf8bcb0d33e76988fa49b40d694f88b2926e656ad6024736bb56ada44a"
+  },
+  {
+    "file": "skills/crm-pipeline-hygiene/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "6fa828ae39ef98bdb88d0fde52d5730f3af4edf4f2c6b4eb57e01384f0fa80b7"
+  },
+  {
+    "file": "skills/crm-pipeline-hygiene/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "acba9365998761a6944727ceef690e0d3f7c9ac1b97bb385ca115cfebba33c82"
+  },
+  {
+    "file": "skills/customer-support-triage/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "bd00b900e1cf7cc219716f951c5eaf9c3555337882dc37fd2f0f5c2c8328e991"
+  },
+  {
+    "file": "skills/customer-support-triage/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "ba10f7f0092bb9c47fe26cc27e4538ca1483feceda0717f0b59367bfb5af238c"
+  },
+  {
+    "file": "skills/document-accessibility-audit/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "729cc0cbf5420a0cb9e8f9481e7aa4610f0396fd8b6fbc72003a18177577b89b"
+  },
+  {
+    "file": "skills/document-accessibility-audit/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "768079f7a936316a641b5d6da7af1c4bb1801429724126c490dec7d6cb589e63"
+  },
+  {
+    "file": "skills/document-production/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "3e1d67945d847730ea08f9c9c43ece0a873fb9a9f4678dee172dbd35cfbe1d31"
+  },
+  {
+    "file": "skills/document-production/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "3ecd699111d7a6eedd298d7ef05dfbd910f66e8a5a9e071451e55e65a0a909e0"
+  },
+  {
+    "file": "skills/editorial-accuracy-review/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "25f274384534a0b6efe9f42f5f5be53067c7023e21b1fb262ff87c55c05a7014"
+  },
+  {
+    "file": "skills/editorial-accuracy-review/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "7572ad417b778e2e711aa43630388b00479a091fd20fa1a0f5fffcbfde4013e6"
+  },
+  {
+    "file": "skills/editorial-content-calendar/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "30fec3bad5b628f5108da0c11c4fa80f20d473ef5cb26a3702968621560ac88c"
+  },
+  {
+    "file": "skills/editorial-content-calendar/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "593967d373e2bf2d8c279fa2777211c7b5d2440e645956e0188659a5a8e78f21"
+  },
+  {
+    "file": "skills/employee-onboarding-plan/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "e56699380d77abdce5b7aeb4729ea31f8e3e65216273ff475e67f500a3c6b1f1"
+  },
+  {
+    "file": "skills/employee-onboarding-plan/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "75c4c90013809171dc3dd8a33f388aca60b9fbcbbcffbc43f67dc0e3d7e3bfd7"
+  },
+  {
+    "file": "skills/financial-scenario-modeling/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "ec655cf29d6e5ecdfaf4c71e112bc0d32c12680829b46f4c810f88f71abae453"
+  },
+  {
+    "file": "skills/financial-scenario-modeling/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "fb9b57b918ee4a25b2987ecee8e70443e58048a00bc2a4ebd7d9d71396d0d4be"
+  },
+  {
+    "file": "skills/knowledge-base-governance/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "2c5bcce62f4f6f8f6a6a7a836456644bd74bfa5adc19e0ae57db57d78c4e1f59"
+  },
+  {
+    "file": "skills/knowledge-base-governance/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "abbc5b75b223c41a1640801ffa49b424c647a829482a07034b1362bed1d03008"
+  },
+  {
+    "file": "skills/learning-module-design/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "47703ca428bfe412807a97e93525fc2b6fe4066ffe4ddc82f98771fda9b5fb1c"
+  },
+  {
+    "file": "skills/learning-module-design/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "04c68295249123081adec6d553dacb6b69752b913f60042036023ac4fc60d5a5"
+  },
+  {
+    "file": "skills/marketing-performance-attribution/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "831d8d5eb8f23f9584de9d9abff019b0fa45e2d373c7f15f77228c584a785727"
+  },
+  {
+    "file": "skills/marketing-performance-attribution/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "da8f1069e2abe9a419a9e543e0e448110d7c5f3cf3718ae21cd6406446744d61"
+  },
+  {
+    "file": "skills/operational-runbook-handoff/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "82f4ed8c8f2e386fabfae0b7b59a0d933b845316c356d6ef184bf897ef22b1f7"
+  },
+  {
+    "file": "skills/operational-runbook-handoff/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "1a16919cf411a9bde9c8122d7f523f097e5f72146c9732f8b56b01ffacca2f0a"
+  },
+  {
+    "file": "skills/presentation-decision-story/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "721b943df932b2ef67d62fd47dd29f1546096420a9072207249eab6fa5006665"
+  },
+  {
+    "file": "skills/presentation-decision-story/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "1f1a9119d2ebf722e895524385e102c5dcef5a87a50362c36b20986b2b534ae3"
+  },
+  {
+    "file": "skills/project-dependency-scheduling/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "44bc3b5661cca9b9a4d733d6a5fc735bc223afdfba0b64c5c8122d661625a8d1"
+  },
+  {
+    "file": "skills/project-dependency-scheduling/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "10f560bc8d149eba798988679def904134180f2b6099b1bdbcb2ccb188ff9fda"
+  },
+  {
+    "file": "skills/recruitment-process-coordination/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "fcb312f917b09a595b1d32eca4ffcd06bc5a41549c4103e21a7f422b22be5d12"
+  },
+  {
+    "file": "skills/recruitment-process-coordination/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "d1b26fb7c73b905f08dfdbaf6afbd593ef1de9399a8a661ef747d31303ac13a3"
+  },
+  {
+    "file": "skills/sales-opportunity-qualification/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "ee2e649269baae858d8aceaa3d7623d258292796f54e60c2118d6d9c47891a75"
+  },
+  {
+    "file": "skills/sales-opportunity-qualification/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "6bd039533e8a9e1e0c8a00c2a1efa7ee3b23367b67f333449133bb1271973496"
+  },
+  {
+    "file": "skills/search-performance-analysis/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "fd86f38f8666ef7e3100d11df60f7f2ff66344b2130ed8d32087a5c5490b2c7a"
+  },
+  {
+    "file": "skills/search-performance-analysis/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "59bab2778b49741a46471fb534068cfa6a5339a170aaa18e6cb9c4ae2b7101af"
+  },
+  {
+    "file": "skills/spreadsheet-model-quality/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "55a051180698caa7e55440508df7b4a701cb235c3bfa01f9aaa7c546568ec95a"
+  },
+  {
+    "file": "skills/spreadsheet-model-quality/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "3c9f45b865e8d68313a01c66d20eba5925b3013a1a315d3cff1ee37dbed8edb6"
+  },
+  {
+    "file": "skills/structured-interview-design/SKILL.md",
+    "bundle": "business-operations",
+    "sha256": "73bedbe7afa75e043c75fad170087dbb75bcbe995c688ead6fab435440a1fdc4"
+  },
+  {
+    "file": "skills/structured-interview-design/evals/cases.md",
+    "bundle": "business-operations",
+    "sha256": "cbc7aeb795fb42079c44d894d8b9b80c93d22453f7a753310fe246ca51ebbba1"
+  },
+  {
+    "file": "skills/bash-safe-command-arguments/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "ecb0cc032d7c65a458e811e7645e89a14cf3618ec712da190926ac07ebd0ffc2"
+  },
+  {
+    "file": "skills/cpp-resource-ownership-raii/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "c6040c8154f630de5fe9b640ccd3e42719933383a88e6c18fa60e58f2a4e643a"
+  },
+  {
+    "file": "skills/csharp-nullable-reference-contracts/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "fd6450dc61c5bf182b1566b9638cf394ed5d3a2d882c8500dec96692f1cfa183"
+  },
+  {
+    "file": "skills/dotnet-cooperative-cancellation/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "beb7a547bb0539beeadda1456dbb5b19f7be13b371b593ab6f831c75dea56761"
+  },
+  {
+    "file": "skills/go-context-propagation/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "110dc4d774e1b4ce50bfb61c807b69f07693e97cb25c461ed3079a11f94ebebe"
+  },
+  {
+    "file": "skills/go-error-chain-contracts/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "dc8176a11721db713fb03cb8b0db7500cc7556922e427d1752f473cfb4042aaa"
+  },
+  {
+    "file": "skills/java-completablefuture-composition/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "532d6f4a1e30e66f948ce3ee0ea55cdadeee69de44694825dc2eaad52153e304"
+  },
+  {
+    "file": "skills/java-resource-lifecycle/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "bfe794781fc6a57703f4d4adc02fac0a36ee99e040ae9533aeef3ccd8096dc94"
+  },
+  {
+    "file": "skills/javascript-promise-cancellation/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "017ed4726676ad12004b7a5bf08323aa08fdf0f0b2e9ef03277323fe55f1a3b9"
+  },
+  {
+    "file": "skills/kotlin-coroutine-scope-lifetime/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "2131698e3bcbd92e162739ea0a14e59416634c84848a7d77ff150c0ccb499943"
+  },
+  {
+    "file": "skills/kotlin-nullable-domain-models/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "11e1479a6623b0ea8681563d5a41f59da56ff40563f10351e71cdb8d8dadaf4d"
+  },
+  {
+    "file": "skills/package-version-and-build/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "2e6fb0d342a0c50e5a81695eb28db7db822ce84a11c5d2b4955a492e2e75fa57"
+  },
+  {
+    "file": "skills/python-async-task-lifetime/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "cbaf8e8575803dabb93a949833513171d93941fe253cf818f81d0046758b255c"
+  },
+  {
+    "file": "skills/python-typed-boundaries/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "1aae579bfb8cd4e9b3ea81cc3227264f09fd9b2bb996a023b7fa1ec14341534b"
+  },
+  {
+    "file": "skills/react-controlled-form-implementation/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "daf14cd1fd657187780aae8368ae7ce2f4b0d4236c935b1df474733dcdc22187"
+  },
+  {
+    "file": "skills/rest-mutation-retry-client/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "56d0ef7251bd85045cf0128daed08c405493352368b58e06e61c067d51b22aa0"
+  },
+  {
+    "file": "skills/rest-mutation-retry-client/evals/cases.md",
+    "bundle": "language-framework",
+    "sha256": "fa85be744d5d4bd57fb6f934c88a19af3e9216672442f21770923f4f112973fe"
+  },
+  {
+    "file": "skills/rest-pagination-consumer/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "29f23a3a13c1ab95f6cafbc5fac82f59b2669b67b9113aa5012565d6a6e1d626"
+  },
+  {
+    "file": "skills/rust-ownership-and-result/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "fc8d3f131e397a6b887e95513c2aeb239028c732443f2fc7964311ed7131e0e6"
+  },
+  {
+    "file": "skills/sql-transaction-boundary-review/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "1198b13b2c5fd89589c8397d4835e211c7867b57ae9c41c39e8d9bcf72bafdee"
+  },
+  {
+    "file": "skills/swift-structured-cancellation/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "e1c71cb9c38991a38104d1383a2b6e726a161b035535056e11e7d29a1cb09e23"
+  },
+  {
+    "file": "skills/typescript-discriminated-contracts/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "141ed52860bf2bdf7186713778a0facdf9b38b559199f1018aafee1b62beef2d"
+  },
+  {
+    "file": "skills/vue-computed-watch-contracts/SKILL.md",
+    "bundle": "language-framework",
+    "sha256": "af7605d35cb621924ba449b8f3e143fa801e4b9f2ab8b3a224558299643910c9"
+  },
+  {
+    "file": "skills/backup-restore-drill/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "ddc03e06b12c7baa261fdfb0646267f2ad2cd3ef5fe3f8c49a7a49d96a0cb329"
+  },
+  {
+    "file": "skills/backup-restore-drill/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "96e4aecd35eb2070f88eb7d42f3d4b04e2c4e9b0cf8d18c4e5ac67abb4a959d9"
+  },
+  {
+    "file": "skills/cloud-network-path-review/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "a0217f11c67a145277c0980dc25b17ec761b54bfc079892d4d6579241414c65f"
+  },
+  {
+    "file": "skills/cloud-network-path-review/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "e977ee899b42e8d6674682307e45456dde2d7e7e8271fed2ce111db1705b522b"
+  },
+  {
+    "file": "skills/database-isolation-invariants/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "bbfcf3a70379506f7a3b39fc8dbebc92664df779f557ac950853e3141e1b16c1"
+  },
+  {
+    "file": "skills/database-isolation-invariants/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "709bdcd15c81abe7576235fc9fcfe8a26cda8cb1b612fff97c0dcaa15ef30d15"
+  },
+  {
+    "file": "skills/dead-letter-replay-control/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "7e48f8ff0c28692bcbf38d2c1b61afcca49e9284b0c3453a9dd3bc8d1f5a24ea"
+  },
+  {
+    "file": "skills/dead-letter-replay-control/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "941c285b302ce4c56b4489858f3e13af0f8f3a391b0e43673c674018afcc4e4c"
+  },
+  {
+    "file": "skills/deployment-environment-routing/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "ff3c24ae450372f2c909ca45b59ea6c98af6f8a12d1bef8e5b0de62ccd06a525"
+  },
+  {
+    "file": "skills/deployment-environment-routing/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "04f548c47b0373dcbbfcd8a32bf1a89e73d38418a03960284c733eb61912b2b1"
+  },
+  {
+    "file": "skills/distributed-trace-propagation/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "125590f37346036e4eb61bc581a79743b17b657af7f169fae6f2f733e105b3ee"
+  },
+  {
+    "file": "skills/distributed-trace-propagation/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "087c9f98841cd91e29ba113aa0b9ba406c66d78e0c9176f5a34fe9e9736cd6ce"
+  },
+  {
+    "file": "skills/event-schema-evolution/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "86a02ca4f9044d291dd4b42b8c688c18a9f7f3910e7e861a204688721b0992e8"
+  },
+  {
+    "file": "skills/event-schema-evolution/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "5315e957648d1c8b72c03a991c08315011e45e6f7904ab32c6222893aceb31e5"
+  },
+  {
+    "file": "skills/graphql-schema-resolver-safety/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "5902ed7da13df532422c24a5209441ee1637176414123e0abe83079a045c760d"
+  },
+  {
+    "file": "skills/graphql-schema-resolver-safety/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "bf4c60f726543a4784837c02d88d3c89bc07d03ec027da4e000e9fa2f9760ab6"
+  },
+  {
+    "file": "skills/grpc-rpc-resilience/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "f69e1bc57b94f39d0883af7ea095c8a0f934e3d13ea3853a4c61e6d1c64a3cee"
+  },
+  {
+    "file": "skills/grpc-rpc-resilience/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "fdf99a21ddef54f7dfbb0e1c1201967c7f28fcd2ff7e9cc0cbf5f07af35fa92e"
+  },
+  {
+    "file": "skills/idempotent-write-api/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "a245252b8ba088320b196b9f34a80e8991c811f08d469c8f876cf6752dda06e2"
+  },
+  {
+    "file": "skills/idempotent-write-api/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "4556468c22b317ca81963ceed19e69039dc5bcf93b6dcb7c6643e93004b874a2"
+  },
+  {
+    "file": "skills/infrastructure-as-code-review/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "01bb57dcd115cd68265694a7b4365e8c0bba22fb8627b2827aece6771d1a4428"
+  },
+  {
+    "file": "skills/infrastructure-as-code-review/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "e126d71418c4b3179159427c6a59923f91b00917c071ebd0152b6aa16c51f41b"
+  },
+  {
+    "file": "skills/message-delivery-contract/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "2b11fd5cd4ce9ba2b3beb37b9601078586fcb24b07866b10dad9fa6f13869dad"
+  },
+  {
+    "file": "skills/message-delivery-contract/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "9abc05ff08ade163c002b7c4ae4934bb2bfda27008417c9b0bc52465e3c81a2a"
+  },
+  {
+    "file": "skills/oauth-oidc-integration/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "80dc55e4fd6c745c8feda1aa7b04279e59e57403ae5a64cfe7460a61f5199a25"
+  },
+  {
+    "file": "skills/oauth-oidc-integration/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "79985464ae1327f878b06587f8e3add629d851845ae1561ea81c386faa3bde45"
+  },
+  {
+    "file": "skills/object-retention-and-lifecycle/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "3099a41088806585e1551422cf9d9b4d2680cd469d47a084a0238419037600e5"
+  },
+  {
+    "file": "skills/object-retention-and-lifecycle/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "46f6d2834ba2b23a7a79f6ef6916af5d4fb26d71d3b187c8eee8bed78ac63c1c"
+  },
+  {
+    "file": "skills/redis-cache-correctness/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "051eb5b2794aa7dd6b6095e6524cad640c787db5e5292bfc0866b09f2af588c5"
+  },
+  {
+    "file": "skills/redis-cache-correctness/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "12e68db5518b02f17ae0cd3b1dcc72f04f87f2c9e726c78540111b07204eff3f"
+  },
+  {
+    "file": "skills/search-index-lifecycle/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "7892768b77331d3654d6f7c5b8c422820fc977bbd0ef604262a3c70fe4f4a6d2"
+  },
+  {
+    "file": "skills/search-index-lifecycle/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "abb708aa98082413926b8f92ff08c4aeaeef1c3bafa52b9820dbc1d765d94acc"
+  },
+  {
+    "file": "skills/secret-rotation-lifecycle/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "23b183d8bb5cfe72368d335fb4ad9167ebdc558595f1d3519e97869e852551b2"
+  },
+  {
+    "file": "skills/secret-rotation-lifecycle/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "ff3a6638440b10fcf9f9ad9bce8ef8483cb4767af525ea81b522e2bd1b9f5993"
+  },
+  {
+    "file": "skills/serverless-capacity-and-cost/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "8b2a80fa975cf7bcc0ec7dbb51e18e23513bdee305265aa08d2072f16e201fcd"
+  },
+  {
+    "file": "skills/serverless-capacity-and-cost/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "989d75683253ee227b5ed4568fe82ed474439929279e52b4e1c6c36d79454f62"
+  },
+  {
+    "file": "skills/service-slo-error-budget/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "c1dd8e0be109341f2fdcf4f6bde18802638c1b1fbf8b0c0b083c12b58267b6bb"
+  },
+  {
+    "file": "skills/service-slo-error-budget/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "ee8820923e80b2be5cdc0f65073353a2a829af2770c41eac2174779e923f2797"
+  },
+  {
+    "file": "skills/transactional-outbox/SKILL.md",
+    "bundle": "backend-cloud",
+    "sha256": "2c6fbeb91f00e170c9a8266b2b24edc297362245e3daa905c5f48f26a02f94ea"
+  },
+  {
+    "file": "skills/transactional-outbox/evals/cases.md",
+    "bundle": "backend-cloud",
+    "sha256": "1eb584b3e645cd28ee0f6d4dbc57e9866ab923d0fde2b2f25aa7cae22b096d19"
+  },
+  {
+    "file": "skills/3d-asset-optimization-and-interchange/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "5f52ccee3af30a5a0762e2a18d65baaa43ac3d14455c1674065252d50f7a9300"
+  },
+  {
+    "file": "skills/3d-asset-optimization-and-interchange/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "224052a5dfaf337d5ca6a209038787ec34178544d00d0e203897416bd3c56835"
+  },
+  {
+    "file": "skills/3d-cloth-and-soft-deformation/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "54fe32489d7bd31488c75692ea860979b40832df5f63eee130161a310b39594e"
+  },
+  {
+    "file": "skills/3d-cloth-and-soft-deformation/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "369a0baf018c868a2942abe58b1ffda3bc9e51431346039375d8b80d18856543"
+  },
+  {
+    "file": "skills/3d-particles-and-environment-effects/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "da09459d623acebf06c226bc68ebe1a6c9c30172f77de64ac070cafb7f292e5b"
+  },
+  {
+    "file": "skills/3d-particles-and-environment-effects/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "9fea0fbcb37111095ed2ba767432b69a99f88631ef60950e4738871b7154b5b5"
+  },
+  {
+    "file": "skills/3d-rigid-body-simulation/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "6fa7cf2e48a0b0270a8fbd7a1897e0b38142f5da974042d81c07841dcc37d85a"
+  },
+  {
+    "file": "skills/3d-rigid-body-simulation/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "5178b902756d99f46575893891750e156457c5f78caccbbe889a55b57f72be3f"
+  },
+  {
+    "file": "skills/interactive-webgl-and-shader-delivery/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "5ed217e87fca44e902dd71b1d660bbdd60001c6af5fccd247cf4782be65aec1a"
+  },
+  {
+    "file": "skills/interactive-webgl-and-shader-delivery/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "bd970dd3b5c7cf88336efade8c22527c20e8038b99e5cca8a16ef5ad6426d74f"
+  },
+  {
+    "file": "skills/timed-captions-and-accessible-media-interchange/SKILL.md",
+    "bundle": "visual-depth",
+    "sha256": "4baeb2d6b7867eba1a646b365cc92978969076884995c8e1882b84d0eb423be5"
+  },
+  {
+    "file": "skills/timed-captions-and-accessible-media-interchange/evals/cases.json",
+    "bundle": "visual-depth",
+    "sha256": "7a30e1d01f3ade36f291b9c6d5731c7d214e748f8611d7221768d260fce1da29"
+  },
+  {
+    "file": "skills/bounded-parser-fuzz-testing/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "4541ad6492f53f44db7a657d3f2968dff69b76a4b66a62d388b962a99fc7607b"
+  },
+  {
+    "file": "skills/bounded-parser-fuzz-testing/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "e5426ebba79f3528b59c29e2376a6e3d0d76554cc2686a55c5ef7e1bf2a9850a"
+  },
+  {
+    "file": "skills/bounded-parser-fuzz-testing/examples/test_demo.py.txt",
+    "bundle": "quality-delivery",
+    "sha256": "f9f34e03556ae3d3a4fb05bd880d68e042b38c1e3f884914579bd1e82eacb56b"
+  },
+  {
+    "file": "skills/browser-accessibility-regression/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "78675c374ed9cd0aedc76cb882231804c7e7c468439aa40092e72979f13c89a4"
+  },
+  {
+    "file": "skills/browser-accessibility-regression/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "76f1cc5899ac78b8bb684107ded229b8b1e530efd82520b5120a2a889f5399b8"
+  },
+  {
+    "file": "skills/ci-quality-evidence-review/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "82326f7a930dcb96f7043a9aa9549e82043a0f7ddf319d8b249352334f9d9868"
+  },
+  {
+    "file": "skills/ci-quality-evidence-review/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "ec6dbba1047db27e803fdc4e53e375a96e1be6012b87ba490d91d431d16294cb"
+  },
+  {
+    "file": "skills/consumer-provider-contract-testing/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "b37ab22f69aa39340f88d61da2252b3bcbb3f327c24fc90af4ca2c54e6cfe667"
+  },
+  {
+    "file": "skills/consumer-provider-contract-testing/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "a9ee36372c660bf9cdec2f9660e626a686e842f2534e8ba392edbc37e9772a17"
+  },
+  {
+    "file": "skills/data-migration-verification/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "7ffb41a238d03470236a783c5964e90257b77b925db3620656aa61a543c4ab12"
+  },
+  {
+    "file": "skills/data-migration-verification/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "3de158512279cbac8742d2f72e84ee1506275da13a3d668a62f073a84eb3de3a"
+  },
+  {
+    "file": "skills/data-migration-verification/examples/test_demo.py.txt",
+    "bundle": "quality-delivery",
+    "sha256": "2faf4f5294e446d81f08d56de8fb3afe297d2bff72e9d041c705c4a7c5d6fa68"
+  },
+  {
+    "file": "skills/feature-flag-rollout-and-rollback/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "61d3aa1127a348a8f7e32e972ec78f8fb253846d86eee360af3046f3d81ea413"
+  },
+  {
+    "file": "skills/feature-flag-rollout-and-rollback/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "2233bf3fb0cbd84549d20420c735e99299c1b61b0c207bd88c9b3f24b0ab0d39"
+  },
+  {
+    "file": "skills/flaky-test-triage/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "ce02c449d6c0df7147de8fe2eb37b6a7820aa312c2d6de57b33038872abee66d"
+  },
+  {
+    "file": "skills/flaky-test-triage/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "aebbcd60b4c9313a277216d6a9d2f9456cb7925e4de5e6c55ce73bbd89aa5f74"
+  },
+  {
+    "file": "skills/git-branch-and-pr-safeguards/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "56d793cb56ead4a058eb5b6bbdf34199706af606b29dcd922e159332ee663f70"
+  },
+  {
+    "file": "skills/git-branch-and-pr-safeguards/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "58ea3ebb1d610aaaa5572205f17424867e89d79d6e997f6d82730e6b969041ab"
+  },
+  {
+    "file": "skills/git-merge-conflict-resolution/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "412edafc4197266f2472ed77e8722e24495a070e70fbd74858cf3a89390cceba"
+  },
+  {
+    "file": "skills/git-merge-conflict-resolution/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "3e74c88e28e15f8aa20bfdfa6bbc619b6a3d2855be1861d6add11a71a58b69a6"
+  },
+  {
+    "file": "skills/git-worktree-isolation/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "50ba6772c910d2c0ef6594e8658c07a0944ad0289dedfedf83e389f4cbebe1df"
+  },
+  {
+    "file": "skills/git-worktree-isolation/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "a4c004c682a704ca53390ef47f9990b1f8b3a16758262106f6a584015573ad33"
+  },
+  {
+    "file": "skills/incident-postmortem-review/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "396e258224acc299ccda923557e9ee5bde09ab8096345277fc07718bfd9fd351"
+  },
+  {
+    "file": "skills/incident-postmortem-review/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "d1540558fed7b78322af7d18e6a28035b217742521dbd375b2d70e31388578e2"
+  },
+  {
+    "file": "skills/load-performance-capacity-testing/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "eec3491ca7a8df0790a9f35e07d719480f5dcd3ef2e98b675338a7759e12acdb"
+  },
+  {
+    "file": "skills/load-performance-capacity-testing/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "68cd6148073155ba168ae7f4f340e9b8b662095b1a87fc27c5601ad83eb455eb"
+  },
+  {
+    "file": "skills/mutation-test-assessment/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "05895c2a980889e495b7bf2cf56b8d7dffbd32902878a025360c361f6fe6558f"
+  },
+  {
+    "file": "skills/mutation-test-assessment/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "6f90ac1e5e4f188c1f9274c223c5703996929c30bd5d7a8817002f1e15691a62"
+  },
+  {
+    "file": "skills/mutation-test-assessment/examples/test_demo.py.txt",
+    "bundle": "quality-delivery",
+    "sha256": "547ad33341d1bd1638b79a808d21fe9c8ac57fc34cd6f69afe9d0f360e4740a0"
+  },
+  {
+    "file": "skills/property-based-test-design/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "1d0c7ae84d7b512cfc119d904b35f1ef1e4592c4193d5b540503c7f4b7df3396"
+  },
+  {
+    "file": "skills/property-based-test-design/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "e0377ff5a7a155229cc4816087d4c04a6590eceb590dfb61c285a2166b6a79c0"
+  },
+  {
+    "file": "skills/property-based-test-design/examples/test_demo.py.txt",
+    "bundle": "quality-delivery",
+    "sha256": "c22357fc0ce08436a1600a29cda95ce7c35fa4e3fe7c73ebab43bd2f49c13fe7"
+  },
+  {
+    "file": "skills/requirements-to-test-traceability/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "e336183c2e99f1eda5891d6bdcdd67148a9c612acfc122da08d172d78e44c4f8"
+  },
+  {
+    "file": "skills/requirements-to-test-traceability/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "684fa870d981fa6a9bd796419a403dd54ed6eb80b8f53561fe515d74edf78c3c"
+  },
+  {
+    "file": "skills/service-integration-test-design/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "37573db449d80ea7c866ac6056aa62e7c379d41df4fab7d326605f8cedb9bda9"
+  },
+  {
+    "file": "skills/service-integration-test-design/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "260efea4c29945bffe86f9ea432292ec128a9192ad507bac8428e23d981a347a"
+  },
+  {
+    "file": "skills/synthetic-test-data-provisioning/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "0593b9061ab555196fd78a792e6bef39d3be4ac6aeadf1e245d2676c9d1100e5"
+  },
+  {
+    "file": "skills/synthetic-test-data-provisioning/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "7351a8ebb6bfe7c6d9b3f274fb823554105fb45613e308d33d5519d0c561059f"
+  },
+  {
+    "file": "skills/systematic-fault-isolation/SKILL.md",
+    "bundle": "quality-delivery",
+    "sha256": "0bc9623be7d5f2c1111ff72fd2e934bff14434cd4ba7a60d1de2f68e30080b38"
+  },
+  {
+    "file": "skills/systematic-fault-isolation/evals/cases.md",
+    "bundle": "quality-delivery",
+    "sha256": "ac1a05e97b65068d1416861a957f19e1a3d655e906323545238dcc476a7dffd4"
+  }
+]

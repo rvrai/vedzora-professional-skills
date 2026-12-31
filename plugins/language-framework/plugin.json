@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Language and framework specialist workflows",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Language Framework",
+        "longDescription": "Language and framework specialist workflows",
+        "shortDescription": "Language and framework specialist workflows"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "language-framework",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

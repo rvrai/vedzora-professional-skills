@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Advanced visual implementation and media interchange",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Visual Depth",
+    "longDescription": "Advanced visual implementation and media interchange",
+    "shortDescription": "Advanced visual implementation and media interchange"
+  },
+  "license": "MIT",
+  "name": "visual-depth",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

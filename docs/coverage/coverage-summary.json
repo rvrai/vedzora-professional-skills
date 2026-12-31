@@ -1,0 +1,50 @@
+{
+  "pinned_references": {
+    "sickn33/agentic-awesome-skills": "3e18680257ef2cc01abba8398d15c55704223918",
+    "MengTo/Skills": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "google-gemini/gemini-skills": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+    "wondelai/skills": "cb46751d664d186b3137c5401e196e177b1401f1"
+  },
+  "source_record_counts": {
+    "sickn33/agentic-awesome-skills": 4077,
+    "MengTo/Skills": 310,
+    "google-gemini/gemini-skills": 6,
+    "wondelai/skills": 202
+  },
+  "total_source_records": 4595,
+  "aas_index_count": 4077,
+  "aas_catalogue_count": 4077,
+  "aas_index_paths_missing_in_catalogue": 0,
+  "aas_catalogue_paths_missing_in_index": 0,
+  "aas_alias_id_differences_on_matching_paths": 105,
+  "candidate_ids": 4451,
+  "duplicate_candidate_groups": 74,
+  "duplicate_candidate_records": 218,
+  "families": 93,
+  "status_counts": {
+    "planned": 1888,
+    "planned-review": 2329,
+    "covered-core": 21,
+    "held-safety": 158,
+    "planned-independent-only": 9,
+    "planned-ambiguous": 190
+  },
+  "existing_skill_files_observed": 50,
+  "mapped_original_files": [
+    "accessible-interaction",
+    "api-contract-design",
+    "audit-event-integrity",
+    "clean-code-refactoring",
+    "code-review",
+    "dependency-provenance",
+    "privacy-data-flow",
+    "safe-legacy-refactoring",
+    "software-architecture",
+    "technical-seo-audit",
+    "usability-review"
+  ],
+  "screenshot_label_count": 30,
+  "screenshot_repository_metadata_verified": 4,
+  "scope": "Complete pinned published AAS index and catalogue path crosswalk; other 3 complete nontruncated skill-path trees. Metadata only; name candidate groups are not proof of function equivalence. No content imported, no runtime evaluation or publication.",
+  "risk_label_note": "Upstream critical is review-needed, not automatic prohibition; held-safety marks offensive labels or sensitive title signals requiring scope check."
+}

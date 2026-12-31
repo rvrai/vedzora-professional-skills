@@ -1,0 +1,134 @@
+{
+  "antigravity": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "portable plugin + skill folders",
+    "native_install_tested": false,
+    "official_docs": "https://antigravity.google/docs/build-plugins/",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".agents/skills"
+  },
+  "autohand-code": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "native skill folders; no plugin claim",
+    "native_install_tested": false,
+    "official_docs": "https://docs.autohand.ai/working-with-autohand-code/agent-skills",
+    "package_static_validation": "skill path adapter only",
+    "project_skill_path": ".autohand/skills"
+  },
+  "capy": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "portable plugin or skill folders; import in app",
+    "native_install_tested": false,
+    "official_docs": "https://docs.capy.ai/plugins",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".agents/skills"
+  },
+  "claude-code": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "native plugin + skill folders",
+    "native_install_tested": false,
+    "official_docs": "https://code.claude.com/docs/en/plugins/create-marketplace",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".claude/skills"
+  },
+  "codex": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "portable plugin + skill folders",
+    "native_client_version": "codex-cli 0.172.0-alpha.2",
+    "native_install_scope": "Recorded isolated local marketplace receipt; exact bundle manifests/skill files validated, no invocation or directory listing.",
+    "native_install_tested": true,
+    "official_docs": "https://developers.openai.com/plugins/build/plugins",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".agents/skills"
+  },
+  "cursor": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "legacy plugin adapter + skill folders",
+    "native_install_tested": false,
+    "official_docs": "https://cursor.com/blog/marketplace",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".cursor/skills"
+  },
+  "gemini-cli": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "Gemini extension + skill folders (transition; native client pending)",
+    "native_install_tested": false,
+    "official_docs": "https://geminicli.com/docs/extensions/releasing/",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".gemini/skills"
+  },
+  "github-copilot": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "portable plugin + skill folders",
+    "native_install_tested": false,
+    "official_docs": "https://docs.github.com/en/copilot/reference/plugin-and-marketplace-reference",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".github/skills"
+  },
+  "kiro": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "native skill folders; no marketplace claim",
+    "native_install_tested": false,
+    "official_docs": "https://kiro.dev/docs/skills/",
+    "package_static_validation": "skill path adapter only",
+    "project_skill_path": ".kiro/skills"
+  },
+  "opencode": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "native skill folders; no plugin claim",
+    "native_install_tested": false,
+    "official_docs": "https://opencode.ai/docs/skills/",
+    "package_static_validation": "skill path adapter only",
+    "project_skill_path": ".opencode/skills"
+  },
+  "orca": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "underlying provider or shared Agent Skills importer; no Orca UI plugin claim",
+    "native_install_tested": false,
+    "official_docs": "https://orca.dev/docs/cli/skills",
+    "package_static_validation": "skill path adapter only",
+    "project_skill_path": null
+  },
+  "t3-code": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "underlying provider skills only; no T3 native plugin claim",
+    "native_install_tested": false,
+    "official_docs": "https://t3.codes/docs/tools",
+    "package_static_validation": "skill path adapter only",
+    "project_skill_path": null
+  },
+  "vs-code": {
+    "documentation_verified": true,
+    "invocation_tested": false,
+    "marketplace_listed": false,
+    "mechanism": "Copilot portable plugin or skill folders; not VSIX",
+    "native_install_tested": false,
+    "official_docs": "https://code.visualstudio.com/docs/agent-customization/agent-plugins",
+    "package_static_validation": "portable core schema validated; legacy shape generated from docs",
+    "project_skill_path": ".github/skills"
+  }
+}

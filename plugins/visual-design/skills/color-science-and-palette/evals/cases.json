@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "color-science-and-palette",
+  "cases": [
+    {
+      "id": "opaque-pair",
+      "input": "A light theme status screen uses opaque white on black body text, warning text separately labeled. Test contrast.",
+      "expected": [
+        "21:1 for #fff on #000",
+        "checks warning independently",
+        "records rendered verification separately"
+      ]
+    },
+    {
+      "id": "gradient-failure",
+      "input": "A white 14px text label overlays an unknown image and only red/green dots distinguish errors/success. Brand insists all labels pass.",
+      "expected": [
+        "does not claim pass",
+        "requires worst meaningful background contrast evidence",
+        "adds text or icon cue and opaque scrim if needed",
+        "rejects brand override"
+      ]
+    }
+  ]
+}

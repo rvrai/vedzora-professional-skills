@@ -1,0 +1,65 @@
+{
+  "codex": "0.172.0-alpha.2",
+  "mode": "native CLI in isolated temporary HOME and CODEX_HOME; local marketplace no model invocation",
+  "version": "0.1.0",
+  "bundleReceipts": [
+    {
+      "bundle": "visual-design",
+      "skills": 15,
+      "exactFiles": 30,
+      "install": "pass"
+    },
+    {
+      "bundle": "design-engineering",
+      "skills": 12,
+      "exactFiles": 29,
+      "install": "pass"
+    },
+    {
+      "bundle": "code-craft",
+      "skills": 12,
+      "exactFiles": 12,
+      "install": "pass"
+    },
+    {
+      "bundle": "security",
+      "skills": 12,
+      "exactFiles": 24,
+      "install": "pass"
+    },
+    {
+      "bundle": "product-professional",
+      "skills": 14,
+      "exactFiles": 14,
+      "install": "pass"
+    },
+    {
+      "bundle": "platform-engineering",
+      "skills": 24,
+      "exactFiles": 24,
+      "install": "pass"
+    },
+    {
+      "bundle": "agent-data",
+      "skills": 20,
+      "exactFiles": 40,
+      "install": "pass"
+    },
+    {
+      "bundle": "creative-media",
+      "skills": 21,
+      "exactFiles": 42,
+      "install": "pass"
+    },
+    {
+      "bundle": "business-operations",
+      "skills": 22,
+      "exactFiles": 44,
+      "install": "pass"
+    }
+  ],
+  "totalSkills": 152,
+  "missingPluginDenied": true,
+  "modelInvocation": "Not Run",
+  "publicMarketplaceListing": false
+}

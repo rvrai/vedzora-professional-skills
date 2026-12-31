@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Defensive and secure software engineering",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Security",
+    "longDescription": "Defensive and secure software engineering",
+    "shortDescription": "Defensive and secure software engineering"
+  },
+  "license": "MIT",
+  "name": "security",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

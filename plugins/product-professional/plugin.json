@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Research, product and professional practice",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Product Professional",
+        "longDescription": "Research, product and professional practice",
+        "shortDescription": "Research, product and professional practice"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "product-professional",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

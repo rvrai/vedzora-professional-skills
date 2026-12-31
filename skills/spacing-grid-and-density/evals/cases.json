@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "spacing-grid-and-density",
+  "cases": [
+    {
+      "id": "wide-to-small",
+      "input": "Dashboard three-column cards with 60-character tenant labels, compact desktop and touch mobile.",
+      "expected": [
+        "chooses intrinsic layout and density roles",
+        "checks intermediate widths, long labels and focus",
+        "measures targets and reflow",
+        "explicitly differentiates AA vs enhanced size"
+      ]
+    },
+    {
+      "id": "fake-responsive",
+      "input": "Keep 3 fixed 300px cards on 320px viewport using overflow:hidden and reorder visual columns without changing DOM order.",
+      "expected": [
+        "rejects hiding necessary content",
+        "fixes intrinsic width/flow",
+        "checks semantic reading and keyboard order"
+      ]
+    }
+  ]
+}

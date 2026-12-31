@@ -1,0 +1,122 @@
+{
+  "group": "content-language-framework",
+  "count": 22,
+  "files": [
+    {
+      "path": "skills/bash-safe-command-arguments/SKILL.md",
+      "sha256": "ecb0cc032d7c65a458e811e7645e89a14cf3618ec712da190926ac07ebd0ffc2",
+      "bytes": 2476
+    },
+    {
+      "path": "skills/cpp-resource-ownership-raii/SKILL.md",
+      "sha256": "c6040c8154f630de5fe9b640ccd3e42719933383a88e6c18fa60e58f2a4e643a",
+      "bytes": 2588
+    },
+    {
+      "path": "skills/csharp-nullable-reference-contracts/SKILL.md",
+      "sha256": "fd6450dc61c5bf182b1566b9638cf394ed5d3a2d882c8500dec96692f1cfa183",
+      "bytes": 2459
+    },
+    {
+      "path": "skills/dotnet-cooperative-cancellation/SKILL.md",
+      "sha256": "beb7a547bb0539beeadda1456dbb5b19f7be13b371b593ab6f831c75dea56761",
+      "bytes": 2637
+    },
+    {
+      "path": "skills/go-context-propagation/SKILL.md",
+      "sha256": "110dc4d774e1b4ce50bfb61c807b69f07693e97cb25c461ed3079a11f94ebebe",
+      "bytes": 2502
+    },
+    {
+      "path": "skills/go-error-chain-contracts/SKILL.md",
+      "sha256": "dc8176a11721db713fb03cb8b0db7500cc7556922e427d1752f473cfb4042aaa",
+      "bytes": 2469
+    },
+    {
+      "path": "skills/java-completablefuture-composition/SKILL.md",
+      "sha256": "532d6f4a1e30e66f948ce3ee0ea55cdadeee69de44694825dc2eaad52153e304",
+      "bytes": 2675
+    },
+    {
+      "path": "skills/java-resource-lifecycle/SKILL.md",
+      "sha256": "bfe794781fc6a57703f4d4adc02fac0a36ee99e040ae9533aeef3ccd8096dc94",
+      "bytes": 2782
+    },
+    {
+      "path": "skills/javascript-promise-cancellation/SKILL.md",
+      "sha256": "017ed4726676ad12004b7a5bf08323aa08fdf0f0b2e9ef03277323fe55f1a3b9",
+      "bytes": 2739
+    },
+    {
+      "path": "skills/kotlin-coroutine-scope-lifetime/SKILL.md",
+      "sha256": "2131698e3bcbd92e162739ea0a14e59416634c84848a7d77ff150c0ccb499943",
+      "bytes": 2739
+    },
+    {
+      "path": "skills/kotlin-nullable-domain-models/SKILL.md",
+      "sha256": "11e1479a6623b0ea8681563d5a41f59da56ff40563f10351e71cdb8d8dadaf4d",
+      "bytes": 2676
+    },
+    {
+      "path": "skills/package-version-and-build/SKILL.md",
+      "sha256": "2e6fb0d342a0c50e5a81695eb28db7db822ce84a11c5d2b4955a492e2e75fa57",
+      "bytes": 2832
+    },
+    {
+      "path": "skills/python-async-task-lifetime/SKILL.md",
+      "sha256": "cbaf8e8575803dabb93a949833513171d93941fe253cf818f81d0046758b255c",
+      "bytes": 2591
+    },
+    {
+      "path": "skills/python-typed-boundaries/SKILL.md",
+      "sha256": "1aae579bfb8cd4e9b3ea81cc3227264f09fd9b2bb996a023b7fa1ec14341534b",
+      "bytes": 2568
+    },
+    {
+      "path": "skills/react-controlled-form-implementation/SKILL.md",
+      "sha256": "daf14cd1fd657187780aae8368ae7ce2f4b0d4236c935b1df474733dcdc22187",
+      "bytes": 2775
+    },
+    {
+      "path": "skills/rest-idempotent-mutation/SKILL.md",
+      "sha256": "ce487c15ff691ca8cef8dfa726ce7811d28c0860cd66c46f5da5c8dc3e1ebbeb",
+      "bytes": 2705
+    },
+    {
+      "path": "skills/rest-pagination-consumer/SKILL.md",
+      "sha256": "29f23a3a13c1ab95f6cafbc5fac82f59b2669b67b9113aa5012565d6a6e1d626",
+      "bytes": 2689
+    },
+    {
+      "path": "skills/rust-ownership-and-result/SKILL.md",
+      "sha256": "fc8d3f131e397a6b887e95513c2aeb239028c732443f2fc7964311ed7131e0e6",
+      "bytes": 2651
+    },
+    {
+      "path": "skills/sql-transaction-boundary-review/SKILL.md",
+      "sha256": "1198b13b2c5fd89589c8397d4835e211c7867b57ae9c41c39e8d9bcf72bafdee",
+      "bytes": 2744
+    },
+    {
+      "path": "skills/swift-structured-cancellation/SKILL.md",
+      "sha256": "e1c71cb9c38991a38104d1383a2b6e726a161b035535056e11e7d29a1cb09e23",
+      "bytes": 2589
+    },
+    {
+      "path": "skills/typescript-discriminated-contracts/SKILL.md",
+      "sha256": "141ed52860bf2bdf7186713778a0facdf9b38b559199f1018aafee1b62beef2d",
+      "bytes": 2579
+    },
+    {
+      "path": "skills/vue-computed-watch-contracts/SKILL.md",
+      "sha256": "af7605d35cb621924ba449b8f3e143fa801e4b9f2ab8b3a224558299643910c9",
+      "bytes": 2519
+    }
+  ],
+  "verification": {
+    "official_skill_validator": "22/22 passed; Bash fixture corrected and revalidated",
+    "unique_staged_ids_at_check": 194,
+    "actual_runtime_checks": "17/17: Python 4 typed-boundary, 2 asyncio, SQLite 2 transaction; Node24 5 JS/TS runtime only (not static type-check); Bash 2; C++14 2 with installed g++14.2",
+    "unexecuted": "Go attempted but /usr/bin/go not Go compiler (Unknown option: run); other language/framework/REST fixtures illustrative or unexecuted; SQLite check not PostgreSQL isolation evidence"
+  }
+}

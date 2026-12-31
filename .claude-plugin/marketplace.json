@@ -1,0 +1,73 @@
+{
+  "name": "vedzora-professional-skills",
+  "owner": {
+    "name": "Vedzora"
+  },
+  "plugins": [
+    {
+      "description": "Agent, AI and data specialist workflows",
+      "name": "agent-data",
+      "source": "./plugins/agent-data"
+    },
+    {
+      "description": "Backend services and cloud engineering",
+      "name": "backend-cloud",
+      "source": "./plugins/backend-cloud"
+    },
+    {
+      "description": "Business and operations workflows",
+      "name": "business-operations",
+      "source": "./plugins/business-operations"
+    },
+    {
+      "description": "Maintainable software and code review",
+      "name": "code-craft",
+      "source": "./plugins/code-craft"
+    },
+    {
+      "description": "Creative and media specialist workflows",
+      "name": "creative-media",
+      "source": "./plugins/creative-media"
+    },
+    {
+      "description": "User experience and design engineering",
+      "name": "design-engineering",
+      "source": "./plugins/design-engineering"
+    },
+    {
+      "description": "Language and framework specialist workflows",
+      "name": "language-framework",
+      "source": "./plugins/language-framework"
+    },
+    {
+      "description": "Platform, delivery and quality engineering",
+      "name": "platform-engineering",
+      "source": "./plugins/platform-engineering"
+    },
+    {
+      "description": "Research, product and professional practice",
+      "name": "product-professional",
+      "source": "./plugins/product-professional"
+    },
+    {
+      "description": "Quality engineering and controlled delivery",
+      "name": "quality-delivery",
+      "source": "./plugins/quality-delivery"
+    },
+    {
+      "description": "Defensive and secure software engineering",
+      "name": "security",
+      "source": "./plugins/security"
+    },
+    {
+      "description": "Advanced visual implementation and media interchange",
+      "name": "visual-depth",
+      "source": "./plugins/visual-depth"
+    },
+    {
+      "description": "Professional visual craft and design patterns",
+      "name": "visual-design",
+      "source": "./plugins/visual-design"
+    }
+  ]
+}

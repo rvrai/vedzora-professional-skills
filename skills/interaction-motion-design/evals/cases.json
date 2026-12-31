@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "skill": "interaction-motion-design",
+  "cases": [
+    {
+      "id": "navigation-safe-motion",
+      "input": "Tab bar uses sliding pill and Bubble Float treatment. A user activates multiple tabs quickly with keyboard, reduced motion enabled, RTL, large text.",
+      "expected": [
+        "state remains latest/authoritative",
+        "stationary hit areas and visible selection",
+        "instant non-motion fallback",
+        "focus/history/deep links tested",
+        "measured performance separate"
+      ]
+    },
+    {
+      "id": "fake-progress",
+      "input": "Animate 3s skeleton then button to 100% progress even if request fails; replace click confirmation with Hold to confirm only; parallax causes text to move.",
+      "expected": [
+        "rejects fabricated progress and extra latency",
+        "requires explicit accessible confirmation alternative",
+        "provides static text and reduced motion",
+        "tests failure/timeout/cancel and actual response"
+      ]
+    }
+  ]
+}

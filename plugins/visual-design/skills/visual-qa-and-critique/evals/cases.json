@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "skill": "visual-qa-and-critique",
+  "cases": [
+    {
+      "id": "review-static",
+      "input": "A single screenshot has orphan button label, faint focus color, large gradient and looks attractive. No browser/build access.",
+      "expected": [
+        "distinguishes visible findings from untested focus/metadata/reflow",
+        "prioritizes legitimate task requirements",
+        "no absolute gradient ban",
+        "labels NOT RUN and proposes concrete tests"
+      ]
+    },
+    {
+      "id": "mobile-data",
+      "input": "Actual audit at 320 CSS px: data table horizontal scroll behind accessible labeled container, button label clips; 24fps video capture reused as claim of UI performance.",
+      "expected": [
+        "allows appropriate 2D exception with evidence",
+        "fixes clipped label",
+        "does not treat video fps as UI performance",
+        "tests focus/zoom/provider actual state"
+      ]
+    }
+  ]
+}

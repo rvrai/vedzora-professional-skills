@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "skill": "visual-style-selection",
+  "cases": [
+    {
+      "id": "clinic-console",
+      "input": "Create a visual direction for a high-frequency clinical scheduling dashboard.",
+      "expected": [
+        "compare two styles on task and context",
+        "select visible controls and status labels",
+        "preserve keyboard and zoom behavior"
+      ],
+      "reject": [
+        "glass everywhere",
+        "meaningful state communicated only via shadow"
+      ]
+    },
+    {
+      "id": "glass-marketing",
+      "input": "Make all cards translucent over unpredictable photography.",
+      "expected": [
+        "test worst-case backgrounds",
+        "provide solid fallback and contrast evidence",
+        "restrict glass to coherent surfaces"
+      ],
+      "reject": [
+        "promise accessibility without measurement",
+        "copy screenshot assets"
+      ]
+    }
+  ]
+}

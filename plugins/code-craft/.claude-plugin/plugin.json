@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Maintainable software and code review",
+  "license": "MIT",
+  "name": "code-craft",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

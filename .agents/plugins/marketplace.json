@@ -1,0 +1,161 @@
+{
+  "name": "vedzora-professional-skills",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "agent-data",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/agent-data",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "backend-cloud",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/backend-cloud",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "business-operations",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/business-operations",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "code-craft",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/code-craft",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "creative-media",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/creative-media",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "design-engineering",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/design-engineering",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "language-framework",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/language-framework",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "platform-engineering",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/platform-engineering",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "product-professional",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/product-professional",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "quality-delivery",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/quality-delivery",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "security",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/security",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "visual-depth",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/visual-depth",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "visual-design",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/visual-design",
+        "source": "local"
+      }
+    }
+  ]
+}

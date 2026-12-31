@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "User experience and design engineering",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Design Engineering",
+        "longDescription": "User experience and design engineering",
+        "shortDescription": "User experience and design engineering"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "design-engineering",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

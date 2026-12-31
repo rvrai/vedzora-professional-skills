@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Quality engineering and controlled delivery",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Quality Delivery",
+        "longDescription": "Quality engineering and controlled delivery",
+        "shortDescription": "Quality engineering and controlled delivery"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "quality-delivery",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

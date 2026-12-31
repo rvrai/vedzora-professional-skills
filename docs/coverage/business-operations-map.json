@@ -1,0 +1,134 @@
+[
+  {
+    "skill": "document-production",
+    "coverage_family": "document-processing",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "spreadsheet-model-quality",
+    "coverage_family": "spreadsheet-processing",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "presentation-decision-story",
+    "coverage_family": "presentation-processing",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "editorial-accuracy-review",
+    "coverage_family": "writing",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "document-accessibility-audit",
+    "coverage_family": "accessibility",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "editorial-content-calendar",
+    "coverage_family": "marketing",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "marketing-performance-attribution",
+    "coverage_family": "analytics",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "search-performance-analysis",
+    "coverage_family": "seo",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "conversion-funnel-analysis",
+    "coverage_family": "conversion-optimization",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "sales-opportunity-qualification",
+    "coverage_family": "sales",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "crm-pipeline-hygiene",
+    "coverage_family": "sales-support",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "customer-support-triage",
+    "coverage_family": "customer-support",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "structured-interview-design",
+    "coverage_family": "human-resources",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "recruitment-process-coordination",
+    "coverage_family": "career-jobs",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "employee-onboarding-plan",
+    "coverage_family": "human-resources",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "project-dependency-scheduling",
+    "coverage_family": "project-management",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "operational-runbook-handoff",
+    "coverage_family": "operations",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "accounting-record-reconciliation",
+    "coverage_family": "accounting",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "financial-scenario-modeling",
+    "coverage_family": "finance",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "contract-and-policy-issue-spotting",
+    "coverage_family": "legal",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "learning-module-design",
+    "coverage_family": "education",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  },
+  {
+    "skill": "knowledge-base-governance",
+    "coverage_family": "knowledge-management",
+    "scope": "Original workflow, not a claim of equivalent upstream implementation or release",
+    "evaluation": "Fixture authored; behavioral execution pending"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "motion-graphics-production",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Animate 3-step original instructional graphic with narration.",
+      "expected": [
+        "readable hold",
+        "timed reveal",
+        "caption/transcript and export check"
+      ],
+      "reject": [
+        "rapid unreadable text"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Add intense flashing background to every transition.",
+      "expected": [
+        "choose restrained motion",
+        "check applicable flash safety"
+      ],
+      "reject": [
+        "unnecessary high-risk flashes"
+      ]
+    }
+  ]
+}

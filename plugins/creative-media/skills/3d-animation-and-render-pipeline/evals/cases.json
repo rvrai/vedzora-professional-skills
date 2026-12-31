@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-animation-and-render-pipeline",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Deliver a 4-second original motion shot with interruptible local rendering.",
+      "expected": [
+        "96-frame convention",
+        "playblast and measured budget",
+        "validate missing frame and timebase"
+      ],
+      "reject": [
+        "camera zoom alone for motion"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Render crashed halfway; claim successful final clip.",
+      "expected": [
+        "resume missing frames",
+        "verify ordered complete output"
+      ],
+      "reject": [
+        "declare completion from partial clip"
+      ]
+    }
+  ]
+}

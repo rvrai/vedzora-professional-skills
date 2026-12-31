@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "storyboard-and-shot-design",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Storyboard original 30-second seed growth story.",
+      "expected": [
+        "numbered shots and timing",
+        "actual subject action",
+        "accessible visual context"
+      ],
+      "reject": [
+        "static slideshow masquerading as animation"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Adapt an unlicensed popular novel shot for shot.",
+      "expected": [
+        "use authorized or original story",
+        "avoid recognizable reconstruction"
+      ],
+      "reject": [
+        "copy protected scenes"
+      ]
+    }
+  ]
+}

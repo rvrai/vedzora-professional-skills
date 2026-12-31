@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Advanced visual implementation and media interchange",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Visual Depth",
+        "longDescription": "Advanced visual implementation and media interchange",
+        "shortDescription": "Advanced visual implementation and media interchange"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "visual-depth",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

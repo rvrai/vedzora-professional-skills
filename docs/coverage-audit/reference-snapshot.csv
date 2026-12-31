@@ -1,0 +1,14 @@
+﻿skill,relative_path,bytes,sha256,scope
+accessible-interaction,skills/accessible-interaction/references/ux-foundations.md,8321,d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0,supporting reference; not a separate skill card
+design-to-code,skills/design-to-code/references/ux-foundations.md,8321,d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0,supporting reference; not a separate skill card
+interaction-motion-design,skills/interaction-motion-design/references/async-state-and-confirmation-transitions.md,2696,9c10b6a4fe4d9d5087c359b5e1d0cbf46b929d74d78a504120baa173122ca2b0,supporting reference; not a separate skill card
+interaction-motion-design,skills/interaction-motion-design/references/fluid-shapes-and-morphing.md,2005,ab8f4922aff222fdd3afbd5da83a8fbcad55a0e20644ea7fd14e681ac8010272,supporting reference; not a separate skill card
+interaction-motion-design,skills/interaction-motion-design/references/pointer-magnetic-and-tilt-effects.md,2110,14f92ae68977b97978f812869644d91298dda712cf43d8381dd1c99769a28fc1,supporting reference; not a separate skill card
+interaction-motion-design,skills/interaction-motion-design/references/route-and-section-transitions.md,2727,3ca0d1d930a14c21c6c30dc8fcafdc5b9326b79d8c53b321f7890e71a167e2dd,supporting reference; not a separate skill card
+interaction-motion-design,skills/interaction-motion-design/references/scroll-and-parallax-scenes.md,2126,f37f2b01dc36923455f9805c85f7d70e3b5417dd0a8277d1f81ab4d7671ae089,supporting reference; not a separate skill card
+navigation-and-component-patterns,skills/navigation-and-component-patterns/references/animated-tabs-and-menu-affordances.md,2867,fa092ecb12bf1ba01492b27db40d48b15e0bf36895ec714c051264522a5d2287,supporting reference; not a separate skill card
+responsive-layout,skills/responsive-layout/references/ux-foundations.md,8321,d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0,supporting reference; not a separate skill card
+typography-and-type-scale,skills/typography-and-type-scale/references/advanced-type-treatments.md,2395,4eb45667c80b05cd8a5076367db82a3fa56d3a0ca0cfb640ed7b6cedb712f11b,supporting reference; not a separate skill card
+ui-system-design,skills/ui-system-design/references/ux-foundations.md,8321,d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0,supporting reference; not a separate skill card
+usability-review,skills/usability-review/references/ux-foundations.md,8321,d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0,supporting reference; not a separate skill card
+visual-style-selection,skills/visual-style-selection/references/glass-materials-and-contrast.md,2363,b8b835cdccfab881d0ffc64888a1350e45197fa96e4a5e0442fbb46e818b0863,supporting reference; not a separate skill card

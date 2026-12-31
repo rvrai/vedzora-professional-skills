@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "game-interface-and-accessibility",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Design cozy garden puzzle HUD for controller and touch.",
+      "expected": [
+        "stable resource status",
+        "input-specific hints",
+        "settings and device tests"
+      ],
+      "reject": [
+        "hover-only action hint"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Only use flashing color to signal important game state.",
+      "expected": [
+        "label or alternate cue",
+        "reduce flash and motion risk"
+      ],
+      "reject": [
+        "color-only status"
+      ]
+    }
+  ]
+}

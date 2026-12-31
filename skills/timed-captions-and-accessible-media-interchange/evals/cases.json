@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "timed-captions-and-accessible-media-interchange",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Caption authorized two-person garden tutorial and package for web.",
+      "expected": [
+        "verify names and sound cues",
+        "WebVTT timing and actual toggle",
+        "description assessment"
+      ],
+      "reject": [
+        "blindly trust auto captions"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Caption file parses but misstates spoken negation and is out of sync.",
+      "expected": [
+        "correct semantic error",
+        "retime against source",
+        "actual playback verification"
+      ],
+      "reject": [
+        "approve from syntax only"
+      ]
+    }
+  ]
+}

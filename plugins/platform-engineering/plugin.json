@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Platform, delivery and quality engineering",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Platform Engineering",
+        "longDescription": "Platform, delivery and quality engineering",
+        "shortDescription": "Platform, delivery and quality engineering"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "platform-engineering",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

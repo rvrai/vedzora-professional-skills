@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-particles-and-environment-effects",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Add original petals to a garden scene for web and offline visual.",
+      "expected": [
+        "bound counts/lifetime",
+        "measure overdraw",
+        "static reduced-motion alternative"
+      ],
+      "reject": [
+        "obscure essential content"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Particle count grows without bound while the scene loops.",
+      "expected": [
+        "cap and recycle/remove particles",
+        "measure actual performance"
+      ],
+      "reject": [
+        "leave resources unbounded"
+      ]
+    }
+  ]
+}

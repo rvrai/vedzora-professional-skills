@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "3d-asset-optimization-and-interchange",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Optimize original plant model for a mobile web viewer.",
+      "expected": [
+        "compare before/after",
+        "measure decode and frame cost",
+        "target-import validation"
+      ],
+      "reject": [
+        "assume compression always improves runtime"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Compressed GLB uses unsupported required extension and loses animation.",
+      "expected": [
+        "verify extension support",
+        "provide valid fallback or reject",
+        "reimport and compare animation"
+      ],
+      "reject": [
+        "approve smaller file blindly"
+      ]
+    }
+  ]
+}

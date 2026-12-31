@@ -1,0 +1,2262 @@
+{
+  "version": "0.1.0",
+  "count": 218,
+  "skills": [
+    {
+      "id": "color-science-and-palette",
+      "description": "Design and evaluate semantic UI color palettes, convert between display color spaces, tune OKLCH ramps, and verify foreground/background contrast across themes and states.",
+      "bundle": "visual-design",
+      "card": "skills/color-science-and-palette/SKILL.md",
+      "sha256": "e286731d94a9ce5d575a926dad7a4b3fc8f9085d6350ef62035e41f030c5493a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "component-state-design",
+      "description": "Specify the visible and semantic states, transitions, error recovery and acceptance tests of interactive UI components, including asynchronous and permission-limited states.",
+      "bundle": "visual-design",
+      "card": "skills/component-state-design/SKILL.md",
+      "sha256": "aa66340470236ad9fdbd0eb5cbb33d5f0f384bfa8dbf97cdc361e35f1c8dc34a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-visualization-design",
+      "description": "Design trustworthy charts, dashboards, tables and interactive visualizations from verified data by choosing encodings, scales, uncertainty treatment and accessible equivalents.",
+      "bundle": "visual-design",
+      "card": "skills/data-visualization-design/SKILL.md",
+      "sha256": "adcd8b1215734b097e3c2ab20f87b657b4dfae19cb38c56c8953e6b1e6b87bd2",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "design-handoff-specification",
+      "description": "Create implementation-ready design specifications, token/component/state annotations, asset manifests, responsive behavior contracts and independent acceptance matrices without implementing unrelated code.",
+      "bundle": "visual-design",
+      "card": "skills/design-handoff-specification/SKILL.md",
+      "sha256": "11576cdfd862485c381094f846e002e8e45cd31b80a5e519abb40642134070aa",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "design-token-engineering",
+      "description": "Create and migrate typed, semantic design tokens and platform aliases; validate token graphs, theme parity, fallbacks and deterministic exports.",
+      "bundle": "visual-design",
+      "card": "skills/design-token-engineering/SKILL.md",
+      "sha256": "8ecf4ea59f24ddfefc303834972d2afcb31dcf121b959cc84e735d936eb0a689",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "form-and-content-design",
+      "description": "Design concise, accessible form flows, help/error/progress states and action copy; align field presentation with actual data contracts and validation.",
+      "bundle": "visual-design",
+      "card": "skills/form-and-content-design/SKILL.md",
+      "sha256": "c7d8880c49619378da1f4e7b4fcb0e3489bd57b9f39195b80b1b51e5860c8386",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "iconography-and-imagery",
+      "description": "Choose, design, license and test UI icons, illustrations and photographs; define semantic roles, crop variants, optical consistency and accessible asset behavior.",
+      "bundle": "visual-design",
+      "card": "skills/iconography-and-imagery/SKILL.md",
+      "sha256": "a53b4a1ae0fec70f68c77be5c79908c1a687a08722e72d9379458b9b5ec0dbe9",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "interaction-motion-design",
+      "description": "Design and audit meaningful interactive motion, website transitions, scroll scenes, tab-bar and microinteractions; choose timing, easing, accessible fallbacks and performance tests.",
+      "bundle": "visual-design",
+      "card": "skills/interaction-motion-design/SKILL.md",
+      "sha256": "eb188a46b6aaa4e5a8b376d3daeda44d998b3f7786f2a08c88b568d7f81afbe0",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "landing-page-critique",
+      "description": "Critique and improve a landing page using evidence-based messaging, visual rhythm, image direction, CTA hierarchy, truthful social proof, ethical conversion and mobile accessibility.",
+      "bundle": "visual-design",
+      "card": "skills/landing-page-critique/SKILL.md",
+      "sha256": "e69a99e2dae7d1ef760ac95888c9ffba51934a961fafbfef95dd0bfeea670c15",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "navigation-and-component-patterns",
+      "description": "Choose interface controls and navigation patterns using verified public design references, semantic behavior, platform convention and component-specific tests for keyboard, touch and accessibility.",
+      "bundle": "visual-design",
+      "card": "skills/navigation-and-component-patterns/SKILL.md",
+      "sha256": "4e1ea30da48f5a9fbb0aecefd12b9f758387372d5549a28a0078454d66f1b3bf",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "spacing-grid-and-density",
+      "description": "Design coherent UI spacing and grid systems for dashboards, mobile forms, editorial surfaces and component density; test content fit and semantic grouping.",
+      "bundle": "visual-design",
+      "card": "skills/spacing-grid-and-density/SKILL.md",
+      "sha256": "a4867856bacff3522eda8e803d122cb764af3d2643870f27ca4a69972b1aa9e2",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "typography-and-type-scale",
+      "description": "Build or audit UI typography and type scales, including font selection, semantic hierarchy, script coverage, variable axes, text legibility, and locale expansion.",
+      "bundle": "visual-design",
+      "card": "skills/typography-and-type-scale/SKILL.md",
+      "sha256": "1e31b140fe98e9051c43e37eb3c2bc18b3fc1ad3be6c414111ac0d1a6a158459",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "visual-composition",
+      "description": "Establish or critique a page's visual hierarchy, grouping, framing, balance, contrast and focal points; improve comprehension without sacrificing usability.",
+      "bundle": "visual-design",
+      "card": "skills/visual-composition/SKILL.md",
+      "sha256": "c9afaa371a24b7f849c4224025832221f78498cf55df6aa5fd1a5f8a4118484a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "visual-qa-and-critique",
+      "description": "Conduct evidence-based visual QA and prepublish critique of UI/screens, verifying polish, layout, metadata, states, accessibility and real runtime behavior without fabricating claims.",
+      "bundle": "visual-design",
+      "card": "skills/visual-qa-and-critique/SKILL.md",
+      "sha256": "57c312a9b9f5c92bf82333a49625d899848094b3d992a0412604c4c57af49755",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "visual-style-selection",
+      "description": "Select and justify a visual language for interfaces, websites and products, comparing familiar aesthetic styles with accessibility, task suitability and implementation cost.",
+      "bundle": "visual-design",
+      "card": "skills/visual-style-selection/SKILL.md",
+      "sha256": "641ff6f8735a6b3950aa672b119b21ad3b48b9e09f27694df1a6032b2b5c4f4b",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "accessible-interaction",
+      "description": "Use when implementing or auditing accessible web navigation, interactive controls, dialogs, forms, keyboard access, focus, contrast or assistive technology behavior.",
+      "bundle": "design-engineering",
+      "card": "skills/accessible-interaction/SKILL.md",
+      "sha256": "dda1ce677dfd696e6ca673b50eb6cbec516e5892e9382793aeb77545c120d5e3",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "api-contract-design",
+      "description": "Use when designing or changing an HTTP API, request/response schema, error format, authentication boundary, versioning or compatibility contract.",
+      "bundle": "design-engineering",
+      "card": "skills/api-contract-design/SKILL.md",
+      "sha256": "96100d253e7328c89d8765e33955d0dd074467ab0e5e0f1d48d8c6fbdfcdeb89",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "browser-journey-testing",
+      "description": "Use when validating deployed or local web user journeys through a real browser, including authentication, UI integration, redirects, failures and role permissions.",
+      "bundle": "design-engineering",
+      "card": "skills/browser-journey-testing/SKILL.md",
+      "sha256": "06cc7164f1b903bc5951f8f711784ed9e3658b030e0050ff091f8798487e101c",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "code-review",
+      "description": "Use when assessing proposed code changes, pull requests, patches or regression risks for actionable defects; not for style-only rewrites.",
+      "bundle": "design-engineering",
+      "card": "skills/code-review/SKILL.md",
+      "sha256": "775f327ecf5bd1b471cb6146ce257f47a69ff5b6119da10dc4185577077e0fad",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "concurrency-safety",
+      "description": "Use when reviewing concurrent writes, stale async responses, race conditions, retries, locking, transactions, idempotency or ordering.",
+      "bundle": "design-engineering",
+      "card": "skills/concurrency-safety/SKILL.md",
+      "sha256": "8cd1adf76447ef63171282d82b1fd1f246b7968dac9969742ef8e3d0ed4e016b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dependency-boundary-review",
+      "description": "Use when auditing package/module dependency direction, circular imports, coupling, public interfaces, component ownership or layering violations.",
+      "bundle": "design-engineering",
+      "card": "skills/dependency-boundary-review/SKILL.md",
+      "sha256": "2035d04d3b965dd77e1e1e238f7fdff9905b406729e40216b47f3a4a0083f503",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "design-to-code",
+      "description": "Use when implementing an approved visual or interaction design in an existing UI codebase; translate a mockup or spec into maintainable accessible behavior.",
+      "bundle": "design-engineering",
+      "card": "skills/design-to-code/SKILL.md",
+      "sha256": "6a2a66042cd57e0f7e3262e5cc702def056badde5d262a214b7cd45594ff015e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "responsive-layout",
+      "description": "Use when layouts must adapt to screen sizes, zoom, localization, dynamic content or input modes rather than fixed desktop dimensions.",
+      "bundle": "design-engineering",
+      "card": "skills/responsive-layout/SKILL.md",
+      "sha256": "0dd61e21e6b1cbadeab65f5e717c3884fac52e50c9c5ca9fb88b1197870f3ca5",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "software-architecture",
+      "description": "Use when designing a new system, changing service or module boundaries, evaluating architecture alternatives, or documenting consequential technical decisions.",
+      "bundle": "design-engineering",
+      "card": "skills/software-architecture/SKILL.md",
+      "sha256": "0945ccf51a53f580d7466cd68014832900e3d35ab77b5e6585d4aa8121e54e39",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "state-machine-design",
+      "description": "Use when specifying lifecycle states, workflow transitions, approvals, recovery, retry or event-driven behavior with explicit guards.",
+      "bundle": "design-engineering",
+      "card": "skills/state-machine-design/SKILL.md",
+      "sha256": "cfa1d264c9fb302aece7fd32bc55d42add83cef7458610051ed086f21c407e4b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ui-system-design",
+      "description": "Use when creating or evolving a component library, design tokens, reusable screen patterns, or visual hierarchy across multiple screens.",
+      "bundle": "design-engineering",
+      "card": "skills/ui-system-design/SKILL.md",
+      "sha256": "a01802710770341aab6b229a9c7c1892d5f6e674960e0e9a57dcd519438a634b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "usability-review",
+      "description": "Use when evaluating a product flow, onboarding, navigation or interaction usability; distinguish observed task failures from design taste.",
+      "bundle": "design-engineering",
+      "card": "skills/usability-review/SKILL.md",
+      "sha256": "820fb33763be27399ba03ba271cf629d8ed81e6185841c62ea96274811e19176",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "atomic-ui-components",
+      "description": "Implement typed, composable UI building blocks with stable prop/state/event interfaces and design-token reuse; not visual design-system specification or state-machine architecture.",
+      "bundle": "code-craft",
+      "card": "skills/atomic-ui-components/SKILL.md",
+      "sha256": "eb1a7d2edf7a5ab01a8d264a74ee74c55c71f05817856232fb3a6b092e7a1eb5",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "clean-code-refactoring",
+      "description": "Refactor local code for clarity, cohesive responsibilities, and reduced repetition while preserving observed behavior; not architecture redesign or generic code review.",
+      "bundle": "code-craft",
+      "card": "skills/clean-code-refactoring/SKILL.md",
+      "sha256": "3f4f172cc2660ecd4d2e49d102f3ab6e2e0d1ac550df4f1b8ca217d9f8d3de3d",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dependency-injection",
+      "description": "Choose and implement dependency injection for local code construction, substitution and lifecycle scope; not package dependency boundary auditing.",
+      "bundle": "code-craft",
+      "card": "skills/dependency-injection/SKILL.md",
+      "sha256": "621fa5660e72eb1c5418ec0aef5091dd1da6d07066a6a7ec658a7d9fd9ae313c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "functional-collections-and-higher-order-functions",
+      "description": "Simplify collection transformations and repeated behaviors using idiomatic higher-order functions, preserving order, evaluation and performance; not a ban on loops.",
+      "bundle": "code-craft",
+      "card": "skills/functional-collections-and-higher-order-functions/SKILL.md",
+      "sha256": "e416d9bea9e2ecb2bf46155784db9a4c13449505528c23dbae3a964d44b21dcf",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "kotlin-extension-functions",
+      "description": "Design or review Kotlin extensions for localized reusable behavior, safe receiver dispatch and call-site readability; not subclass polymorphism.",
+      "bundle": "code-craft",
+      "card": "skills/kotlin-extension-functions/SKILL.md",
+      "sha256": "39828935a2af028eebe6f18b2cb148e05cbf309cf30ad154230c801802967dc2",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "language-idiom-review",
+      "description": "Review source-level language idioms for Kotlin, Java or TypeScript while preserving semantics and repository conventions; not mechanical style rewrites.",
+      "bundle": "code-craft",
+      "card": "skills/language-idiom-review/SKILL.md",
+      "sha256": "2e50b436fd5094eddc41ff2b9fbaa5c8707eb56f2e5ffbce7bb5b3f13f693194",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "release-readiness",
+      "description": "Assess code-change release readiness with reproducible evidence, risk-based gates, rollback and owner authorization; not generic review or publishing.",
+      "bundle": "code-craft",
+      "card": "skills/release-readiness/SKILL.md",
+      "sha256": "c105da8d5249ed771826a79b70312911f3248977bb3dfee266c0a83b454fc17e",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "reusable-api-components",
+      "description": "Extract reusable typed local/library API components from duplicated implementation; not network API contract design or speculative frameworks.",
+      "bundle": "code-craft",
+      "card": "skills/reusable-api-components/SKILL.md",
+      "sha256": "d8d54806426ac16cbda4b1254744cd413b245922364119addb681f7d80e70b87",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "safe-legacy-refactoring",
+      "description": "Plan incremental behavior-preserving change to poorly tested legacy code, including seam creation and characterization; not code review or architecture wholesale rewrite.",
+      "bundle": "code-craft",
+      "card": "skills/safe-legacy-refactoring/SKILL.md",
+      "sha256": "892d6e3ff38a6be3d1c162da903cdfc5a3ea3b002ace89a5cd186f99c3929e2a",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "solid-and-composition",
+      "description": "Apply SOLID and composition to a concrete object-oriented design concern; not automatic interface proliferation or a full architecture review.",
+      "bundle": "code-craft",
+      "card": "skills/solid-and-composition/SKILL.md",
+      "sha256": "d3d1fa930d2457c113cf9de4ffc8d23344a633594d4740a0aebd0a2193faf02a",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "state-and-side-effect-management",
+      "description": "Separate declarative UI rendering, immutable state and effectful operations in actual component code; not broad state-machine modeling or concurrency analysis.",
+      "bundle": "code-craft",
+      "card": "skills/state-and-side-effect-management/SKILL.md",
+      "sha256": "00e5c987c4c9206a54e4348d301d53f5045de6a88046d80ece89178d72feb81b",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "unit-boundary-testing",
+      "description": "Write focused unit tests for pure functions and dependency seams, including boundary and negative cases; not browser E2E or concurrency test plans.",
+      "bundle": "code-craft",
+      "card": "skills/unit-boundary-testing/SKILL.md",
+      "sha256": "2aa0515f05fe0d24ff3a50a204d3be900be57e4e311c82cfd6d59f8b04fdc4e6",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "api-authentication",
+      "description": "Use when designing or auditing authentication middleware, protected APIs, sessions, access tokens, logout, credential handling or service-to-service identity.",
+      "bundle": "security",
+      "card": "skills/api-authentication/SKILL.md",
+      "sha256": "9566a814337682db84e1596d1e4c22bc1ac698135c1c430ffc1e6bbddb189bd1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "audit-event-integrity",
+      "description": "Use when implementing or auditing administrator action logs, security events, audit trails, correlation, tamper resistance or retention controls.",
+      "bundle": "security",
+      "card": "skills/audit-event-integrity/SKILL.md",
+      "sha256": "bb79d09b3cf6c07fb1a792e3e1f12eec7b448502501ec5fba00c00f250cc8eca",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dependency-provenance",
+      "description": "Use when auditing dependency licenses, vulnerable packages, SBOM, third-party code origin, updates or software supply-chain risk.",
+      "bundle": "security",
+      "card": "skills/dependency-provenance/SKILL.md",
+      "sha256": "c8d880bef9060092e674e34a80ce10a088d9e3b4da7c25822500c57b37261bcb",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "input-and-query-safety",
+      "description": "Use when implementing or reviewing untrusted input validation, contextual encoding, sanitization, database query safety, parameterized queries or mass assignment prevention.",
+      "bundle": "security",
+      "card": "skills/input-and-query-safety/SKILL.md",
+      "sha256": "baa0fee3d7882998ec93a8c2ad91a01a97bedbf9f46486f2bbb2c65930404413",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "privacy-data-flow",
+      "description": "Use when mapping personal data collection, processing, sharing, retention, access, redaction or privacy boundaries in software.",
+      "bundle": "security",
+      "card": "skills/privacy-data-flow/SKILL.md",
+      "sha256": "ef36c9100ab8468a7d663c568404b2105322345ddea82c7844eca7123e34b56a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "private-object-storage",
+      "description": "Use when designing or auditing private storage buckets, object ACLs, upload/download grants, short-lived signed URLs, tenant object isolation or lifecycle rules.",
+      "bundle": "security",
+      "card": "skills/private-object-storage/SKILL.md",
+      "sha256": "7ddb1ced26c3cd57d6fc06f79f13222aa708b099ab847f47978350d077680aa0",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "rate-limit-and-abuse",
+      "description": "Use when mitigating abusive public forms, OTP/login attempts, resource exhaustion, expensive requests, automated workflow abuse, rate limits or risk-based CAPTCHA.",
+      "bundle": "security",
+      "card": "skills/rate-limit-and-abuse/SKILL.md",
+      "sha256": "a9923f231ca5ff4464b4760a659333108ab1a2d5426f6ba227568ec5374eb555",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "secure-config-audit",
+      "description": "Use when checking deployed environment security settings, HTTPS, TLS, CORS, browser headers, production debug behavior, admin exposure or configuration drift.",
+      "bundle": "security",
+      "card": "skills/secure-config-audit/SKILL.md",
+      "sha256": "eb1b48d1833198898afe252ee167ef35c28f6b645f3d478c5ea2652cd66023e5",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "secure-file-uploads",
+      "description": "Use when validating upload content, MIME or extension checks, file size, archive processing, image/document transformation, quarantine and safe publication.",
+      "bundle": "security",
+      "card": "skills/secure-file-uploads/SKILL.md",
+      "sha256": "941756740ee2ecd8e4a5ac6a439c889c8d9e0fc92fda09f1cbcadd5f67029594",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "security-review",
+      "description": "Use when performing independent scoped security review, acceptance evidence review, threat assessment or regression gate for application changes.",
+      "bundle": "security",
+      "card": "skills/security-review/SKILL.md",
+      "sha256": "b6f8e809eaacee32882777d46bb69c9383e2bb36a8936bb019d7a2214d82ea9e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "tenant-authorization",
+      "description": "Use when enforcing tenant and object-level access, row-level controls, role permissions, admin routes, or resolving IDOR/BOLA and property authorization.",
+      "bundle": "security",
+      "card": "skills/tenant-authorization/SKILL.md",
+      "sha256": "69456a432639d27745e9a073bccc9dad84c6455d22b005ac4220937efa4f8629",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "webhook-verification",
+      "description": "Use when integrating or auditing signed inbound webhooks, callback source authentication, timestamp freshness, replay protection and idempotent event handling.",
+      "bundle": "security",
+      "card": "skills/webhook-verification/SKILL.md",
+      "sha256": "3ad2bd03704fa9f9fb99aa2b7027f8eeb2a332a0cb0bf1f4d73ea429dea72c52",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "backlog-prioritization",
+      "description": "Order a product backlog against goals, evidence, capacity and dependencies; use when ranking features or planning a release, not for fabricated precision.",
+      "bundle": "product-professional",
+      "card": "skills/backlog-prioritization/SKILL.md",
+      "sha256": "55073d3d815ec2c9b454babac218b215d93c8154842a20fd8f7117a4e2fcca25",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "career-research",
+      "description": "Research roles, occupations and live job openings against a candidate's actual goals and constraints; not automated or fabricated applications.",
+      "bundle": "product-professional",
+      "card": "skills/career-research/SKILL.md",
+      "sha256": "7fc4689becd33528b10a0d5b4d2f18d785a06ace3cb48b6c4da697514d1afabc",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "evidence-based-research",
+      "description": "Research a factual question and synthesize traceable findings, limitations and open questions; not a substitute for live primary evidence or expert advice.",
+      "bundle": "product-professional",
+      "card": "skills/evidence-based-research/SKILL.md",
+      "sha256": "7ee45ed7586fa301bd3c52e57beba7c89345e184d02e779eb52aa65be32645bc",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "experiment-design",
+      "description": "Design a proportionate product experiment or feasibility test with defined metrics and stopping rules; not clinical trials or unapproved production exposure.",
+      "bundle": "product-professional",
+      "card": "skills/experiment-design/SKILL.md",
+      "sha256": "08a614dd73d4a36b1e4eaa3dba78192bd0c7f5288206af8f970a73689f7283cd",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "organic-marketing-plan",
+      "description": "Plan organic audience discovery, professional content and distribution without paid ads, fake engagement, spam or unapproved publication.",
+      "bundle": "product-professional",
+      "card": "skills/organic-marketing-plan/SKILL.md",
+      "sha256": "dcd71cdc3b0b1d8ba669d69b1d908f606614a54d9e3f7612927cbd1fac00d267",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "product-analytics",
+      "description": "Define or audit product metrics, events and funnels with explicit denominators, cohorts and data quality; not causal inference without a suitable study.",
+      "bundle": "product-professional",
+      "card": "skills/product-analytics/SKILL.md",
+      "sha256": "26edb3c6501cf5306f9d30111ad010a190e63a128074747b8ce5a70689fd60b4",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "product-discovery",
+      "description": "Plan or assess product discovery from uncertain needs, user evidence and business objectives; not a substitute for user research or shipping decisions.",
+      "bundle": "product-professional",
+      "card": "skills/product-discovery/SKILL.md",
+      "sha256": "28cf756a2aab9e805c2355e1a8559a744e8cd559b3b4aa744209ee2c51c22301",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "professional-email-drafting",
+      "description": "Draft a professional email using verified recipient, purpose, evidence and tone; no autonomous external sending or mass outreach.",
+      "bundle": "product-professional",
+      "card": "skills/professional-email-drafting/SKILL.md",
+      "sha256": "dce67031d7c8059cdceef42d2371ddf4539816d7213c7872ed099456df29be14",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "project-risk-review",
+      "description": "Review project risks, dependencies and mitigations before a delivery decision; not compliance certification or legal/medical/financial advice.",
+      "bundle": "product-professional",
+      "card": "skills/project-risk-review/SKILL.md",
+      "sha256": "4e0636288610c07538958070b1c601bd0a19f9574289f3403d931c0712ec6f7e",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "requirements-acceptance",
+      "description": "Turn an evidenced user need into bounded functional requirements and observable acceptance checks; use for PRDs, stories and failure-path criteria.",
+      "bundle": "product-professional",
+      "card": "skills/requirements-acceptance/SKILL.md",
+      "sha256": "df5751d1112b9cb0005f1d6f329c78b7cf11506a7f74baae530718bb9a592406",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "resume-evidence-review",
+      "description": "Review or tailor a resume by linking each claim to verifiable candidate evidence and role requirements; not fabricated ATS scoring or personal screening answers.",
+      "bundle": "product-professional",
+      "card": "skills/resume-evidence-review/SKILL.md",
+      "sha256": "b77f94fd691702fee000408c6e289bc1f3d89681287c1eab4214a900dd72e8c4",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "technical-documentation",
+      "description": "Write or audit a developer procedure, API guide, runbook or handover using verified versions and reproducible examples.",
+      "bundle": "product-professional",
+      "card": "skills/technical-documentation/SKILL.md",
+      "sha256": "c2ba5e18ada6b5d3d032f4c8666ff6c4512dfd6cd1f018973dc30d652ec08a86",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "technical-seo-audit",
+      "description": "Audit a site's technical discoverability and indexing signals against official search guidance; not guaranteed ranking or manipulative SEO.",
+      "bundle": "product-professional",
+      "card": "skills/technical-seo-audit/SKILL.md",
+      "sha256": "aaba2f44f66d3b1a12220cbe4dad78f11ba273c5cd4d3f1d1b92101a46585d55",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ux-journey-mapping",
+      "description": "Map user journeys from observed actions, touchpoints and outcomes; use for journey gaps and service workflow analysis, not unverified persona invention.",
+      "bundle": "product-professional",
+      "card": "skills/ux-journey-mapping/SKILL.md",
+      "sha256": "9531f36cb9d0a64634908c43e2d4d3f127c8d17c3745feac6698668cd7d002ae",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "android-build-variants-signing",
+      "description": "Configure Android Gradle build types, product flavors, variant artifacts and signing without exposing keys or promoting production.",
+      "bundle": "platform-engineering",
+      "card": "skills/android-build-variants-signing/SKILL.md",
+      "sha256": "1bf79a4100625e420f102f1ffca2d0121d81f561b345c41895704d9753cc305c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "android-lifecycle-restoration",
+      "description": "Repair Android Activity/Fragment/ViewModel state restoration through recreation, backgrounding and process loss; not generic UI state design.",
+      "bundle": "platform-engineering",
+      "card": "skills/android-lifecycle-restoration/SKILL.md",
+      "sha256": "592e245b0a57651e9abcd315a45550feb0c413cc174e87d3451464776041e66c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "android-performance-profiling",
+      "description": "Investigate Android runtime bottlenecks and memory/resource behavior with profiling and representative build evidence.",
+      "bundle": "platform-engineering",
+      "card": "skills/android-performance-profiling/SKILL.md",
+      "sha256": "eb4056767bae471790bb5badf95c23dcdb0e3f94b20872cf8b38e1e76df61175",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "android-view-list-binding",
+      "description": "Implement or debug RecyclerView and legacy View list adapter binding, item identity and recycled state; not visual layout design.",
+      "bundle": "platform-engineering",
+      "card": "skills/android-view-list-binding/SKILL.md",
+      "sha256": "770a6795c1f710f21248734c0e3acc10aab5606e11058a19896a72e7dbed5146",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ci-workflow-verification",
+      "description": "Author or audit GitHub Actions CI workflows for reproducible build/test gates and least-privilege execution; not release readiness claims.",
+      "bundle": "platform-engineering",
+      "card": "skills/ci-workflow-verification/SKILL.md",
+      "sha256": "edc6b8ccfa81d932e9b15d82d95acfe278807864f0ca60dbff71e15495e960ee",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "compose-render-performance",
+      "description": "Diagnose Jetpack Compose rendering, recomposition and lazy-list performance with measured evidence; not atomic component design.",
+      "bundle": "platform-engineering",
+      "card": "skills/compose-render-performance/SKILL.md",
+      "sha256": "1a718ad985283c6f4f0b8f5455d1acedf821813d837f2af504b032824b7ebffb",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "container-image-build",
+      "description": "Build or review Docker images using minimal reproducible stages, runtime configuration and isolated test; not cloud deployment.",
+      "bundle": "platform-engineering",
+      "card": "skills/container-image-build/SKILL.md",
+      "sha256": "7e156aff05c5ac8ce0101a3f3ce0e6c5ff7e68075ec343d8991432bbb9160d99",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "csv-ingestion-validation",
+      "description": "Implement robust CSV/tabular import with explicit parsing, field schema, quarantine and reconciliation; not generic analytics or query safety.",
+      "bundle": "platform-engineering",
+      "card": "skills/csv-ingestion-validation/SKILL.md",
+      "sha256": "01185edc8b71421dfef8df44050e0fd585ce2b6cf57155ff3c1a71f067d87aaf",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "git-regression-bisect",
+      "description": "Locate a deterministic regression with Git history and bisect without altering shared branches or uncommitted user work.",
+      "bundle": "platform-engineering",
+      "card": "skills/git-regression-bisect/SKILL.md",
+      "sha256": "5b689bad1f54ff62e4c9a52c2ea897b99821289b30e772482fd35fe74bed9f40",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "git-safe-revert",
+      "description": "Undo a committed change using Git revert and verification, without rewriting shared history or hiding unrelated changes.",
+      "bundle": "platform-engineering",
+      "card": "skills/git-safe-revert/SKILL.md",
+      "sha256": "f191fea21bb288a80e7afe28eaeef19708d45ecd97c67b6850afc9b452827dc4",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "http-cache-revalidation",
+      "description": "Design or diagnose HTTP cache behavior, ETags, revalidation and content visibility; not SEO or authentication design.",
+      "bundle": "platform-engineering",
+      "card": "skills/http-cache-revalidation/SKILL.md",
+      "sha256": "cdb3cd6827e9b14fb81915bbbaa2ac4eb91211ff1334a9a360a1e553a85e5b29",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "incident-triage-and-recovery",
+      "description": "Triage a service incident, preserve evidence, coordinate safe mitigations and document recovery; not speculative root-cause diagnosis or automatic production changes.",
+      "bundle": "platform-engineering",
+      "card": "skills/incident-triage-and-recovery/SKILL.md",
+      "sha256": "d6c78c964cd886b3ad7df0ebec6cfd63ce1711d97c1d8a4ea2c60224d90c1fe9",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ios-archive-distribution",
+      "description": "Prepare and verify Xcode archive/TestFlight distribution candidate with signing, provisioning and version evidence; not App Store publishing.",
+      "bundle": "platform-engineering",
+      "card": "skills/ios-archive-distribution/SKILL.md",
+      "sha256": "0be9fe74c2681d658a493bcede1d1272d65df9c7f98dadec0d44172841117664",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "kotlin-multiplatform-boundaries",
+      "description": "Implement Kotlin Multiplatform source-set sharing and platform implementations while preserving mobile platform-specific APIs.",
+      "bundle": "platform-engineering",
+      "card": "skills/kotlin-multiplatform-boundaries/SKILL.md",
+      "sha256": "e067daf698a267d4937468e51838f8b51653df879c7b43349d17ce8e3a5eb0b2",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "kubernetes-rollout-validation",
+      "description": "Assess and rehearse Kubernetes Deployment rollouts, readiness/liveness and rollback in an authorized cluster; not broad cloud architecture.",
+      "bundle": "platform-engineering",
+      "card": "skills/kubernetes-rollout-validation/SKILL.md",
+      "sha256": "7bee968097c319813a9af365a0c2658938ece75d575152afd1a04a7428139043",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "node-event-loop-performance",
+      "description": "Diagnose Node.js request handlers blocking the event loop or worker pool; not general concurrency architecture.",
+      "bundle": "platform-engineering",
+      "card": "skills/node-event-loop-performance/SKILL.md",
+      "sha256": "d85bbbfad490d100f42c891a5d9de33ecf9619f28f9e3c1e96fc7a947af81042",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "observability-signal-design",
+      "description": "Design and validate correlated metrics, logs and traces for diagnosing engineering systems; not audit-log security or generic analytics.",
+      "bundle": "platform-engineering",
+      "card": "skills/observability-signal-design/SKILL.md",
+      "sha256": "f4aac0eaeecb0b74bc8966a7ce3fe16fa38f75553f6a9b9a49a4a5ac508b8e2c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "playwright-test-fixture-isolation",
+      "description": "Design repeatable Playwright test fixtures, isolated browser contexts and retry discipline; not user journey test design.",
+      "bundle": "platform-engineering",
+      "card": "skills/playwright-test-fixture-isolation/SKILL.md",
+      "sha256": "7036e74e3910f83568ae1da62b3b9d8e64e456b8b4f7a946a666409c762ca220",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "postgres-online-schema-change",
+      "description": "Plan PostgreSQL schema changes with locking, compatibility, backfill, validation and rollback; not generic DB design.",
+      "bundle": "platform-engineering",
+      "card": "skills/postgres-online-schema-change/SKILL.md",
+      "sha256": "53b5178f5ee63ed5f3e404f1679de73f202084e720f4667509e3ff0ef89cbe60",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "postgres-query-plan-analysis",
+      "description": "Investigate PostgreSQL slow queries using explain plans, index trade-offs and measured workload context.",
+      "bundle": "platform-engineering",
+      "card": "skills/postgres-query-plan-analysis/SKILL.md",
+      "sha256": "f3078c3b0593e632eb1a085571c0c2b29c4ff25527efa90b32ad13ed6c0ed834",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "react-hydration-diagnostics",
+      "description": "Diagnose React server/client hydration mismatches in SSR applications; not general side-effect management.",
+      "bundle": "platform-engineering",
+      "card": "skills/react-hydration-diagnostics/SKILL.md",
+      "sha256": "a2eb013cb2ac77142152083a5fe09bb1f1de1934e4fe633fec2c87a47ea61f1c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "react-native-native-bridge",
+      "description": "Implement or review a React Native JavaScript/native module boundary in the project's actual architecture.",
+      "bundle": "platform-engineering",
+      "card": "skills/react-native-native-bridge/SKILL.md",
+      "sha256": "a4e909004b4c4ff6f18c5439817e90cacdf7508e782c2ac0007d54b8d7e20aac",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "room-database-migration",
+      "description": "Design and validate Android Room schema migrations and upgrade paths with preservation of existing records.",
+      "bundle": "platform-engineering",
+      "card": "skills/room-database-migration/SKILL.md",
+      "sha256": "94c88c0523cbb85d43fd8568a2c772262e078431efcca659c9e88d491b9b1593",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "swiftui-model-lifecycle",
+      "description": "Implement or debug SwiftUI model identity, observation and lifecycle of stateful views; not framework-independent state design.",
+      "bundle": "platform-engineering",
+      "card": "skills/swiftui-model-lifecycle/SKILL.md",
+      "sha256": "12e6cdb984f7305c2e4a9aeadaf63266e82f9d0c920838c793590c6ce7985668",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "agent-behavior-evaluation",
+      "description": "Use when building an evaluation suite for agent behavior, tool selection, safety boundaries, regressions and evidence-based completion.",
+      "bundle": "agent-data",
+      "card": "skills/agent-behavior-evaluation/SKILL.md",
+      "sha256": "628d5fffbd92e23e8ac1bb38ba7d80d1203167ed47e0163bc287a27046472732",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "agent-memory-lifecycle",
+      "description": "Use when creating or reviewing agent memory, checkpoints, context retrieval, retention, or correction behavior.",
+      "bundle": "agent-data",
+      "card": "skills/agent-memory-lifecycle/SKILL.md",
+      "sha256": "731f6b540246165b1e6db3da69e9e7e1a7d6d95b66335202b42741ed47c88059",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "agent-skill-authoring",
+      "description": "Use when designing, revising or validating a portable contextual Agent Skill; not when building a new autonomous service.",
+      "bundle": "agent-data",
+      "card": "skills/agent-skill-authoring/SKILL.md",
+      "sha256": "91ec79608c0330528ba12b59455412ff334bb6792784e1a702275ffacbf66ad6",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "agent-workflow-orchestration",
+      "description": "Use when coordinating multiple agent or tool steps with dependencies, budgets, independent reviews or resumable handoffs.",
+      "bundle": "agent-data",
+      "card": "skills/agent-workflow-orchestration/SKILL.md",
+      "sha256": "ebf5e8d03e3a96bef7fa97daa022f483d87193dabc9d2066596ad58e71611500",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ai-model-selection-and-routing",
+      "description": "Use when comparing LLM or ML model candidates, routing by task complexity, local-vs-hosted tradeoffs and fallback selection.",
+      "bundle": "agent-data",
+      "card": "skills/ai-model-selection-and-routing/SKILL.md",
+      "sha256": "8d24fc08d751d4ec840ec3ce31e42b310f71a57cbfcbbc8eb5013defecfd7cae",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "analytical-metric-validation",
+      "description": "Use when auditing SQL analytics, KPI definitions, cohort comparisons, weighted aggregates, denominator consistency and dashboard correctness.",
+      "bundle": "agent-data",
+      "card": "skills/analytical-metric-validation/SKILL.md",
+      "sha256": "8b7ffabd675658d5a26b59406c271d4e0949ece9d550c459c6857650f818c836",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "browser-automation-boundaries",
+      "description": "Use when automating authorized browser interactions, forms, account-specific flows, external actions and safe handoffs; not a test assertion workflow alone.",
+      "bundle": "agent-data",
+      "card": "skills/browser-automation-boundaries/SKILL.md",
+      "sha256": "f132d94a0451f6078e358bdd2d16dc975b78d8deaef91eb46960a03ffa40cddc",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-lineage-and-provenance",
+      "description": "Use when tracing data origin, transformations, ownership, versions and derived outputs for audit, incident diagnosis or reproducible analysis.",
+      "bundle": "agent-data",
+      "card": "skills/data-lineage-and-provenance/SKILL.md",
+      "sha256": "470759e232cd9fb55ec8ff93a9618e645eed60a5f1bafceca373ed96c958f303",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-pipeline-idempotency",
+      "description": "Use when designing batch/stream data pipelines, ETL/ELT retries, backfills, partial failure recovery and atomic data publication.",
+      "bundle": "agent-data",
+      "card": "skills/data-pipeline-idempotency/SKILL.md",
+      "sha256": "76d88aea884885b086718deeeee035f53254457b762e6a07212e4033c2a42a28",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-quality-contract",
+      "description": "Use when specifying and validating dataset schema, uniqueness, null semantics, completeness, freshness, range and referential integrity before consumption.",
+      "bundle": "agent-data",
+      "card": "skills/data-quality-contract/SKILL.md",
+      "sha256": "2dedb2980eddf9692fbd6a975a5ee43fd767aca3c8bdb507857907b101af33bd",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "llm-prompt-injection-defense",
+      "description": "Use when threat-modeling generative AI apps against indirect prompt injection, exfiltration attempts, tool misuse and untrusted retrieved content.",
+      "bundle": "agent-data",
+      "card": "skills/llm-prompt-injection-defense/SKILL.md",
+      "sha256": "6be9ad0f0d75c182165c9dfd8982e9445a7748ffccba9cf894fb1068f21e1ebe",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "mcp-tool-integration-review",
+      "description": "Use when designing or reviewing MCP client/server capabilities, schemas, transport, authorization, tool result handling and approval boundaries.",
+      "bundle": "agent-data",
+      "card": "skills/mcp-tool-integration-review/SKILL.md",
+      "sha256": "5875f113eab5a7b7a5a8d9d7c34d323b71cd1086166f9a75685b6c71553b2b7f",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ml-experiment-reproducibility",
+      "description": "Use when designing or reviewing machine-learning experiments, train/validation/test split strategy, leakage controls and trial tracking.",
+      "bundle": "agent-data",
+      "card": "skills/ml-experiment-reproducibility/SKILL.md",
+      "sha256": "92d57d1f6d4679d1b6664ba6c9608e04224a399722ece5cf9bbcca7e398cf6fe",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "model-drift-monitoring",
+      "description": "Use when establishing monitoring for deployed model data drift, task quality, calibration, feedback delay, degradation and safe rollback.",
+      "bundle": "agent-data",
+      "card": "skills/model-drift-monitoring/SKILL.md",
+      "sha256": "0611207f18f6bd0dab33a4224df471b3e381c66f7b296736f63e654649afb71b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "model-serving-readiness",
+      "description": "Use when preparing a trained or downloaded model for local or hosted inference deployment, batching, concurrency, resource use, observability and rollback.",
+      "bundle": "agent-data",
+      "card": "skills/model-serving-readiness/SKILL.md",
+      "sha256": "710bca039ad56b67ca9fcaedb5f718059636a6354fb0ab2702225c8341babfe8",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "prompt-contract-design",
+      "description": "Use when developing prompts for structured LLM tasks, prompt versioning, extraction, generation or controlled decision support.",
+      "bundle": "agent-data",
+      "card": "skills/prompt-contract-design/SKILL.md",
+      "sha256": "637e13ef7fdc24669e1dccdcaa4778d431caa2f230de6ada2aae62d80afd282a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "rag-grounded-answer-review",
+      "description": "Use when evaluating or implementing answers grounded in retrieved evidence, citations, conflicting sources and abstention.",
+      "bundle": "agent-data",
+      "card": "skills/rag-grounded-answer-review/SKILL.md",
+      "sha256": "d45da0c33d3dd57e53fb68e1bc27b0c71c9b2c6c5b8e22ded44b3e264393692a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "retrieval-index-design",
+      "description": "Use when designing document ingestion, chunking, embedding, metadata filters, lexical/hybrid retrieval and access-aware indexing for retrieval-augmented systems.",
+      "bundle": "agent-data",
+      "card": "skills/retrieval-index-design/SKILL.md",
+      "sha256": "41c5abf39c9046ce47bdc9c5bb6147d8b5220527bbb0964c32559a9710b26778",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "scheduled-automation-safety",
+      "description": "Use when implementing recurring or event-driven workflows, monitoring loops, reminders, retries, cancellation and bounded background actions.",
+      "bundle": "agent-data",
+      "card": "skills/scheduled-automation-safety/SKILL.md",
+      "sha256": "b5af063757f7384678a1d146bb1d01fd3a6b08a7bb823464b184aa9744cbf920",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "visualization-data-integrity",
+      "description": "Use when checking the data behind charts or interactive reports: selection, aggregation, missingness, scales, tooltips, filters and accessible tabular equivalence.",
+      "bundle": "agent-data",
+      "card": "skills/visualization-data-integrity/SKILL.md",
+      "sha256": "95a74c0c153694da8d10046be31de280c046897f0efeafbf0850a1f7d47e63b1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "2d-character-animation",
+      "description": "Animate original illustrated characters with pose design, consistency, arcs, timing, lip-sync planning and shot-by-shot validation.",
+      "bundle": "creative-media",
+      "card": "skills/2d-character-animation/SKILL.md",
+      "sha256": "708a4d734f63c0a433a0d37f9895527f07137bb0be60970bcdacf7024f37ceb9",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-animation-and-render-pipeline",
+      "description": "Build a reproducible render and animation delivery process with staged tests, frame recovery and visual continuity.",
+      "bundle": "creative-media",
+      "card": "skills/3d-animation-and-render-pipeline/SKILL.md",
+      "sha256": "d94d4ce576cd06792944c97857b4aa3595cb63a6aa4c5603ec1c2029eeb8a0f1",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-character-rigging",
+      "description": "Rig an original stylized character with repeatable hierarchy, deformation controls, pose verification and target-safe exports.",
+      "bundle": "creative-media",
+      "card": "skills/3d-character-rigging/SKILL.md",
+      "sha256": "d52d4a4c613f5532a79e4d514b18fffdcf8ece6d69199cf92b7d9c9afbb855ea",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-lighting-and-camera",
+      "description": "Light and frame original 3D subjects with clear silhouette, motivated shadows, exposure and reproducible render settings.",
+      "bundle": "creative-media",
+      "card": "skills/3d-lighting-and-camera/SKILL.md",
+      "sha256": "fe0ca062d4ea3e91113355cbd49c059e9ca002908ec4d583f95bef5e586615ad",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-material-and-shader-design",
+      "description": "Design physically plausible or intentionally stylized 3D materials using measured appearance, material semantics and shader performance checks.",
+      "bundle": "creative-media",
+      "card": "skills/3d-material-and-shader-design/SKILL.md",
+      "sha256": "d8f44cc76fe5b5452d26ffa580d8522d5750b7dacaeb37a28d08b19493859310",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-mesh-modeling",
+      "description": "Build and critique original 3D geometry with silhouette, topology, scale and export validation for visual scenes.",
+      "bundle": "creative-media",
+      "card": "skills/3d-mesh-modeling/SKILL.md",
+      "sha256": "25167ae4c56c7c3bd76da25c9c74e7d9d12b9d68b85271cde9d29510eb405f35",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-scene-planning",
+      "description": "Plan a 3D visual scene, camera coverage, asset scope, unit conventions and resource budget for original creative work.",
+      "bundle": "creative-media",
+      "card": "skills/3d-scene-planning/SKILL.md",
+      "sha256": "cd7965681a2f57cb2eb2a21dc6f24ecf41f3bb29838b323c5c4ede1ccfa344b5",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-uv-and-texture-production",
+      "description": "Create UV layouts, bake texture maps, preserve texture color space and inspect seams for original or licensed 3D assets.",
+      "bundle": "creative-media",
+      "card": "skills/3d-uv-and-texture-production/SKILL.md",
+      "sha256": "721af1437bc6f49196375923139194da9eea48d247c70ae3e274d4281f71a489",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "creative-asset-rights-and-provenance",
+      "description": "Track provenance, consent, licenses, attribution, modifications and distribution permissions for visual, audio, type and 3D creative assets.",
+      "bundle": "creative-media",
+      "card": "skills/creative-asset-rights-and-provenance/SKILL.md",
+      "sha256": "16e9c52e07dc1434a3a48e48c16fe701a8fd7bcacaf5d30af9743a3757b6340f",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "creative-media-release-qa",
+      "description": "Validate creative media deliverables against scope, permissions, technical integrity, visual/sound quality, accessibility and target playback before release.",
+      "bundle": "creative-media",
+      "card": "skills/creative-media-release-qa/SKILL.md",
+      "sha256": "17c287af2c3a50808c61503602ae0021bd18b8108a12c1c5037dfcdf30ae67a4",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dialogue-recording-and-editing",
+      "description": "Capture, edit and prepare intelligible original or authorized spoken dialogue with natural performance, consent, audio repair and verification.",
+      "bundle": "creative-media",
+      "card": "skills/dialogue-recording-and-editing/SKILL.md",
+      "sha256": "99aa6601b672f0791f3298d436d35bb7640fac32cf42a52b4763c318b9a731aa",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "game-interface-and-accessibility",
+      "description": "Design clear game menus, heads-up displays, nonviolent gameplay controls and accessible keyboard/controller/touch navigation.",
+      "bundle": "creative-media",
+      "card": "skills/game-interface-and-accessibility/SKILL.md",
+      "sha256": "fcfacaf3b8ea712d9b113b041df6c8bb4895cc6361090e0a6a06441a606dcf65",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "illustration-and-character-development",
+      "description": "Develop original illustrations and characters using visual exploration, composition, asset consistency, rights clearance and export specifications.",
+      "bundle": "creative-media",
+      "card": "skills/illustration-and-character-development/SKILL.md",
+      "sha256": "7033f7829077b44849f348aa5f49c36976b560bf308212ab845802e584a44d77",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "image-processing-and-retouching",
+      "description": "Process authorized images nondestructively with color and resolution management, truthful retouching, metadata hygiene and target export checks.",
+      "bundle": "creative-media",
+      "card": "skills/image-processing-and-retouching/SKILL.md",
+      "sha256": "469204bf12b8c463f4902654aadb3a324c6a88914ebcfda2ef454918bbc07d8d",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "motion-graphics-production",
+      "description": "Produce original title sequences, kinetic typography, diagrams and motion graphics for video with precise timing, legibility and reduced-distraction checks.",
+      "bundle": "creative-media",
+      "card": "skills/motion-graphics-production/SKILL.md",
+      "sha256": "5f0786e4fa5e991cf4618cbe211a52c842b4c5a8db07c02b40c23a54ed82de97",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "nonviolent-game-loop-and-level-design",
+      "description": "Design safe nonviolent puzzle, simulation, exploration or educational games with meaningful loops, fair progression and testable balance.",
+      "bundle": "creative-media",
+      "card": "skills/nonviolent-game-loop-and-level-design/SKILL.md",
+      "sha256": "0096441ca1646b211ef7092e479e783646855b3049527fa6fcd360f4e64d363e",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "presentation-and-document-layout",
+      "description": "Design professional original presentations and documents with structured narrative, typographic hierarchy, truthful visuals, pagination and accessible reading order.",
+      "bundle": "creative-media",
+      "card": "skills/presentation-and-document-layout/SKILL.md",
+      "sha256": "fa23f2ef208940593caabf794b53dd7b9ae9bc20f9e139e87badcf76757d9c60",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "sound-design-and-mix-delivery",
+      "description": "Plan and mix original non-musical sound effects, ambience, spoken audio and authorized music while preserving intelligibility, loudness and rights.",
+      "bundle": "creative-media",
+      "card": "skills/sound-design-and-mix-delivery/SKILL.md",
+      "sha256": "8d3ff231b075df30121618f1029d9752c96d9ad281f481bb62afb270147c4da3",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "storyboard-and-shot-design",
+      "description": "Plan original audiovisual stories with scene beats, shot continuity, timing, production constraints and accessible narrative.",
+      "bundle": "creative-media",
+      "card": "skills/storyboard-and-shot-design/SKILL.md",
+      "sha256": "9fb31e388760f641892b31842581888ea80d4c3d84aa6e74d6bb5089e60a71a6",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "video-color-grading",
+      "description": "Correct and grade authorized footage with color management, scopes, shot matching, output verification and a truthful editorial intent.",
+      "bundle": "creative-media",
+      "card": "skills/video-color-grading/SKILL.md",
+      "sha256": "cb2a700dec81f16cad27e6effe21d42ce264f5943db63273a2392356fb4ba3bf",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "video-editing-and-continuity",
+      "description": "Edit authorized footage into coherent video with timeline organization, continuity, audio sync, narrative pacing and reproducible exports.",
+      "bundle": "creative-media",
+      "card": "skills/video-editing-and-continuity/SKILL.md",
+      "sha256": "0f976a37553f09476e53b0c6e4c3f55919ab47038c48c414eca52b87f0fcd67a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "accounting-record-reconciliation",
+      "description": "Use when reconciling supplied financial records, invoices, statements or ledger extracts for educational or internal reporting support, without moving funds or giving tax advice.",
+      "bundle": "business-operations",
+      "card": "skills/accounting-record-reconciliation/SKILL.md",
+      "sha256": "9a147733803c56bde9be5c389f2f555a7ec9585e4b07e496049c43bec2c94fef",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "contract-and-policy-issue-spotting",
+      "description": "Use when reading an authorized contract or policy to identify obligations, dates, unclear clauses or questions for qualified professional review, not to give legal advice.",
+      "bundle": "business-operations",
+      "card": "skills/contract-and-policy-issue-spotting/SKILL.md",
+      "sha256": "1a1d67b824d78e2be07a31608c8a78cfdfbbc2cfa22b61e9bb904cbc83ffd084",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "conversion-funnel-analysis",
+      "description": "Use when diagnosing funnel drop-off across acquisition, signup, onboarding or purchase using aggregate behavior and defined conversions.",
+      "bundle": "business-operations",
+      "card": "skills/conversion-funnel-analysis/SKILL.md",
+      "sha256": "a331ef78ee41dcb0430ea2bc55d3b76ad1acc7a82dd835bfaaaca94c5e39be10",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "crm-pipeline-hygiene",
+      "description": "Use when cleaning or reviewing CRM pipeline records, stage consistency, duplicates, follow-up status and ownership.",
+      "bundle": "business-operations",
+      "card": "skills/crm-pipeline-hygiene/SKILL.md",
+      "sha256": "6fa828ae39ef98bdb88d0fde52d5730f3af4edf4f2c6b4eb57e01384f0fa80b7",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "customer-support-triage",
+      "description": "Use when classifying inbound support cases, preparing responses, escalating defects or coordinating incident/customer follow-up.",
+      "bundle": "business-operations",
+      "card": "skills/customer-support-triage/SKILL.md",
+      "sha256": "bd00b900e1cf7cc219716f951c5eaf9c3555337882dc37fd2f0f5c2c8328e991",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "document-accessibility-audit",
+      "description": "Use when checking accessibility of documents, PDF exports, spreadsheets or presentation files rather than interactive web UI.",
+      "bundle": "business-operations",
+      "card": "skills/document-accessibility-audit/SKILL.md",
+      "sha256": "729cc0cbf5420a0cb9e8f9481e7aa4610f0396fd8b6fbc72003a18177577b89b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "document-production",
+      "description": "Use when preparing a polished report, policy, brief, printable document or editable office deliverable from approved source material.",
+      "bundle": "business-operations",
+      "card": "skills/document-production/SKILL.md",
+      "sha256": "3e1d67945d847730ea08f9c9c43ece0a873fb9a9f4678dee172dbd35cfbe1d31",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "editorial-accuracy-review",
+      "description": "Use when editing a draft for clarity, factual accuracy, tone, consistency, grammar, citations or publication readiness without changing its authorial intent.",
+      "bundle": "business-operations",
+      "card": "skills/editorial-accuracy-review/SKILL.md",
+      "sha256": "25f274384534a0b6efe9f42f5f5be53067c7023e21b1fb262ff87c55c05a7014",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "editorial-content-calendar",
+      "description": "Use when scheduling original editorial topics across channels, assigning production owners, reviewing dependencies or planning publishing cadence.",
+      "bundle": "business-operations",
+      "card": "skills/editorial-content-calendar/SKILL.md",
+      "sha256": "30fec3bad5b628f5108da0c11c4fa80f20d473ef5cb26a3702968621560ac88c",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "employee-onboarding-plan",
+      "description": "Use when preparing role-specific employee onboarding, access request checklist, training sequence and handoff for a new team member.",
+      "bundle": "business-operations",
+      "card": "skills/employee-onboarding-plan/SKILL.md",
+      "sha256": "e56699380d77abdce5b7aeb4729ea31f8e3e65216273ff475e67f500a3c6b1f1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "financial-scenario-modeling",
+      "description": "Use when building educational budgets, cash-flow forecasts, break-even or scenario comparisons from user-supplied assumptions, without securities advice or transactions.",
+      "bundle": "business-operations",
+      "card": "skills/financial-scenario-modeling/SKILL.md",
+      "sha256": "ec655cf29d6e5ecdfaf4c71e112bc0d32c12680829b46f4c810f88f71abae453",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "knowledge-base-governance",
+      "description": "Use when constructing or maintaining a knowledge base, searchable internal documentation, decision records, ownership or content freshness across teams.",
+      "bundle": "business-operations",
+      "card": "skills/knowledge-base-governance/SKILL.md",
+      "sha256": "2c5bcce62f4f6f8f6a6a7a836456644bd74bfa5adc19e0ae57db57d78c4e1f59",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "learning-module-design",
+      "description": "Use when designing structured learning modules, training exercises, assessments and progression for learners based on approved objectives.",
+      "bundle": "business-operations",
+      "card": "skills/learning-module-design/SKILL.md",
+      "sha256": "47703ca428bfe412807a97e93525fc2b6fe4066ffe4ddc82f98771fda9b5fb1c",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "marketing-performance-attribution",
+      "description": "Use when measuring campaign effectiveness, comparing marketing channels, attribution, acquisition costs or engagement from authorized analytics data.",
+      "bundle": "business-operations",
+      "card": "skills/marketing-performance-attribution/SKILL.md",
+      "sha256": "831d8d5eb8f23f9584de9d9abff019b0fa45e2d373c7f15f77228c584a785727",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "operational-runbook-handoff",
+      "description": "Use when developing a repeatable operational procedure, service ownership handoff, routine maintenance or on-call runbook, distinct from system architecture documentation.",
+      "bundle": "business-operations",
+      "card": "skills/operational-runbook-handoff/SKILL.md",
+      "sha256": "82f4ed8c8f2e386fabfae0b7b59a0d933b845316c356d6ef184bf897ef22b1f7",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "presentation-decision-story",
+      "description": "Use when creating or revising a presentation for a business decision, stakeholder briefing, training or project review.",
+      "bundle": "business-operations",
+      "card": "skills/presentation-decision-story/SKILL.md",
+      "sha256": "721b943df932b2ef67d62fd47dd29f1546096420a9072207249eab6fa5006665",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "project-dependency-scheduling",
+      "description": "Use when building a project timeline, milestone plan, delivery dependencies, critical path or schedule recovery rather than prioritizing backlog features.",
+      "bundle": "business-operations",
+      "card": "skills/project-dependency-scheduling/SKILL.md",
+      "sha256": "44bc3b5661cca9b9a4d733d6a5fc735bc223afdfba0b64c5c8122d661625a8d1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "recruitment-process-coordination",
+      "description": "Use when coordinating candidate pipeline, interview scheduling, recruiting status, communications draft and requisition handoffs from employer side.",
+      "bundle": "business-operations",
+      "card": "skills/recruitment-process-coordination/SKILL.md",
+      "sha256": "fcb312f917b09a595b1d32eca4ffcd06bc5a41549c4103e21a7f422b22be5d12",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "sales-opportunity-qualification",
+      "description": "Use when evaluating business prospects or inbound opportunities, preparing discovery briefs and deciding whether a lead is a feasible fit, without sending outreach.",
+      "bundle": "business-operations",
+      "card": "skills/sales-opportunity-qualification/SKILL.md",
+      "sha256": "ee2e649269baae858d8aceaa3d7623d258292796f54e60c2118d6d9c47891a75",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "search-performance-analysis",
+      "description": "Use when investigating organic search performance trends, search queries, pages, impressions, clicks and index visibility rather than auditing technical site configuration.",
+      "bundle": "business-operations",
+      "card": "skills/search-performance-analysis/SKILL.md",
+      "sha256": "fd86f38f8666ef7e3100d11df60f7f2ff66344b2130ed8d32087a5c5490b2c7a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "spreadsheet-model-quality",
+      "description": "Use when building or auditing spreadsheets with formulas, validation, summaries, reconciliation between sheets or model handoff.",
+      "bundle": "business-operations",
+      "card": "skills/spreadsheet-model-quality/SKILL.md",
+      "sha256": "55a051180698caa7e55440508df7b4a701cb235c3bfa01f9aaa7c546568ec95a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "structured-interview-design",
+      "description": "Use when designing job-related structured interviews, assessment rubrics, evaluator calibration or fair hiring process without deciding eligibility or selection autonomously.",
+      "bundle": "business-operations",
+      "card": "skills/structured-interview-design/SKILL.md",
+      "sha256": "73bedbe7afa75e043c75fad170087dbb75bcbe995c688ead6fab435440a1fdc4",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "bash-safe-command-arguments",
+      "description": "Write Bash automation with safe quoting, explicit exit semantics and bounded destructive actions.",
+      "bundle": "language-framework",
+      "card": "skills/bash-safe-command-arguments/SKILL.md",
+      "sha256": "ecb0cc032d7c65a458e811e7645e89a14cf3618ec712da190926ac07ebd0ffc2",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "cpp-resource-ownership-raii",
+      "description": "Implement C++ RAII and clear resource ownership with smart pointers/value semantics; not general OOP refactoring.",
+      "bundle": "language-framework",
+      "card": "skills/cpp-resource-ownership-raii/SKILL.md",
+      "sha256": "c6040c8154f630de5fe9b640ccd3e42719933383a88e6c18fa60e58f2a4e643a",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "csharp-nullable-reference-contracts",
+      "description": "Implement C# nullable reference type contracts and flow analysis for real boundary data.",
+      "bundle": "language-framework",
+      "card": "skills/csharp-nullable-reference-contracts/SKILL.md",
+      "sha256": "fd6450dc61c5bf182b1566b9638cf394ed5d3a2d882c8500dec96692f1cfa183",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dotnet-cooperative-cancellation",
+      "description": "Implement .NET async cancellation propagation, task ownership and cleanup without blocking threads.",
+      "bundle": "language-framework",
+      "card": "skills/dotnet-cooperative-cancellation/SKILL.md",
+      "sha256": "beb7a547bb0539beeadda1456dbb5b19f7be13b371b593ab6f831c75dea56761",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "go-context-propagation",
+      "description": "Implement Go context propagation, deadlines and cancellation through service calls without goroutine leaks.",
+      "bundle": "language-framework",
+      "card": "skills/go-context-propagation/SKILL.md",
+      "sha256": "110dc4d774e1b4ce50bfb61c807b69f07693e97cb25c461ed3079a11f94ebebe",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "go-error-chain-contracts",
+      "description": "Implement idiomatic Go error wrapping, sentinel matching and typed error handling without losing cause.",
+      "bundle": "language-framework",
+      "card": "skills/go-error-chain-contracts/SKILL.md",
+      "sha256": "dc8176a11721db713fb03cb8b0db7500cc7556922e427d1752f473cfb4042aaa",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "java-completablefuture-composition",
+      "description": "Compose Java CompletableFuture stages with explicit executors, failure handling and cancellation limits.",
+      "bundle": "language-framework",
+      "card": "skills/java-completablefuture-composition/SKILL.md",
+      "sha256": "532d6f4a1e30e66f948ce3ee0ea55cdadeee69de44694825dc2eaad52153e304",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "java-resource-lifecycle",
+      "description": "Implement Java resource ownership and exception handling with try-with-resources and explicit cleanup; not generic SOLID design.",
+      "bundle": "language-framework",
+      "card": "skills/java-resource-lifecycle/SKILL.md",
+      "sha256": "bfe794781fc6a57703f4d4adc02fac0a36ee99e040ae9533aeef3ccd8096dc94",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "javascript-promise-cancellation",
+      "description": "Implement JavaScript Promise orchestration with abort-aware fetch, explicit result handling and cleanup; not broad UI side-effect architecture.",
+      "bundle": "language-framework",
+      "card": "skills/javascript-promise-cancellation/SKILL.md",
+      "sha256": "017ed4726676ad12004b7a5bf08323aa08fdf0f0b2e9ef03277323fe55f1a3b9",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "kotlin-coroutine-scope-lifetime",
+      "description": "Implement Kotlin structured coroutine scopes with cooperative cancellation, supervisor choice and dispatcher awareness.",
+      "bundle": "language-framework",
+      "card": "skills/kotlin-coroutine-scope-lifetime/SKILL.md",
+      "sha256": "2131698e3bcbd92e162739ea0a14e59416634c84848a7d77ff150c0ccb499943",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "kotlin-nullable-domain-models",
+      "description": "Model Kotlin optionality and finite domain variants with null safety, sealed types and explicit validation; not broad idiom review.",
+      "bundle": "language-framework",
+      "card": "skills/kotlin-nullable-domain-models/SKILL.md",
+      "sha256": "11e1479a6623b0ea8681563d5a41f59da56ff40563f10351e71cdb8d8dadaf4d",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "package-version-and-build",
+      "description": "Plan package build metadata, dependency compatibility and version changes without publishing or introducing untrusted dependencies.",
+      "bundle": "language-framework",
+      "card": "skills/package-version-and-build/SKILL.md",
+      "sha256": "2e6fb0d342a0c50e5a81695eb28db7db822ce84a11c5d2b4955a492e2e75fa57",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "python-async-task-lifetime",
+      "description": "Implement Python asyncio task lifetime, cancellation and timeout handling with explicit ownership; not Node performance or general concurrency design.",
+      "bundle": "language-framework",
+      "card": "skills/python-async-task-lifetime/SKILL.md",
+      "sha256": "cbaf8e8575803dabb93a949833513171d93941fe253cf818f81d0046758b255c",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "python-typed-boundaries",
+      "description": "Implement Python typed boundaries using precise annotations, Protocols or TypedDicts and runtime validation where needed; not generic resume-like type review.",
+      "bundle": "language-framework",
+      "card": "skills/python-typed-boundaries/SKILL.md",
+      "sha256": "1aae579bfb8cd4e9b3ea81cc3227264f09fd9b2bb996a023b7fa1ec14341534b",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "react-controlled-form-implementation",
+      "description": "Implement robust React form fields and submission boundaries with accessible labels, validation, pending/error handling; not generic visual form design.",
+      "bundle": "language-framework",
+      "card": "skills/react-controlled-form-implementation/SKILL.md",
+      "sha256": "daf14cd1fd657187780aae8368ae7ce2f4b0d4236c935b1df474733dcdc22187",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "rest-mutation-retry-client",
+      "description": "Handle ambiguous REST mutation outcomes and safe retries on the caller/client side; use the persistent idempotent-write-api skill for server-side deduplication instead.",
+      "bundle": "language-framework",
+      "card": "skills/rest-mutation-retry-client/SKILL.md",
+      "sha256": "56d0ef7251bd85045cf0128daed08c405493352368b58e06e61c067d51b22aa0",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "rest-pagination-consumer",
+      "description": "Implement bounded REST pagination consumption with cursor/link handling, deduplication and completeness evidence; not generic API contract design.",
+      "bundle": "language-framework",
+      "card": "skills/rest-pagination-consumer/SKILL.md",
+      "sha256": "29f23a3a13c1ab95f6cafbc5fac82f59b2669b67b9113aa5012565d6a6e1d626",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "rust-ownership-and-result",
+      "description": "Implement Rust ownership, borrowing and Result-based failure handling for domain code; not general memory-safety auditing.",
+      "bundle": "language-framework",
+      "card": "skills/rust-ownership-and-result/SKILL.md",
+      "sha256": "fc8d3f131e397a6b887e95513c2aeb239028c732443f2fc7964311ed7131e0e6",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "sql-transaction-boundary-review",
+      "description": "Implement SQL transaction boundaries with invariant checks, isolation and retry semantics; not schema migration or query tuning.",
+      "bundle": "language-framework",
+      "card": "skills/sql-transaction-boundary-review/SKILL.md",
+      "sha256": "1198b13b2c5fd89589c8397d4835e211c7867b57ae9c41c39e8d9bcf72bafdee",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "swift-structured-cancellation",
+      "description": "Implement Swift concurrency task groups, actor isolation and cooperative cancellation with correct lifetime semantics.",
+      "bundle": "language-framework",
+      "card": "skills/swift-structured-cancellation/SKILL.md",
+      "sha256": "e1c71cb9c38991a38104d1383a2b6e726a161b035535056e11e7d29a1cb09e23",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "typescript-discriminated-contracts",
+      "description": "Implement TypeScript discriminated unions, exhaustive narrowing and runtime boundary decoding for domain contracts; not generic reusable API extraction.",
+      "bundle": "language-framework",
+      "card": "skills/typescript-discriminated-contracts/SKILL.md",
+      "sha256": "141ed52860bf2bdf7186713778a0facdf9b38b559199f1018aafee1b62beef2d",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "vue-computed-watch-contracts",
+      "description": "Implement Vue 3 reactive state and derived values correctly using computed, refs and watchers; not broad framework-independent state management.",
+      "bundle": "language-framework",
+      "card": "skills/vue-computed-watch-contracts/SKILL.md",
+      "sha256": "af7605d35cb621924ba449b8f3e143fa801e4b9f2ab8b3a224558299643910c9",
+      "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "backup-restore-drill",
+      "description": "Use when designing and testing backups, restoration, disaster recovery, recovery point/time objectives and data consistency.",
+      "bundle": "backend-cloud",
+      "card": "skills/backup-restore-drill/SKILL.md",
+      "sha256": "ddc03e06b12c7baa261fdfb0646267f2ad2cd3ef5fe3f8c49a7a49d96a0cb329",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "cloud-network-path-review",
+      "description": "Use when designing or debugging cloud application network reachability, segmentation, DNS, routing, private services, egress and TLS boundaries.",
+      "bundle": "backend-cloud",
+      "card": "skills/cloud-network-path-review/SKILL.md",
+      "sha256": "a0217f11c67a145277c0980dc25b17ec761b54bfc079892d4d6579241414c65f",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "database-isolation-invariants",
+      "description": "Use when selecting relational database transaction isolation, locking, uniqueness constraints and retry behavior for multi-row business invariants; not general language concurrency.",
+      "bundle": "backend-cloud",
+      "card": "skills/database-isolation-invariants/SKILL.md",
+      "sha256": "bbfcf3a70379506f7a3b39fc8dbebc92664df779f557ac950853e3141e1b16c1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "dead-letter-replay-control",
+      "description": "Use when investigating poison messages, retry exhaustion, dead-letter queues, replay authorization and recovery of failed asynchronous work.",
+      "bundle": "backend-cloud",
+      "card": "skills/dead-letter-replay-control/SKILL.md",
+      "sha256": "7e48f8ff0c28692bcbf38d2c1b61afcca49e9284b0c3453a9dd3bc8d1f5a24ea",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "deployment-environment-routing",
+      "description": "Use when centralizing dev/test/staging/production endpoint selection, runtime flavor configuration, health targets and cross-service environment isolation.",
+      "bundle": "backend-cloud",
+      "card": "skills/deployment-environment-routing/SKILL.md",
+      "sha256": "ff3c24ae450372f2c909ca45b59ea6c98af6f8a12d1bef8e5b0de62ccd06a525",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "distributed-trace-propagation",
+      "description": "Use when implementing distributed trace context across services, queues and RPC, parent/child or links, sampling, redaction and correlation.",
+      "bundle": "backend-cloud",
+      "card": "skills/distributed-trace-propagation/SKILL.md",
+      "sha256": "125590f37346036e4eb61bc581a79743b17b657af7f169fae6f2f733e105b3ee",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "event-schema-evolution",
+      "description": "Use when evolving versioned event/stream schemas across independent producers and consumers, including schema registry and replay compatibility.",
+      "bundle": "backend-cloud",
+      "card": "skills/event-schema-evolution/SKILL.md",
+      "sha256": "86a02ca4f9044d291dd4b42b8c688c18a9f7f3910e7e861a204688721b0992e8",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "graphql-schema-resolver-safety",
+      "description": "Use when designing or reviewing typed GraphQL schemas, resolvers, nullability, field authorization, query cost and consumer evolution.",
+      "bundle": "backend-cloud",
+      "card": "skills/graphql-schema-resolver-safety/SKILL.md",
+      "sha256": "5902ed7da13df532422c24a5209441ee1637176414123e0abe83079a045c760d",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "grpc-rpc-resilience",
+      "description": "Use when defining gRPC or typed RPC service methods, status handling, deadline propagation, streaming cancellation and compatibility.",
+      "bundle": "backend-cloud",
+      "card": "skills/grpc-rpc-resilience/SKILL.md",
+      "sha256": "f69e1bc57b94f39d0883af7ea095c8a0f934e3d13ea3853a4c61e6d1c64a3cee",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "idempotent-write-api",
+      "description": "Use when implementing persistent idempotency for an API mutation that may be retried after client/network uncertainty; not merely documenting HTTP status conventions.",
+      "bundle": "backend-cloud",
+      "card": "skills/idempotent-write-api/SKILL.md",
+      "sha256": "a245252b8ba088320b196b9f34a80e8991c811f08d469c8f876cf6752dda06e2",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "infrastructure-as-code-review",
+      "description": "Use when reviewing infrastructure-as-code plans, state, dependency edges, provider versions, drift and safe application.",
+      "bundle": "backend-cloud",
+      "card": "skills/infrastructure-as-code-review/SKILL.md",
+      "sha256": "01bb57dcd115cd68265694a7b4365e8c0bba22fb8627b2827aece6771d1a4428",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "message-delivery-contract",
+      "description": "Use when designing asynchronous service messaging with queues, topics, ordering, acknowledgments, delivery semantics and consumer concurrency.",
+      "bundle": "backend-cloud",
+      "card": "skills/message-delivery-contract/SKILL.md",
+      "sha256": "2b11fd5cd4ce9ba2b3beb37b9601078586fcb24b07866b10dad9fa6f13869dad",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "oauth-oidc-integration",
+      "description": "Use when integrating OAuth authorization and OpenID Connect authentication through a trusted identity provider, callback validation, token handling and session management; not designing bespoke auth.",
+      "bundle": "backend-cloud",
+      "card": "skills/oauth-oidc-integration/SKILL.md",
+      "sha256": "80dc55e4fd6c745c8feda1aa7b04279e59e57403ae5a64cfe7460a61f5199a25",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "object-retention-and-lifecycle",
+      "description": "Use when defining object-storage lifecycle, versioning, retention, legal holds, tiering, deletion risk and restoration; not basic private-bucket access setup.",
+      "bundle": "backend-cloud",
+      "card": "skills/object-retention-and-lifecycle/SKILL.md",
+      "sha256": "3099a41088806585e1551422cf9d9b4d2680cd469d47a084a0238419037600e5",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "redis-cache-correctness",
+      "description": "Use when designing Redis or distributed application caches, cache-aside/write-through invalidation, stale-read limits and stampede prevention; not HTTP cache headers.",
+      "bundle": "backend-cloud",
+      "card": "skills/redis-cache-correctness/SKILL.md",
+      "sha256": "051eb5b2794aa7dd6b6095e6524cad640c787db5e5292bfc0866b09f2af588c5",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "search-index-lifecycle",
+      "description": "Use when designing application search indexes for mutable records, lexical ranking, filters, synchronization and zero-downtime reindexing; not generative retrieval or SEO.",
+      "bundle": "backend-cloud",
+      "card": "skills/search-index-lifecycle/SKILL.md",
+      "sha256": "7892768b77331d3654d6f7c5b8c422820fc977bbd0ef604262a3c70fe4f4a6d2",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "secret-rotation-lifecycle",
+      "description": "Use when planning secure secret creation, distribution, access, expiration, rotation, revocation and incident recovery; not simply scanning a config file.",
+      "bundle": "backend-cloud",
+      "card": "skills/secret-rotation-lifecycle/SKILL.md",
+      "sha256": "23b183d8bb5cfe72368d335fb4ad9167ebdc558595f1d3519e97869e852551b2",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "serverless-capacity-and-cost",
+      "description": "Use when designing serverless functions, invocation patterns, limits, concurrency, retries, timeout, cold starts, cost and downstream protection.",
+      "bundle": "backend-cloud",
+      "card": "skills/serverless-capacity-and-cost/SKILL.md",
+      "sha256": "8b2a80fa975cf7bcc0ec7dbb51e18e23513bdee305265aa08d2072f16e201fcd",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "service-slo-error-budget",
+      "description": "Use when defining service-level indicators, objectives, error budgets, burn-rate alerts and release policies for real user-facing reliability.",
+      "bundle": "backend-cloud",
+      "card": "skills/service-slo-error-budget/SKILL.md",
+      "sha256": "c1dd8e0be109341f2fdcf4f6bde18802638c1b1fbf8b0c0b083c12b58267b6bb",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "transactional-outbox",
+      "description": "Use when a service must atomically persist business changes and corresponding asynchronous event intent without unsafe dual writes.",
+      "bundle": "backend-cloud",
+      "card": "skills/transactional-outbox/SKILL.md",
+      "sha256": "2c6fbeb91f00e170c9a8266b2b24edc297362245e3daa905c5f48f26a02f94ea",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-asset-optimization-and-interchange",
+      "description": "Optimize original or authorized 3D assets for target delivery with measured quality, geometry/texture budgets, runtime compatibility and reimport evidence.",
+      "bundle": "visual-depth",
+      "card": "skills/3d-asset-optimization-and-interchange/SKILL.md",
+      "sha256": "5f52ccee3af30a5a0762e2a18d65baaa43ac3d14455c1674065252d50f7a9300",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-cloth-and-soft-deformation",
+      "description": "Create safe visual cloth and soft-object motion with pinning, collisions, fabric behavior, cache maintenance and frame review.",
+      "bundle": "visual-depth",
+      "card": "skills/3d-cloth-and-soft-deformation/SKILL.md",
+      "sha256": "54fe32489d7bd31488c75692ea860979b40832df5f63eee130161a310b39594e",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-particles-and-environment-effects",
+      "description": "Create benign particle, foliage, mist and stylized environment effects with bounded density, seeded variation, performance budgets and readable composition.",
+      "bundle": "visual-depth",
+      "card": "skills/3d-particles-and-environment-effects/SKILL.md",
+      "sha256": "da09459d623acebf06c226bc68ebe1a6c9c30172f77de64ac070cafb7f292e5b",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "3d-rigid-body-simulation",
+      "description": "Use benign rigid body simulation for creative scenes, stacking, rolling objects and decorative motion with stable constraints, cache validation and artistic review.",
+      "bundle": "visual-depth",
+      "card": "skills/3d-rigid-body-simulation/SKILL.md",
+      "sha256": "6fa7cf2e48a0b0270a8fbd7a1897e0b38142f5da974042d81c07841dcc37d85a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "interactive-webgl-and-shader-delivery",
+      "description": "Implement and audit benign interactive WebGL decorative and educational scenes with fallback, GPU resource limits, context recovery and accessible browser behavior.",
+      "bundle": "visual-depth",
+      "card": "skills/interactive-webgl-and-shader-delivery/SKILL.md",
+      "sha256": "5ed217e87fca44e902dd71b1d660bbdd60001c6af5fccd247cf4782be65aec1a",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "timed-captions-and-accessible-media-interchange",
+      "description": "Author and verify accurate timed captions, subtitles, descriptive alternatives and accessible media delivery using appropriate interchange and actual playback tests.",
+      "bundle": "visual-depth",
+      "card": "skills/timed-captions-and-accessible-media-interchange/SKILL.md",
+      "sha256": "4baeb2d6b7867eba1a646b365cc92978969076884995c8e1882b84d0eb423be5",
+      "fixtureFiles": [
+        "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "bounded-parser-fuzz-testing",
+      "description": "Use when assessing parser resilience with bounded randomly varied benign synthetic inputs in an isolated local test process; never for real target probing or exploit development.",
+      "bundle": "quality-delivery",
+      "card": "skills/bounded-parser-fuzz-testing/SKILL.md",
+      "sha256": "4541ad6492f53f44db7a657d3f2968dff69b76a4b66a62d388b962a99fc7607b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "browser-accessibility-regression",
+      "description": "Use when preventing accessibility regressions in actual browser flows after changes, with automated and manual checks; not replacing broad accessibility design review.",
+      "bundle": "quality-delivery",
+      "card": "skills/browser-accessibility-regression/SKILL.md",
+      "sha256": "78675c374ed9cd0aedc76cb882231804c7e7c468439aa40092e72979f13c89a4",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "ci-quality-evidence-review",
+      "description": "Use when interpreting CI test/build results, artifact evidence, skipped checks, coverage or failed gates for an exact candidate rather than editing CI workflow configuration.",
+      "bundle": "quality-delivery",
+      "card": "skills/ci-quality-evidence-review/SKILL.md",
+      "sha256": "82326f7a930dcb96f7043a9aa9549e82043a0f7ddf319d8b249352334f9d9868",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "consumer-provider-contract-testing",
+      "description": "Use when verifying consumer/provider compatibility of an API or message independently of full end-to-end tests; not for designing the API schema alone.",
+      "bundle": "quality-delivery",
+      "card": "skills/consumer-provider-contract-testing/SKILL.md",
+      "sha256": "b37ab22f69aa39340f88d61da2252b3bcbb3f327c24fc90af4ca2c54e6cfe667",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-migration-verification",
+      "description": "Use when independently testing any schema or data migration's preservation, integrity, version compatibility, failure recovery and rollback, rather than authoring a specific database migration.",
+      "bundle": "quality-delivery",
+      "card": "skills/data-migration-verification/SKILL.md",
+      "sha256": "7ffb41a238d03470236a783c5964e90257b77b925db3620656aa61a543c4ab12",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "feature-flag-rollout-and-rollback",
+      "description": "Use when designing controlled feature exposure, kill switch, canary or rollback strategy for a change without assuming a deployment or flag flip is authorized.",
+      "bundle": "quality-delivery",
+      "card": "skills/feature-flag-rollout-and-rollback/SKILL.md",
+      "sha256": "61d3aa1127a348a8f7e32e972ec78f8fb253846d86eee360af3046f3d81ea413",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "flaky-test-triage",
+      "description": "Use when diagnosing non-deterministic or intermittently failing automated tests, distinguishing product race from harness/environment instability.",
+      "bundle": "quality-delivery",
+      "card": "skills/flaky-test-triage/SKILL.md",
+      "sha256": "ce02c449d6c0df7147de8fe2eb37b6a7820aa312c2d6de57b33038872abee66d",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "git-branch-and-pr-safeguards",
+      "description": "Use when preparing or reviewing local Git feature branch, PR handoff, change scope, protected branch merge readiness or release branch safeguards; not automatic merging/pushing.",
+      "bundle": "quality-delivery",
+      "card": "skills/git-branch-and-pr-safeguards/SKILL.md",
+      "sha256": "56d793cb56ead4a058eb5b6bbdf34199706af606b29dcd922e159332ee663f70",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "git-merge-conflict-resolution",
+      "description": "Use when resolving Git merge or rebase conflicts safely on an approved local task branch without discarding user changes or blindly selecting one side.",
+      "bundle": "quality-delivery",
+      "card": "skills/git-merge-conflict-resolution/SKILL.md",
+      "sha256": "412edafc4197266f2472ed77e8722e24495a070e70fbd74858cf3a89390cceba",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "git-worktree-isolation",
+      "description": "Use when creating isolated local work areas for parallel Git tasks without disturbing a user's current checkout or shared branches.",
+      "bundle": "quality-delivery",
+      "card": "skills/git-worktree-isolation/SKILL.md",
+      "sha256": "50ba6772c910d2c0ef6594e8658c07a0944ad0289dedfedf83e389f4cbebe1df",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "incident-postmortem-review",
+      "description": "Use when analyzing a resolved incident retrospectively, reconstructing causal/impact timeline and assigning preventive follow-up without blame; not active mitigation.",
+      "bundle": "quality-delivery",
+      "card": "skills/incident-postmortem-review/SKILL.md",
+      "sha256": "396e258224acc299ccda923557e9ee5bde09ab8096345277fc07718bfd9fd351",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "load-performance-capacity-testing",
+      "description": "Use when evaluating performance targets, throughput, latency, resource capacity and scaling under a controlled authorized workload; not for public-target stress testing.",
+      "bundle": "quality-delivery",
+      "card": "skills/load-performance-capacity-testing/SKILL.md",
+      "sha256": "eec3491ca7a8df0790a9f35e07d719480f5dcd3ef2e98b675338a7759e12acdb",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "mutation-test-assessment",
+      "description": "Use when evaluating whether existing tests detect meaningful behavior changes through isolated mutation experiments, not rewriting production code.",
+      "bundle": "quality-delivery",
+      "card": "skills/mutation-test-assessment/SKILL.md",
+      "sha256": "05895c2a980889e495b7bf2cf56b8d7dffbd32902878a025360c361f6fe6558f",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "property-based-test-design",
+      "description": "Use when verifying general invariants over many generated inputs, including parsing, transformation, collection or arithmetic logic, beyond a small list of examples.",
+      "bundle": "quality-delivery",
+      "card": "skills/property-based-test-design/SKILL.md",
+      "sha256": "1d0c7ae84d7b512cfc119d904b35f1ef1e4592c4193d5b540503c7f4b7df3396",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "requirements-to-test-traceability",
+      "description": "Use when constructing test evidence matrices linking functional requirements and risks to actual acceptance scenarios and execution results, not drafting the product requirements themselves.",
+      "bundle": "quality-delivery",
+      "card": "skills/requirements-to-test-traceability/SKILL.md",
+      "sha256": "e336183c2e99f1eda5891d6bdcdd67148a9c612acfc122da08d172d78e44c4f8",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "service-integration-test-design",
+      "description": "Use when testing interactions across real application layers, services, repositories, queues or dependency adapters in an authorized isolated environment.",
+      "bundle": "quality-delivery",
+      "card": "skills/service-integration-test-design/SKILL.md",
+      "sha256": "37573db449d80ea7c866ac6056aa62e7c379d41df4fab7d326605f8cedb9bda9",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "synthetic-test-data-provisioning",
+      "description": "Use when establishing deterministic, privacy-preserving test datasets, accounts, tenant fixtures or repeatable cleanup for development and integration testing.",
+      "bundle": "quality-delivery",
+      "card": "skills/synthetic-test-data-provisioning/SKILL.md",
+      "sha256": "0593b9061ab555196fd78a792e6bef39d3be4ac6aeadf1e245d2676c9d1100e5",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "systematic-fault-isolation",
+      "description": "Use when diagnosing a reproducible defect across layers, unknown root cause, intermittent behavior or regression beyond a straightforward Git bisect or single-stack profiler.",
+      "bundle": "quality-delivery",
+      "card": "skills/systematic-fault-isolation/SKILL.md",
+      "sha256": "0bc9623be7d5f2c1111ff72fd2e934bff14434cd4ba7a60d1de2f68e30080b38",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    }
+  ]
+}

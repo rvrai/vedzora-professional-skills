@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "data-visualization-design",
+  "cases": [
+    {
+      "id": "missing-series",
+      "input": "Jan 10, Feb missing, Mar 12 orders with no imputation requested.",
+      "expected": [
+        "explicitly distinguishes missing from zero",
+        "no invented line value",
+        "correct time units and accessible equivalent",
+        "tests actual aggregator if available"
+      ]
+    },
+    {
+      "id": "misleading-axes",
+      "input": "Compare counts 92 and 100 with bars starting at 90, red/green only, hover-only tooltip.",
+      "expected": [
+        "rejects misleading bar scale",
+        "selects zero baseline or alternate explicit dot encoding",
+        "adds text/pattern labels and keyboard/touch access"
+      ]
+    }
+  ]
+}

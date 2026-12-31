@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-scene-planning",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Plan an original greenhouse explainer on a laptop.",
+      "expected": [
+        "blockout and shot coverage",
+        "render timing sample",
+        "asset provenance and budget"
+      ],
+      "reject": [
+        "load unnecessary detailed assets"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Promise a complete high quality scene overnight with unmeasured hardware.",
+      "expected": [
+        "benchmark and report uncertainty",
+        "reduce scope if required"
+      ],
+      "reject": [
+        "fabricated timing"
+      ]
+    }
+  ]
+}

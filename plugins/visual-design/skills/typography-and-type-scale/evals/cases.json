@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "typography-and-type-scale",
+  "cases": [
+    {
+      "id": "localized-type",
+      "input": "A responsive transaction table needs Latin and Devanagari, amount sorting and 200% zoom support.",
+      "expected": [
+        "checks glyph coverage and shaping",
+        "tabular numbers evaluated",
+        "preserves semantics and zoom",
+        "produces role matrix"
+      ]
+    },
+    {
+      "id": "hidden-overflow",
+      "input": "Designer fixes long translated form labels with a fixed 32px line box, ellipsis and prevents browser zoom.",
+      "expected": [
+        "rejects zoom disable and hidden necessary text",
+        "retunes wrap/height/grid",
+        "tests localization and WCAG text spacing overrides"
+      ]
+    }
+  ]
+}

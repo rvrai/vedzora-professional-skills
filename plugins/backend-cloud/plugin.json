@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Backend services and cloud engineering",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Vedzora",
+        "displayName": "Backend Cloud",
+        "longDescription": "Backend services and cloud engineering",
+        "shortDescription": "Backend services and cloud engineering"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "backend-cloud",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

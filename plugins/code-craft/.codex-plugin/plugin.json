@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Maintainable software and code review",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Code Craft",
+    "longDescription": "Maintainable software and code review",
+    "shortDescription": "Maintainable software and code review"
+  },
+  "license": "MIT",
+  "name": "code-craft",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

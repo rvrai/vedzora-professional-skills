@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Language and framework specialist workflows",
+  "license": "MIT",
+  "name": "language-framework",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "version": "0.1.0"
+}

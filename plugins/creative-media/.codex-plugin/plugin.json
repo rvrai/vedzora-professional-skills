@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Creative and media specialist workflows",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Creative Media",
+    "longDescription": "Creative and media specialist workflows",
+    "shortDescription": "Creative and media specialist workflows"
+  },
+  "license": "MIT",
+  "name": "creative-media",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

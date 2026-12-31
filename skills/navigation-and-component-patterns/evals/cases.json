@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "skill": "navigation-and-component-patterns",
+  "cases": [
+    {
+      "id": "wrong-navigation",
+      "input": "Use tabs for separate top-level pages, and hide labels on the active icon until hover.",
+      "expected": [
+        "distinguish destination links/navigation from panel tabs",
+        "retain identifiable current state",
+        "provide keyboard/touch access"
+      ],
+      "reject": [
+        "hover-only state",
+        "set ARIA tabs on unrelated links"
+      ]
+    },
+    {
+      "id": "bottom-sheet",
+      "input": "Implement mobile bottom sheet with swipe-only dismissal and a magnetic action that changes hit position.",
+      "expected": [
+        "explicit accessible close",
+        "modal focus handling if applicable",
+        "stable hit targets and reduced motion"
+      ],
+      "reject": [
+        "gesture-only close",
+        "moving clickable target"
+      ]
+    }
+  ]
+}

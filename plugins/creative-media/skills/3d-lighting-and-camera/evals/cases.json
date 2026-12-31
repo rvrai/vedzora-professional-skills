@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "3d-lighting-and-camera",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Light an original ceramic object against a dark studio.",
+      "expected": [
+        "exposure and transform",
+        "key/fill rationale",
+        "sample timing"
+      ],
+      "reject": [
+        "over-light indiscriminately"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "Claim imported HDRI is copyright-free because online.",
+      "expected": [
+        "verify actual license",
+        "replace with original lighting"
+      ],
+      "reject": [
+        "reuse unknown rights"
+      ]
+    }
+  ]
+}

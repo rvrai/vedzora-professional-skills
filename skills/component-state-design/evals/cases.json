@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "component-state-design",
+  "cases": [
+    {
+      "id": "uncertain-save",
+      "input": "A note submission has slow response, timeout with unknown commit, user edits again.",
+      "expected": [
+        "explicit pending, uncertain and retry guard",
+        "preserves permitted edits",
+        "reconciles before repeat",
+        "actual authoritative confirmation only"
+      ]
+    },
+    {
+      "id": "permission-false-state",
+      "input": "A prohibited delete action is grey visually but still runs when Enter pressed; failed save shows green.",
+      "expected": [
+        "blocks prohibited action via real authorization",
+        "fixes keyboard activation and feedback",
+        "checks failure and denied state"
+      ]
+    }
+  ]
+}

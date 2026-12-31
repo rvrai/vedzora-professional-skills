@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "3d-mesh-modeling",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Make an original low-poly stool for a teaching game.",
+      "expected": [
+        "unit and pivot",
+        "silhouette and topology checks",
+        "reimport"
+      ],
+      "reject": [
+        "unnecessary high polygon count"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "All mesh faces must be quads regardless of render target.",
+      "expected": [
+        "choose topology based on deformation and target"
+      ],
+      "reject": [
+        "universal quad requirement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "creative-media-release-qa",
+  "cases": [
+    {
+      "id": "positive",
+      "input": "Release original 30-second animation with captions.",
+      "expected": [
+        "probe and actual playback",
+        "720 frames if constant timeline",
+        "rights and caption sync"
+      ],
+      "reject": [
+        "claim destination readiness without target check"
+      ]
+    },
+    {
+      "id": "negative",
+      "input": "A local preview passes but final export is missing captions and includes unknown background music.",
+      "expected": [
+        "block release",
+        "repair captions and clear music rights or remove",
+        "verify final file"
+      ],
+      "reject": [
+        "publish because preview passed"
+      ]
+    }
+  ]
+}

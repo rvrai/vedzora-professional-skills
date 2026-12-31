@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Quality engineering and controlled delivery",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Quality Delivery",
+    "longDescription": "Quality engineering and controlled delivery",
+    "shortDescription": "Quality engineering and controlled delivery"
+  },
+  "license": "MIT",
+  "name": "quality-delivery",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

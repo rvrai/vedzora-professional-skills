@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Vedzora"
+  },
+  "description": "Language and framework specialist workflows",
+  "interface": {
+    "category": "Productivity",
+    "developerName": "Vedzora",
+    "displayName": "Language Framework",
+    "longDescription": "Language and framework specialist workflows",
+    "shortDescription": "Language and framework specialist workflows"
+  },
+  "license": "MIT",
+  "name": "language-framework",
+  "repository": "https://github.com/rvrai/vedzora-professional-skills",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}
