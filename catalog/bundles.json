@@ -26,6 +26,7 @@
       "description": "User experience and design engineering",
       "id": "design-engineering",
       "skills": [
+        "accessible-editorial-content",
         "accessible-interaction",
         "api-contract-design",
         "browser-journey-testing",
@@ -65,10 +66,13 @@
         "api-authentication",
         "audit-event-integrity",
         "dependency-provenance",
+        "export-redaction-verification",
         "input-and-query-safety",
+        "nonproduction-dataset-privacy-gate",
         "privacy-data-flow",
         "private-object-storage",
         "rate-limit-and-abuse",
+        "record-retention-and-deletion-verification",
         "secure-config-audit",
         "secure-file-uploads",
         "security-review",
@@ -82,6 +86,8 @@
       "skills": [
         "backlog-prioritization",
         "career-research",
+        "competitive-capability-comparison",
+        "crawl-directive-release-verification",
         "evidence-based-research",
         "experiment-design",
         "organic-marketing-plan",
@@ -91,6 +97,8 @@
         "project-risk-review",
         "requirements-acceptance",
         "resume-evidence-review",
+        "site-migration-search-continuity",
+        "structured-data-eligibility-review",
         "technical-documentation",
         "technical-seo-audit",
         "ux-journey-mapping"
@@ -138,8 +146,10 @@
         "analytical-metric-validation",
         "browser-automation-boundaries",
         "data-lineage-and-provenance",
+        "data-orchestration-dag-scheduling",
         "data-pipeline-idempotency",
         "data-quality-contract",
+        "data-transformation-contract-testing",
         "llm-prompt-injection-defense",
         "mcp-tool-integration-review",
         "ml-experiment-reproducibility",
@@ -149,7 +159,8 @@
         "rag-grounded-answer-review",
         "retrieval-index-design",
         "scheduled-automation-safety",
-        "visualization-data-integrity"
+        "visualization-data-integrity",
+        "warehouse-dimensional-modeling"
       ]
     },
     {
@@ -184,26 +195,35 @@
       "id": "business-operations",
       "skills": [
         "accounting-record-reconciliation",
+        "calendar-integration-conflict-control",
+        "commerce-order-state-review",
         "contract-and-policy-issue-spotting",
         "conversion-funnel-analysis",
         "crm-pipeline-hygiene",
         "customer-support-triage",
         "document-accessibility-audit",
+        "document-conversion-fidelity",
         "document-production",
         "editorial-accuracy-review",
         "editorial-content-calendar",
         "employee-onboarding-plan",
         "financial-scenario-modeling",
+        "inventory-stock-reconciliation",
         "knowledge-base-governance",
         "learning-module-design",
+        "local-business-listing-verification",
         "marketing-performance-attribution",
         "operational-runbook-handoff",
         "presentation-decision-story",
+        "product-catalog-variant-integrity",
         "project-dependency-scheduling",
         "recruitment-process-coordination",
         "sales-opportunity-qualification",
         "search-performance-analysis",
+        "search-visibility-snapshot",
+        "software-plan-pricing-comparison",
         "spreadsheet-model-quality",
+        "structured-document-extraction",
         "structured-interview-design"
       ]
     },
@@ -240,11 +260,17 @@
       "id": "backend-cloud",
       "skills": [
         "backup-restore-drill",
+        "cloud-account-and-network-ownership",
+        "cloud-cost-allocation-and-budgeting",
         "cloud-network-path-review",
+        "cloud-usage-cost-forecast-review",
+        "database-index-workload-design",
         "database-isolation-invariants",
+        "database-partition-and-shard-planning",
         "dead-letter-replay-control",
         "deployment-environment-routing",
         "distributed-trace-propagation",
+        "document-database-aggregate-modeling",
         "event-schema-evolution",
         "graphql-schema-resolver-safety",
         "grpc-rpc-resilience",
@@ -254,11 +280,13 @@
         "oauth-oidc-integration",
         "object-retention-and-lifecycle",
         "redis-cache-correctness",
+        "relational-domain-schema-design",
         "search-index-lifecycle",
         "secret-rotation-lifecycle",
         "serverless-capacity-and-cost",
         "service-slo-error-budget",
-        "transactional-outbox"
+        "transactional-outbox",
+        "workload-iam-least-privilege"
       ]
     },
     {
@@ -302,5 +330,5 @@
   "license": "MIT",
   "name": "vedzora-professional-skills",
   "repository": "https://github.com/rvrai/vedzora-professional-skills",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

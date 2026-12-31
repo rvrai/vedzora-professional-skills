@@ -1,3 +1,12 @@
+# v0.2.0 — expanded experimental library
+
+- 246 original skill cards across the same 13 selective bundles; 28 distinct additions. All 382 v0.1.0 skill files remain byte-identical.
+- Added scoped cloud IAM, ownership, cost allocation and forecasting; data modeling, workload indexes, partitioning, DAG schedules, warehouse grain and transform testing; privacy and record retention; document conversion/extraction/redaction; search directives, rich-result eligibility, local discovery and migration; commerce, inventory, calendar and pricing comparisons.
+- Consolidated two overlapping redaction drafts into one `export-redaction-verification` skill. No duplicate aliases counted.
+- Independent source review of all 29 drafts and nearest existing workflows; 19 scoped synthetic checks (6 cloud, 10 discovery, 3 partial redaction), 34 offline packaging tests and actual isolated Codex install of all 13 bundles/246 skills. No agent model invocation, external directory admission, provider certification, real production data or paid action.
+- Optional original synthetic demonstration scripts remain in source `tooling/examples/`, not executable plugin contents or auto-install hooks.
+- Historical 4,595-record baseline coverage audit remains unchanged; new cards do not establish parity with every referenced catalog.
+
 # v0.1.0 — experimental original professional library
 
 - 218 distinct professionally scoped skills across 13 selective skill bundles;

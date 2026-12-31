@@ -7,7 +7,7 @@ change systems or grant permission by themselves.
 
 ## Skills and studios
 
-218 distinct authored workflows in 13 selective bundles: visual design (15), design engineering (12), code craft (12), security (12), product/professional (14), platform engineering (24), agent/data (20), creative/media (21), business/operations (22), language/framework (22), backend/cloud (20), visual depth (6), and quality/delivery (18). Advanced UI craft includes eight additional reference modules with practical CSS/pseudocode and browser acceptance criteria.
+246 distinct authored workflows in 13 selective bundles: visual design (15), design engineering (13), code craft (12), security (15), product/professional (18), platform engineering (24), agent/data (23), creative/media (21), business/operations (31), language/framework (22), backend/cloud (28), visual depth (6), and quality/delivery (18). Advanced UI craft includes eight additional reference modules with practical CSS/pseudocode and browser acceptance criteria.
 
 This is an experimental A–Z professional baseline, not a drop-in clone of every benchmark skill. The original catalog inventory and per-source coverage audit preserve what is implemented, related, unreviewed, rights-held or safety-held.
 
@@ -47,9 +47,9 @@ and negative fixtures on harmless synthetic tasks; record the exact client and
 version. Never claim a test was run simply because a fixture exists. This
 library is experimental, not a compliance certification.
 
-Native Codex CLI 0.172.0-alpha.2 installed all 13 local marketplace bundles (218 exact skill cards); a nonexistent bundle was rejected. In addition, all 11 supported project-copy paths and both provider-only denials passed. See the release-specific verification records. Model invocation and wider native platform installation are intentionally separate claims. No public directory listing or provider endorsement is claimed.
+For v0.2.0, native codex-cli 0.172.0-alpha.2 installed all 13 local marketplace bundles (246 exact skill cards); a nonexistent bundle was rejected. Version 0.1.0 also verified all 11 supported project-copy paths and both provider-only denials. The 28 new skills include cloud and data governance, schema modeling, discovery, commerce, document and calendar workflows. The two overlapping redaction drafts were consolidated into one card. No model invocation was run. See the release-specific verification records. Model invocation and wider native platform installation are intentionally separate claims. No public directory listing or provider endorsement is claimed.
 
-The independent final [coverage audit](https://github.com/rvrai/vedzora-professional-skills/tree/main/docs/coverage-audit) links all 4,595 pinned records: 79 metadata-title candidate mappings, 3,807 family-related records, 551 unreviewed and 158 safety-held; 69 separate license-adaptation flags. These are not verified source-equivalent workflows. The pinned benchmark catalogs have thousands of source records. The inventory
+The v0.1.0 independent baseline [coverage audit](https://github.com/rvrai/vedzora-professional-skills/tree/main/docs/coverage-audit) links all 4,595 pinned records: 79 metadata-title candidate mappings, 3,807 family-related records, 551 unreviewed and 158 safety-held; 69 separate license-adaptation flags. These are not verified source-equivalent workflows. The pinned benchmark catalogs have thousands of source records. The inventory
 in [docs/coverage](https://github.com/rvrai/vedzora-professional-skills/blob/main/docs/coverage/README.md) is a research and backlog index,
 not a claim that every referenced workflow is implemented or semantically
 identical. Independent coverage expands only when a distinct task has an

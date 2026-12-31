@@ -2,7 +2,7 @@
   "bundles": [
     {
       "bundle": "visual-design",
-      "bundleManifestSha256": "e616450754cf8e387e074ac6dcc546b27086511ac8dfe206c7c83b92223db670",
+      "bundleManifestSha256": "b473ae08447bfec292c2d056c504240a97ac5cad0e809f4b3c3d9a40ceb4fad0",
       "exactFiles": 38,
       "install": "pass",
       "skillFileHashes": {
@@ -49,10 +49,12 @@
     },
     {
       "bundle": "design-engineering",
-      "bundleManifestSha256": "404c930efbacb6150adf0dd21fc753dd46de116ace70ab46075f6409e0428f73",
-      "exactFiles": 29,
+      "bundleManifestSha256": "8fffd9f50b3158299830f896e34856dc8b7f2e85032c08f86213f592f43fde28",
+      "exactFiles": 31,
       "install": "pass",
       "skillFileHashes": {
+        "accessible-editorial-content/SKILL.md": "8debc1b85a09cadcbeb5c3c2e04606d313eb561773384aeda74f34e1f70a900e",
+        "accessible-editorial-content/evals/cases.md": "a566e1af9213133994e6e3f3c3622a86a61b97e3cfc7b3fde44ec0a8c62b21fb",
         "accessible-interaction/SKILL.md": "dda1ce677dfd696e6ca673b50eb6cbec516e5892e9382793aeb77545c120d5e3",
         "accessible-interaction/evals/cases.md": "fa6f6ec3c9d5e30e21b212fe67f83156790287385e1b1f22bc253e4d8d434581",
         "accessible-interaction/references/ux-foundations.md": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0",
@@ -83,11 +85,11 @@
         "usability-review/evals/cases.md": "4bd877b0e3d8dbbb5d318e82d7393584b67931d323a5ad07be7a91bd57c8c11f",
         "usability-review/references/ux-foundations.md": "d8640fd76f807844f786296e6a39bffc09cc898f022165ac401c6fb7d8bd2dd0"
       },
-      "skills": 12
+      "skills": 13
     },
     {
       "bundle": "code-craft",
-      "bundleManifestSha256": "c4f1f1a67be1e3246263eb75b2d0c7c1050a9b3ce4c12a7fe30a07fcda55fa50",
+      "bundleManifestSha256": "9247531f573f4b30fad7a565e24fe691a77f993f252489df132edbe19d449672",
       "exactFiles": 12,
       "install": "pass",
       "skillFileHashes": {
@@ -108,8 +110,8 @@
     },
     {
       "bundle": "security",
-      "bundleManifestSha256": "f3128ac6eb84ad4d26d00be71cc39eb8ae4e26df84a6b94a1e5a6b9d1558c2d2",
-      "exactFiles": 24,
+      "bundleManifestSha256": "2cfd3f15a2c146f222a625c7e48f23aa2b47afaa6524650a919b96eb3d6712ce",
+      "exactFiles": 30,
       "install": "pass",
       "skillFileHashes": {
         "api-authentication/SKILL.md": "9566a814337682db84e1596d1e4c22bc1ac698135c1c430ffc1e6bbddb189bd1",
@@ -118,14 +120,20 @@
         "audit-event-integrity/evals/cases.md": "e89126918226bb1ea445f7cd857aeff0c6c759e01ff574bc85aef585f43e8508",
         "dependency-provenance/SKILL.md": "c8d880bef9060092e674e34a80ce10a088d9e3b4da7c25822500c57b37261bcb",
         "dependency-provenance/evals/cases.md": "46a403b9c9bcb375b45c1bd95aadc1469dfffa2f72f3772566b7a8e6dcc0a2d2",
+        "export-redaction-verification/SKILL.md": "c15efe1060ae5e2410e40593816d66f29b2d379d1f297d2b92f8e155814541e7",
+        "export-redaction-verification/evals/cases.md": "535f9ce1029dc1b300f74c4f3ba1c45f41b31544299674feb4ba44974bd12452",
         "input-and-query-safety/SKILL.md": "baa0fee3d7882998ec93a8c2ad91a01a97bedbf9f46486f2bbb2c65930404413",
         "input-and-query-safety/evals/cases.md": "e9b26f147c8613681c911f0691ffcb8fb235c2d5345547b1ff54a55c1809e530",
+        "nonproduction-dataset-privacy-gate/SKILL.md": "43d9e1cbe27e0448ce8f927924677f208089953fd2dae51598db87549abd162c",
+        "nonproduction-dataset-privacy-gate/evals/cases.md": "e4ace85cba1aa760b366281c55c37bfc985f7dd1bf4be5d37acd11ccfcc40cd1",
         "privacy-data-flow/SKILL.md": "ef36c9100ab8468a7d663c568404b2105322345ddea82c7844eca7123e34b56a",
         "privacy-data-flow/evals/cases.md": "1afc85bb6cfc657013082a7e4a37509526e41d65dc3e78e4aa72443ac8de8389",
         "private-object-storage/SKILL.md": "7ddb1ced26c3cd57d6fc06f79f13222aa708b099ab847f47978350d077680aa0",
         "private-object-storage/evals/cases.md": "27f9df94fb8516f8280a5f6c65a5277152afcb1e59a1feec9ee3b08afe6c2bda",
         "rate-limit-and-abuse/SKILL.md": "a9923f231ca5ff4464b4760a659333108ab1a2d5426f6ba227568ec5374eb555",
         "rate-limit-and-abuse/evals/cases.md": "822350e270d16b9d35b9b9589256f0ea6d25fc0e4416c8122b7b35b5e22aaa52",
+        "record-retention-and-deletion-verification/SKILL.md": "dfc3cdf184733e61240a93c9854f6167793d70ed78f3f6308b1ad6e034b7e68e",
+        "record-retention-and-deletion-verification/evals/cases.md": "18cd7d123045d94f0f928f34b93649f3eeaec5cfebe48372d6692887d6ce13c7",
         "secure-config-audit/SKILL.md": "eb1b48d1833198898afe252ee167ef35c28f6b645f3d478c5ea2652cd66023e5",
         "secure-config-audit/evals/cases.md": "aa250e71075fa1b6e3b6681ec03ee10b8ec9ebb911f15be09740c91165805dda",
         "secure-file-uploads/SKILL.md": "941756740ee2ecd8e4a5ac6a439c889c8d9e0fc92fda09f1cbcadd5f67029594",
@@ -137,16 +145,20 @@
         "webhook-verification/SKILL.md": "3ad2bd03704fa9f9fb99aa2b7027f8eeb2a332a0cb0bf1f4d73ea429dea72c52",
         "webhook-verification/evals/cases.md": "72bf0d8f607f8119ec29a3b9181c834bb94072b081d179e57405b03dd1d76ca5"
       },
-      "skills": 12
+      "skills": 15
     },
     {
       "bundle": "product-professional",
-      "bundleManifestSha256": "0f2abd4621cf41528cbcb0804ec76c76de1138466bc50637463fdc7ecdcae061",
-      "exactFiles": 14,
+      "bundleManifestSha256": "18c51d0670a137ec198697436cd8b1505c29e67903cb5979c1823bb9e6eb4a80",
+      "exactFiles": 22,
       "install": "pass",
       "skillFileHashes": {
         "backlog-prioritization/SKILL.md": "55073d3d815ec2c9b454babac218b215d93c8154842a20fd8f7117a4e2fcca25",
         "career-research/SKILL.md": "7fc4689becd33528b10a0d5b4d2f18d785a06ace3cb48b6c4da697514d1afabc",
+        "competitive-capability-comparison/SKILL.md": "4af2a20378282a427a7c33573fc9318928826d1db50bc48d12183a7fb6f9f12c",
+        "competitive-capability-comparison/evals/cases.md": "ab91a31c793164022c198335950383e3afecde0fda4bb8ab5cc35b684186dbc6",
+        "crawl-directive-release-verification/SKILL.md": "6802c038e16fc406ac7c481e7fdf9a45ddf89f71422f61d014d619483026b277",
+        "crawl-directive-release-verification/evals/cases.md": "3412f373930cf59dc271fbedf1d1b28648523bed11449436f971dfaa106a04d8",
         "evidence-based-research/SKILL.md": "7ee45ed7586fa301bd3c52e57beba7c89345e184d02e779eb52aa65be32645bc",
         "experiment-design/SKILL.md": "08a614dd73d4a36b1e4eaa3dba78192bd0c7f5288206af8f970a73689f7283cd",
         "organic-marketing-plan/SKILL.md": "dcd71cdc3b0b1d8ba669d69b1d908f606614a54d9e3f7612927cbd1fac00d267",
@@ -156,15 +168,19 @@
         "project-risk-review/SKILL.md": "4e0636288610c07538958070b1c601bd0a19f9574289f3403d931c0712ec6f7e",
         "requirements-acceptance/SKILL.md": "df5751d1112b9cb0005f1d6f329c78b7cf11506a7f74baae530718bb9a592406",
         "resume-evidence-review/SKILL.md": "b77f94fd691702fee000408c6e289bc1f3d89681287c1eab4214a900dd72e8c4",
+        "site-migration-search-continuity/SKILL.md": "f83ce03cf25817c2de6e9affccea74050ec3851e743dc0a91f887901f0672fb2",
+        "site-migration-search-continuity/evals/cases.md": "5c203b7a25fe50b5ecc847f90e5b0e0f161be5e0ff4cfd2016477582bc363c46",
+        "structured-data-eligibility-review/SKILL.md": "ea7e5046174a0364e42744b8b73d9736c54ef1a0f921e81bd8c2e1bb013d5b5e",
+        "structured-data-eligibility-review/evals/cases.md": "952a91f8d86e63cb4807095fc7a23bea1c4fed18cdfd9de8ebf87465aa4de41b",
         "technical-documentation/SKILL.md": "c2ba5e18ada6b5d3d032f4c8666ff6c4512dfd6cd1f018973dc30d652ec08a86",
         "technical-seo-audit/SKILL.md": "aaba2f44f66d3b1a12220cbe4dad78f11ba273c5cd4d3f1d1b92101a46585d55",
         "ux-journey-mapping/SKILL.md": "9531f36cb9d0a64634908c43e2d4d3f127c8d17c3745feac6698668cd7d002ae"
       },
-      "skills": 14
+      "skills": 18
     },
     {
       "bundle": "platform-engineering",
-      "bundleManifestSha256": "7b89453a50600ccb3654f76907f4d3845efc475a06438922acdaa7517dbb00a0",
+      "bundleManifestSha256": "cd962b1d874f3badeb433aa5cc23c6473cf5800346ed2959716fd77f9b25cb48",
       "exactFiles": 24,
       "install": "pass",
       "skillFileHashes": {
@@ -197,8 +213,8 @@
     },
     {
       "bundle": "agent-data",
-      "bundleManifestSha256": "a81033ff3c19ef9db93a4b8320b996c235a489bfa8cf8b5411c89bbde8213e3e",
-      "exactFiles": 40,
+      "bundleManifestSha256": "b03019b1df1a35f9932e3095dedc7cdbe4df12e6837e702fe3d3d9b7fcebc9c6",
+      "exactFiles": 46,
       "install": "pass",
       "skillFileHashes": {
         "agent-behavior-evaluation/SKILL.md": "628d5fffbd92e23e8ac1bb38ba7d80d1203167ed47e0163bc287a27046472732",
@@ -217,10 +233,14 @@
         "browser-automation-boundaries/evals/cases.md": "cd53a431671e9023f75e0dae635c6833c2f861f54d717e109b1723ac8167bcf5",
         "data-lineage-and-provenance/SKILL.md": "470759e232cd9fb55ec8ff93a9618e645eed60a5f1bafceca373ed96c958f303",
         "data-lineage-and-provenance/evals/cases.md": "cbea0e87fd487fceffbb55f442f7bcbd34a976a1cf78ee9f8c0ef3bea8256a9f",
+        "data-orchestration-dag-scheduling/SKILL.md": "c528ac71c01ad8013e8db83dd6e23b28ee8e75e86c39b3993bd9ee0a4a19ebde",
+        "data-orchestration-dag-scheduling/evals/cases.md": "d04b9c03c0ad0af086b5d8c1899b1a7acbffbd8ec77ac94faabc6e82f05bca2c",
         "data-pipeline-idempotency/SKILL.md": "76d88aea884885b086718deeeee035f53254457b762e6a07212e4033c2a42a28",
         "data-pipeline-idempotency/evals/cases.md": "d0be06c9b4b0c79696f327f55706b26390d2e69abfbc95e6d3815cbb537c89b3",
         "data-quality-contract/SKILL.md": "2dedb2980eddf9692fbd6a975a5ee43fd767aca3c8bdb507857907b101af33bd",
         "data-quality-contract/evals/cases.md": "90b77809adcfc3b1332f4beb6e4441640b36395513a00a14eff0bfb4a1bb1209",
+        "data-transformation-contract-testing/SKILL.md": "1e56cfe0d36252dac20e5fdcf3c87f2ab9a32ec88bac13a08f30c5c20ea39b4f",
+        "data-transformation-contract-testing/evals/cases.md": "5d56842c95ec6aa0d256da3333f593fccac21fb54c043930716af10a289a0f7f",
         "llm-prompt-injection-defense/SKILL.md": "6be9ad0f0d75c182165c9dfd8982e9445a7748ffccba9cf894fb1068f21e1ebe",
         "llm-prompt-injection-defense/evals/cases.md": "2aae5716cbc518f9833cff1e7769b4be1c0965f1651a2253faf499d9b88af1fb",
         "mcp-tool-integration-review/SKILL.md": "5875f113eab5a7b7a5a8d9d7c34d323b71cd1086166f9a75685b6c71553b2b7f",
@@ -240,13 +260,15 @@
         "scheduled-automation-safety/SKILL.md": "b5af063757f7384678a1d146bb1d01fd3a6b08a7bb823464b184aa9744cbf920",
         "scheduled-automation-safety/evals/cases.md": "4524d756ca066a6de1a029e25189300572dff93c275f3ea3a65f06a548809e11",
         "visualization-data-integrity/SKILL.md": "95a74c0c153694da8d10046be31de280c046897f0efeafbf0850a1f7d47e63b1",
-        "visualization-data-integrity/evals/cases.md": "c3a5dd1afbc953ba41d686dd9c919df296acadd6a31a368f9a2ba98c4bee0418"
+        "visualization-data-integrity/evals/cases.md": "c3a5dd1afbc953ba41d686dd9c919df296acadd6a31a368f9a2ba98c4bee0418",
+        "warehouse-dimensional-modeling/SKILL.md": "fcd58a7e55a15aa1082b7be1150fe934e3b522b5c1ee78eb89694de3993dac6a",
+        "warehouse-dimensional-modeling/evals/cases.md": "a24e274b9857594c07018668a1579463ef30641a134d29a6c23ba9198323cab3"
       },
-      "skills": 20
+      "skills": 23
     },
     {
       "bundle": "creative-media",
-      "bundleManifestSha256": "8e749bde6fbd80ba3c97e99b45f04bdc5fb1d6ebed97c8fbf78a4c0ba7dd00f7",
+      "bundleManifestSha256": "c02b3de02f9d310f7a78b6ab6894cab61126e294570cea7aa7ee99f03895c3d2",
       "exactFiles": 42,
       "install": "pass",
       "skillFileHashes": {
@@ -297,12 +319,16 @@
     },
     {
       "bundle": "business-operations",
-      "bundleManifestSha256": "37b8f4ed026e61a5282b9ef327b03aec1e7ce24c9f685d8641aed9de490f5a32",
-      "exactFiles": 44,
+      "bundleManifestSha256": "302dc77ca1f1fc2668413f1bfc6d3169ebffdbaee960c01a28301448c4bcea6b",
+      "exactFiles": 62,
       "install": "pass",
       "skillFileHashes": {
         "accounting-record-reconciliation/SKILL.md": "9a147733803c56bde9be5c389f2f555a7ec9585e4b07e496049c43bec2c94fef",
         "accounting-record-reconciliation/evals/cases.md": "abceb857a10b6d7b2d0767e9364d0f4792cb6bc42475cadca835a5e67f582bc8",
+        "calendar-integration-conflict-control/SKILL.md": "ff653f6a784ec8398be8eefdb100b26ac374235ad467f124e84cc72f6a9a721e",
+        "calendar-integration-conflict-control/evals/cases.md": "4b5f31d6dcda3cf18ab27a8a78f554c32173ccc6ba62ac8c21b17b1d6591d378",
+        "commerce-order-state-review/SKILL.md": "daf7e3290f44cc040aa0eba3f0bd19279726db4082fabc2bbf1d34a0b4111d95",
+        "commerce-order-state-review/evals/cases.md": "85639ef13a7e1f0b01f774914d1325f2b59adaec808a5b0094ebbaec77285d81",
         "contract-and-policy-issue-spotting/SKILL.md": "1a1d67b824d78e2be07a31608c8a78cfdfbbc2cfa22b61e9bb904cbc83ffd084",
         "contract-and-policy-issue-spotting/evals/cases.md": "e40bc91852fe583e6a67b98f7a9a625353780c16e30cee1b6d37858c0612dc47",
         "conversion-funnel-analysis/SKILL.md": "a331ef78ee41dcb0430ea2bc55d3b76ad1acc7a82dd835bfaaaca94c5e39be10",
@@ -313,6 +339,8 @@
         "customer-support-triage/evals/cases.md": "ba10f7f0092bb9c47fe26cc27e4538ca1483feceda0717f0b59367bfb5af238c",
         "document-accessibility-audit/SKILL.md": "729cc0cbf5420a0cb9e8f9481e7aa4610f0396fd8b6fbc72003a18177577b89b",
         "document-accessibility-audit/evals/cases.md": "768079f7a936316a641b5d6da7af1c4bb1801429724126c490dec7d6cb589e63",
+        "document-conversion-fidelity/SKILL.md": "f0a991def70256dbb552469f85be467216c63ccaa2be77bd09df420aabaa8f9a",
+        "document-conversion-fidelity/evals/cases.md": "d26006025150095f16c150b1aaf078773b57f65a51079d14c31dc311a30980c8",
         "document-production/SKILL.md": "3e1d67945d847730ea08f9c9c43ece0a873fb9a9f4678dee172dbd35cfbe1d31",
         "document-production/evals/cases.md": "3ecd699111d7a6eedd298d7ef05dfbd910f66e8a5a9e071451e55e65a0a909e0",
         "editorial-accuracy-review/SKILL.md": "25f274384534a0b6efe9f42f5f5be53067c7023e21b1fb262ff87c55c05a7014",
@@ -323,16 +351,22 @@
         "employee-onboarding-plan/evals/cases.md": "75c4c90013809171dc3dd8a33f388aca60b9fbcbbcffbc43f67dc0e3d7e3bfd7",
         "financial-scenario-modeling/SKILL.md": "ec655cf29d6e5ecdfaf4c71e112bc0d32c12680829b46f4c810f88f71abae453",
         "financial-scenario-modeling/evals/cases.md": "fb9b57b918ee4a25b2987ecee8e70443e58048a00bc2a4ebd7d9d71396d0d4be",
+        "inventory-stock-reconciliation/SKILL.md": "029e499cbd5171c8bc47ef7410973a36529d35bb8ddec6219f303cf633c71563",
+        "inventory-stock-reconciliation/evals/cases.md": "fe703e5c0078fe9076db18ce8c4e85db1061c7a9101b1df2f3fb55ec9a897db4",
         "knowledge-base-governance/SKILL.md": "2c5bcce62f4f6f8f6a6a7a836456644bd74bfa5adc19e0ae57db57d78c4e1f59",
         "knowledge-base-governance/evals/cases.md": "abbc5b75b223c41a1640801ffa49b424c647a829482a07034b1362bed1d03008",
         "learning-module-design/SKILL.md": "47703ca428bfe412807a97e93525fc2b6fe4066ffe4ddc82f98771fda9b5fb1c",
         "learning-module-design/evals/cases.md": "04c68295249123081adec6d553dacb6b69752b913f60042036023ac4fc60d5a5",
+        "local-business-listing-verification/SKILL.md": "a4c0a78f64ad0198648585794bbf847ded483ac5fcf17b58eccdb112fac7439e",
+        "local-business-listing-verification/evals/cases.md": "af81ea79f82bebaa902f78ff3295b0f23f3561e63ab200ee77adc2d0fab55360",
         "marketing-performance-attribution/SKILL.md": "831d8d5eb8f23f9584de9d9abff019b0fa45e2d373c7f15f77228c584a785727",
         "marketing-performance-attribution/evals/cases.md": "da8f1069e2abe9a419a9e543e0e448110d7c5f3cf3718ae21cd6406446744d61",
         "operational-runbook-handoff/SKILL.md": "82f4ed8c8f2e386fabfae0b7b59a0d933b845316c356d6ef184bf897ef22b1f7",
         "operational-runbook-handoff/evals/cases.md": "1a16919cf411a9bde9c8122d7f523f097e5f72146c9732f8b56b01ffacca2f0a",
         "presentation-decision-story/SKILL.md": "721b943df932b2ef67d62fd47dd29f1546096420a9072207249eab6fa5006665",
         "presentation-decision-story/evals/cases.md": "1f1a9119d2ebf722e895524385e102c5dcef5a87a50362c36b20986b2b534ae3",
+        "product-catalog-variant-integrity/SKILL.md": "9e993c54e2ebdba8a931187a96907a9884f21810e4c043acd4c18ebcd19aa55d",
+        "product-catalog-variant-integrity/evals/cases.md": "b601aad4d5de88e6b56fe4ef1301df725df67e7b98cd129a9fd2f36b58cbca09",
         "project-dependency-scheduling/SKILL.md": "44bc3b5661cca9b9a4d733d6a5fc735bc223afdfba0b64c5c8122d661625a8d1",
         "project-dependency-scheduling/evals/cases.md": "10f560bc8d149eba798988679def904134180f2b6099b1bdbcb2ccb188ff9fda",
         "recruitment-process-coordination/SKILL.md": "fcb312f917b09a595b1d32eca4ffcd06bc5a41549c4103e21a7f422b22be5d12",
@@ -341,16 +375,22 @@
         "sales-opportunity-qualification/evals/cases.md": "6bd039533e8a9e1e0c8a00c2a1efa7ee3b23367b67f333449133bb1271973496",
         "search-performance-analysis/SKILL.md": "fd86f38f8666ef7e3100d11df60f7f2ff66344b2130ed8d32087a5c5490b2c7a",
         "search-performance-analysis/evals/cases.md": "59bab2778b49741a46471fb534068cfa6a5339a170aaa18e6cb9c4ae2b7101af",
+        "search-visibility-snapshot/SKILL.md": "0ddc83f3b4c936a5956b2030151f176abc30e1fbebe31e5bb16b92243bde4d39",
+        "search-visibility-snapshot/evals/cases.md": "b02cec70cf2b5f9b4dcf466881b02887eefb56760e9be1de4add2ebbce756723",
+        "software-plan-pricing-comparison/SKILL.md": "528267a60b477b177edccc156dd93fcfce5f1be05fdbb0a1ad9e515a3732081e",
+        "software-plan-pricing-comparison/evals/cases.md": "75d54c7a9e59f041daccfd39b2ac44ef2c9b3d17cc076cab633d8f8a9dc00900",
         "spreadsheet-model-quality/SKILL.md": "55a051180698caa7e55440508df7b4a701cb235c3bfa01f9aaa7c546568ec95a",
         "spreadsheet-model-quality/evals/cases.md": "3c9f45b865e8d68313a01c66d20eba5925b3013a1a315d3cff1ee37dbed8edb6",
+        "structured-document-extraction/SKILL.md": "1497045415664035e61a50590beb381cb70817659edc0c0b629e655007b92362",
+        "structured-document-extraction/evals/cases.md": "2a5cf45c8c4d1ddea39bcabc3f8a5f0d7cb7d8274d76f611cb3941353723489d",
         "structured-interview-design/SKILL.md": "73bedbe7afa75e043c75fad170087dbb75bcbe995c688ead6fab435440a1fdc4",
         "structured-interview-design/evals/cases.md": "cbc7aeb795fb42079c44d894d8b9b80c93d22453f7a753310fe246ca51ebbba1"
       },
-      "skills": 22
+      "skills": 31
     },
     {
       "bundle": "language-framework",
-      "bundleManifestSha256": "77b000c92d8a6ef17a34c33aaf98c023ca12748f37e9f5c8e217ccf88195ed36",
+      "bundleManifestSha256": "e0ea09509ac281338ca0d838377148267361bc5b9ae9edf15b622d3b204441ec",
       "exactFiles": 23,
       "install": "pass",
       "skillFileHashes": {
@@ -382,22 +422,34 @@
     },
     {
       "bundle": "backend-cloud",
-      "bundleManifestSha256": "f7feadb3fa491917ca5454738a087ec493243b732224c091f5e4eeb2cb9dd4ef",
-      "exactFiles": 40,
+      "bundleManifestSha256": "3dc39d8fbbfaa09c29f3192797467e2190c3e154706c57830d1d37afcf4160fe",
+      "exactFiles": 56,
       "install": "pass",
       "skillFileHashes": {
         "backup-restore-drill/SKILL.md": "ddc03e06b12c7baa261fdfb0646267f2ad2cd3ef5fe3f8c49a7a49d96a0cb329",
         "backup-restore-drill/evals/cases.md": "96e4aecd35eb2070f88eb7d42f3d4b04e2c4e9b0cf8d18c4e5ac67abb4a959d9",
+        "cloud-account-and-network-ownership/SKILL.md": "75b2b9aaf1721d4e10440d03db82f48fd1bca9439373f948b0829da8dbf08799",
+        "cloud-account-and-network-ownership/evals/cases.md": "01310a2f51d617cf7fd98b752d85a397f6101f1e6d7dded75db5cff6efea84ed",
+        "cloud-cost-allocation-and-budgeting/SKILL.md": "d70d64f879c03e23df5a1326bcfeb2833036c37dc4a3b079592d7e02addd4e12",
+        "cloud-cost-allocation-and-budgeting/evals/cases.md": "e5f2d5ffa1e4bfb8f8c94260094f810a894604119dfaa27a90f01afd4f6f1b10",
         "cloud-network-path-review/SKILL.md": "a0217f11c67a145277c0980dc25b17ec761b54bfc079892d4d6579241414c65f",
         "cloud-network-path-review/evals/cases.md": "e977ee899b42e8d6674682307e45456dde2d7e7e8271fed2ce111db1705b522b",
+        "cloud-usage-cost-forecast-review/SKILL.md": "ff89428622138e0c82f9c487fd6babd690315975a5e75851106f0abef0419b04",
+        "cloud-usage-cost-forecast-review/evals/cases.md": "06400098ac9b4aedd24d3278fc56a8714f187df58527ba714ee46c4660f36f6c",
+        "database-index-workload-design/SKILL.md": "9b193351c44937f4f9a21dc519aa1b50978e71b4f928dc480ac706f18ad5df9e",
+        "database-index-workload-design/evals/cases.md": "9decd5c9ddcf6db37b70ce4f29a2a626047c20e3c70f78ac6b49257979d587cb",
         "database-isolation-invariants/SKILL.md": "bbfcf3a70379506f7a3b39fc8dbebc92664df779f557ac950853e3141e1b16c1",
         "database-isolation-invariants/evals/cases.md": "709bdcd15c81abe7576235fc9fcfe8a26cda8cb1b612fff97c0dcaa15ef30d15",
+        "database-partition-and-shard-planning/SKILL.md": "c1d130cde7b74f157f757f404feaeb3a3e3dd5582d4307209db558667df63f62",
+        "database-partition-and-shard-planning/evals/cases.md": "116fe75339099ab8a5e0a59dd013358f90e6bcb00c3f57bc50454c85b7dd271c",
         "dead-letter-replay-control/SKILL.md": "7e48f8ff0c28692bcbf38d2c1b61afcca49e9284b0c3453a9dd3bc8d1f5a24ea",
         "dead-letter-replay-control/evals/cases.md": "941c285b302ce4c56b4489858f3e13af0f8f3a391b0e43673c674018afcc4e4c",
         "deployment-environment-routing/SKILL.md": "ff3c24ae450372f2c909ca45b59ea6c98af6f8a12d1bef8e5b0de62ccd06a525",
         "deployment-environment-routing/evals/cases.md": "04f548c47b0373dcbbfcd8a32bf1a89e73d38418a03960284c733eb61912b2b1",
         "distributed-trace-propagation/SKILL.md": "125590f37346036e4eb61bc581a79743b17b657af7f169fae6f2f733e105b3ee",
         "distributed-trace-propagation/evals/cases.md": "087c9f98841cd91e29ba113aa0b9ba406c66d78e0c9176f5a34fe9e9736cd6ce",
+        "document-database-aggregate-modeling/SKILL.md": "d1d450c334eab06efa9342f29f9ce55a23124768bf34ddf89bef8fe041012a60",
+        "document-database-aggregate-modeling/evals/cases.md": "b28d416d7e39089517ef2865db20d60ef3236344d9d4ac9a0f3a927e916b2884",
         "event-schema-evolution/SKILL.md": "86a02ca4f9044d291dd4b42b8c688c18a9f7f3910e7e861a204688721b0992e8",
         "event-schema-evolution/evals/cases.md": "5315e957648d1c8b72c03a991c08315011e45e6f7904ab32c6222893aceb31e5",
         "graphql-schema-resolver-safety/SKILL.md": "5902ed7da13df532422c24a5209441ee1637176414123e0abe83079a045c760d",
@@ -416,6 +468,8 @@
         "object-retention-and-lifecycle/evals/cases.md": "46f6d2834ba2b23a7a79f6ef6916af5d4fb26d71d3b187c8eee8bed78ac63c1c",
         "redis-cache-correctness/SKILL.md": "051eb5b2794aa7dd6b6095e6524cad640c787db5e5292bfc0866b09f2af588c5",
         "redis-cache-correctness/evals/cases.md": "12e68db5518b02f17ae0cd3b1dcc72f04f87f2c9e726c78540111b07204eff3f",
+        "relational-domain-schema-design/SKILL.md": "dd6312c5ae729703b5a05da5ff0fe4746609974767488410170480a03491f286",
+        "relational-domain-schema-design/evals/cases.md": "9905b44297ea6506a229640a6e0fdddd4fa77ce850f4669f58022c4dd246d046",
         "search-index-lifecycle/SKILL.md": "7892768b77331d3654d6f7c5b8c422820fc977bbd0ef604262a3c70fe4f4a6d2",
         "search-index-lifecycle/evals/cases.md": "abb708aa98082413926b8f92ff08c4aeaeef1c3bafa52b9820dbc1d765d94acc",
         "secret-rotation-lifecycle/SKILL.md": "23b183d8bb5cfe72368d335fb4ad9167ebdc558595f1d3519e97869e852551b2",
@@ -425,13 +479,15 @@
         "service-slo-error-budget/SKILL.md": "c1dd8e0be109341f2fdcf4f6bde18802638c1b1fbf8b0c0b083c12b58267b6bb",
         "service-slo-error-budget/evals/cases.md": "ee8820923e80b2be5cdc0f65073353a2a829af2770c41eac2174779e923f2797",
         "transactional-outbox/SKILL.md": "2c6fbeb91f00e170c9a8266b2b24edc297362245e3daa905c5f48f26a02f94ea",
-        "transactional-outbox/evals/cases.md": "1eb584b3e645cd28ee0f6d4dbc57e9866ab923d0fde2b2f25aa7cae22b096d19"
+        "transactional-outbox/evals/cases.md": "1eb584b3e645cd28ee0f6d4dbc57e9866ab923d0fde2b2f25aa7cae22b096d19",
+        "workload-iam-least-privilege/SKILL.md": "674bb143b974a5ea814d72e5f33c687094316d74f1ca4769f369c4947dc1bc1c",
+        "workload-iam-least-privilege/evals/cases.md": "b3b73e9f55947df96a4b55f9dd3fcf26cccd8ef32dbd057f4dca689d7d5d34d2"
       },
-      "skills": 20
+      "skills": 28
     },
     {
       "bundle": "visual-depth",
-      "bundleManifestSha256": "51c5b59f892f0b8271d005da4d9d418e4357854150d4772a9955f5b95bc00409",
+      "bundleManifestSha256": "6ba4892e24ad5ad93da278c00338d55e85fb9c5596a6555acb0bf8f4cfd5ef7a",
       "exactFiles": 12,
       "install": "pass",
       "skillFileHashes": {
@@ -452,7 +508,7 @@
     },
     {
       "bundle": "quality-delivery",
-      "bundleManifestSha256": "39620c4112f0b433f3b3505cb88a486c48b2e2438ec8cbd926a669c770ccbe05",
+      "bundleManifestSha256": "73577e33760552d30c792d1bf0de292f50b0e51738ba25bb982d1697339cfdf6",
       "exactFiles": 40,
       "install": "pass",
       "skillFileHashes": {
@@ -505,6 +561,6 @@
   "modelInvocation": "Not Run",
   "nativeClient": "codex-cli 0.172.0-alpha.2",
   "publicMarketplaceListed": false,
-  "release": "0.1.0",
-  "totalSkills": 218
+  "release": "0.2.0",
+  "totalSkills": 246
 }

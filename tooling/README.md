@@ -1,6 +1,6 @@
 # Vedzora Professional Skills: offline release tooling
 
-Status: synthetic fixtures statically validated; real platform installs/invocations and public directory listings **not tested or confirmed**.
+Status: synthetic fixtures and static packaging validated; actual native Codex installation is recorded separately per release. Model invocation and public directory listing are not verified.
 
 ## Run
 
@@ -9,7 +9,7 @@ From repository root, substitute the actual source and an unused sibling destina
 
 ```sh
 python -B tooling/pack.py --root . validate
-python -B tooling/pack.py --root . build --out ../vedzora-release-0.1.0
+python -B tooling/pack.py --root "$PWD" build --out "$(dirname "$PWD")/vedzora-release-0.2.0"
 python -B -m unittest discover -s tooling -p 'test_*.py' -v
 ```
 
@@ -66,3 +66,5 @@ Add --apply only after reviewing the printed paths. Installation uses explicit e
 Per-platform official documentation and claim boundaries are generated in COMPATIBILITY.md. Native install evidence requires actual version/client, benign selected-skill invocation, unmatched-task negative and permission-gate test; never mark a marketplace listed without independent listing evidence.
 
 Schema source and licensing: see THIRD_PARTY.md. 
+
+Optional original `tooling/examples/` scripts are source-only, independently reviewed synthetic demonstrations, not installed skills. Scripts using reportlab, pypdf, openpyxl, PyMuPDF, python-docx or jsonschema require the corresponding already-authorized local dependencies; their licenses apply separately, no dependency code bundled or installed automatically.

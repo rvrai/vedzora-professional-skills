@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "count": 218,
+  "version": "0.2.0",
+  "count": 246,
   "skills": [
     {
       "id": "color-science-and-palette",
@@ -164,6 +164,17 @@
       "sha256": "641ff6f8735a6b3950aa672b119b21ad3b48b9e09f27694df1a6032b2b5c4f4b",
       "fixtureFiles": [
         "evals/cases.json"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "accessible-editorial-content",
+      "description": "Use when authoring or editing accessible web articles, guidance, public information and landing-page copy; not auditing document structure or design styling.",
+      "bundle": "design-engineering",
+      "card": "skills/accessible-editorial-content/SKILL.md",
+      "sha256": "8debc1b85a09cadcbeb5c3c2e04606d313eb561773384aeda74f34e1f70a900e",
+      "fixtureFiles": [
+        "evals/cases.md"
       ],
       "verification": "authored; inspect release evidence for actual validation"
     },
@@ -441,11 +452,33 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "export-redaction-verification",
+      "description": "Use when creating or independently checking a sanitized derivative of authorized PDFs, office files, spreadsheets, CSV/JSON or other structured exports; verify scoped nonrecoverability of removed content without claiming universal anonymity or legal privilege.",
+      "bundle": "security",
+      "card": "skills/export-redaction-verification/SKILL.md",
+      "sha256": "c15efe1060ae5e2410e40593816d66f29b2d379d1f297d2b92f8e155814541e7",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "input-and-query-safety",
       "description": "Use when implementing or reviewing untrusted input validation, contextual encoding, sanitization, database query safety, parameterized queries or mass assignment prevention.",
       "bundle": "security",
       "card": "skills/input-and-query-safety/SKILL.md",
       "sha256": "baa0fee3d7882998ec93a8c2ad91a01a97bedbf9f46486f2bbb2c65930404413",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "nonproduction-dataset-privacy-gate",
+      "description": "Use when reviewing whether an authorized dataset may enter a nonproduction environment, evaluating residual personal data, pseudonymization, anonymization limits and controlled test access; not generating synthetic fixtures.",
+      "bundle": "security",
+      "card": "skills/nonproduction-dataset-privacy-gate/SKILL.md",
+      "sha256": "43d9e1cbe27e0448ce8f927924677f208089953fd2dae51598db87549abd162c",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -479,6 +512,17 @@
       "bundle": "security",
       "card": "skills/rate-limit-and-abuse/SKILL.md",
       "sha256": "a9923f231ca5ff4464b4760a659333108ab1a2d5426f6ba227568ec5374eb555",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "record-retention-and-deletion-verification",
+      "description": "Use when implementing or auditing structured record retention, deletion, archive, legal-hold handling and downstream propagation; not object-storage lifecycle or legal determination.",
+      "bundle": "security",
+      "card": "skills/record-retention-and-deletion-verification/SKILL.md",
+      "sha256": "dfc3cdf184733e61240a93c9854f6167793d70ed78f3f6308b1ad6e034b7e68e",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -555,6 +599,28 @@
       "card": "skills/career-research/SKILL.md",
       "sha256": "7fc4689becd33528b10a0d5b4d2f18d785a06ace3cb48b6c4da697514d1afabc",
       "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "competitive-capability-comparison",
+      "description": "Use when comparing competing software/service capabilities using factual public evidence and fit criteria; not customer impersonation, proprietary-code extraction or general factual research.",
+      "bundle": "product-professional",
+      "card": "skills/competitive-capability-comparison/SKILL.md",
+      "sha256": "4af2a20378282a427a7c33573fc9318928826d1db50bc48d12183a7fb6f9f12c",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "crawl-directive-release-verification",
+      "description": "Use when implementing or releasing specific robots, meta/X-Robots-Tag, sitemap and canonical directive changes on a website; not surveying SEO symptoms.",
+      "bundle": "product-professional",
+      "card": "skills/crawl-directive-release-verification/SKILL.md",
+      "sha256": "6802c038e16fc406ac7c481e7fdf9a45ddf89f71422f61d014d619483026b277",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
@@ -636,6 +702,28 @@
       "card": "skills/resume-evidence-review/SKILL.md",
       "sha256": "b77f94fd691702fee000408c6e289bc1f3d89681287c1eab4214a900dd72e8c4",
       "fixtureFiles": [],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "site-migration-search-continuity",
+      "description": "Use when planning a domain, CMS or URL structure migration with search visibility preservation, per-URL redirects and post-move validation.",
+      "bundle": "product-professional",
+      "card": "skills/site-migration-search-continuity/SKILL.md",
+      "sha256": "f83ce03cf25817c2de6e9affccea74050ec3851e743dc0a91f887901f0672fb2",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "structured-data-eligibility-review",
+      "description": "Use when implementing or testing JSON-LD structured data for search discovery and rich-result eligibility; not general technical SEO auditing.",
+      "bundle": "product-professional",
+      "card": "skills/structured-data-eligibility-review/SKILL.md",
+      "sha256": "ea7e5046174a0364e42744b8b73d9736c54ef1a0f921e81bd8c2e1bb013d5b5e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
@@ -970,6 +1058,17 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "data-orchestration-dag-scheduling",
+      "description": "Use when designing scheduled data DAG dependencies, data intervals, backfills, catch-up, late inputs and failure recovery; not generic recurring assistant automation or ETL idempotency.",
+      "bundle": "agent-data",
+      "card": "skills/data-orchestration-dag-scheduling/SKILL.md",
+      "sha256": "c528ac71c01ad8013e8db83dd6e23b28ee8e75e86c39b3993bd9ee0a4a19ebde",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "data-pipeline-idempotency",
       "description": "Use when designing batch/stream data pipelines, ETL/ELT retries, backfills, partial failure recovery and atomic data publication.",
       "bundle": "agent-data",
@@ -986,6 +1085,17 @@
       "bundle": "agent-data",
       "card": "skills/data-quality-contract/SKILL.md",
       "sha256": "2dedb2980eddf9692fbd6a975a5ee43fd767aca3c8bdb507857907b101af33bd",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "data-transformation-contract-testing",
+      "description": "Use when verifying SQL/dbt/ETL transformations from source tables to derived datasets, including model logic, joins and incremental parity; not generic dataset quality checks or pipeline retry design.",
+      "bundle": "agent-data",
+      "card": "skills/data-transformation-contract-testing/SKILL.md",
+      "sha256": "1e56cfe0d36252dac20e5fdcf3c87f2ab9a32ec88bac13a08f30c5c20ea39b4f",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1096,6 +1206,17 @@
       "bundle": "agent-data",
       "card": "skills/visualization-data-integrity/SKILL.md",
       "sha256": "95a74c0c153694da8d10046be31de280c046897f0efeafbf0850a1f7d47e63b1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "warehouse-dimensional-modeling",
+      "description": "Use when designing analytics warehouse facts, dimensions, grain, conformed keys and history for trustworthy business reporting; not product metric definitions or operational schema.",
+      "bundle": "agent-data",
+      "card": "skills/warehouse-dimensional-modeling/SKILL.md",
+      "sha256": "fcd58a7e55a15aa1082b7be1150fe934e3b522b5c1ee78eb89694de3993dac6a",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1344,6 +1465,28 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "calendar-integration-conflict-control",
+      "description": "Use when preparing or reviewing permissioned calendar integration workflows for availability, time zones, event recurrence, rescheduling and invitation side effects.",
+      "bundle": "business-operations",
+      "card": "skills/calendar-integration-conflict-control/SKILL.md",
+      "sha256": "ff653f6a784ec8398be8eefdb100b26ac374235ad467f124e84cc72f6a9a721e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "commerce-order-state-review",
+      "description": "Use when designing or reviewing authorized checkout, order, payment confirmation, fulfillment, cancellation and return/refund state transitions; not executing real purchases or financial advice.",
+      "bundle": "business-operations",
+      "card": "skills/commerce-order-state-review/SKILL.md",
+      "sha256": "daf7e3290f44cc040aa0eba3f0bd19279726db4082fabc2bbf1d34a0b4111d95",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "contract-and-policy-issue-spotting",
       "description": "Use when reading an authorized contract or policy to identify obligations, dates, unclear clauses or questions for qualified professional review, not to give legal advice.",
       "bundle": "business-operations",
@@ -1393,6 +1536,17 @@
       "bundle": "business-operations",
       "card": "skills/document-accessibility-audit/SKILL.md",
       "sha256": "729cc0cbf5420a0cb9e8f9481e7aa4610f0396fd8b6fbc72003a18177577b89b",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "document-conversion-fidelity",
+      "description": "Use when converting existing approved documents between editable office formats, PDF, HTML or images while preserving content/layout and validating export; not authoring new documents.",
+      "bundle": "business-operations",
+      "card": "skills/document-conversion-fidelity/SKILL.md",
+      "sha256": "f0a991def70256dbb552469f85be467216c63ccaa2be77bd09df420aabaa8f9a",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1454,6 +1608,17 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "inventory-stock-reconciliation",
+      "description": "Use when reconciling sellable inventory against physical stock, reservations, adjustments, returns and warehouse/site scope; not data pipeline or generic accounting reconciliation.",
+      "bundle": "business-operations",
+      "card": "skills/inventory-stock-reconciliation/SKILL.md",
+      "sha256": "029e499cbd5171c8bc47ef7410973a36529d35bb8ddec6219f303cf633c71563",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "knowledge-base-governance",
       "description": "Use when constructing or maintaining a knowledge base, searchable internal documentation, decision records, ownership or content freshness across teams.",
       "bundle": "business-operations",
@@ -1470,6 +1635,17 @@
       "bundle": "business-operations",
       "card": "skills/learning-module-design/SKILL.md",
       "sha256": "47703ca428bfe412807a97e93525fc2b6fe4066ffe4ddc82f98771fda9b5fb1c",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "local-business-listing-verification",
+      "description": "Use when preparing or reviewing authentic local business profiles, map listings and directory identity across locations; not bulk link placement.",
+      "bundle": "business-operations",
+      "card": "skills/local-business-listing-verification/SKILL.md",
+      "sha256": "a4c0a78f64ad0198648585794bbf847ded483ac5fcf17b58eccdb112fac7439e",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1503,6 +1679,17 @@
       "bundle": "business-operations",
       "card": "skills/presentation-decision-story/SKILL.md",
       "sha256": "721b943df932b2ef67d62fd47dd29f1546096420a9072207249eab6fa5006665",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "product-catalog-variant-integrity",
+      "description": "Use when creating or reviewing commerce product catalog variants, identifiers, SKU/GTIN mappings, item fields, media and publication state.",
+      "bundle": "business-operations",
+      "card": "skills/product-catalog-variant-integrity/SKILL.md",
+      "sha256": "9e993c54e2ebdba8a931187a96907a9884f21810e4c043acd4c18ebcd19aa55d",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1553,11 +1740,44 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "search-visibility-snapshot",
+      "description": "Use when measuring reproducible observations of search result visibility for defined query/location/device contexts; not Search Console performance diagnosis or personalized ranking promises.",
+      "bundle": "business-operations",
+      "card": "skills/search-visibility-snapshot/SKILL.md",
+      "sha256": "0ddc83f3b4c936a5956b2030151f176abc30e1fbebe31e5bb16b92243bde4d39",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "software-plan-pricing-comparison",
+      "description": "Use when comparing publicly advertised software plans, subscription tiers or service quote costs for a defined workload; not investment, tax or regulated financial advice.",
+      "bundle": "business-operations",
+      "card": "skills/software-plan-pricing-comparison/SKILL.md",
+      "sha256": "528267a60b477b177edccc156dd93fcfce5f1be05fdbb0a1ad9e515a3732081e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "spreadsheet-model-quality",
       "description": "Use when building or auditing spreadsheets with formulas, validation, summaries, reconciliation between sheets or model handoff.",
       "bundle": "business-operations",
       "card": "skills/spreadsheet-model-quality/SKILL.md",
       "sha256": "55a051180698caa7e55440508df7b4a701cb235c3bfa01f9aaa7c546568ec95a",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "structured-document-extraction",
+      "description": "Use when extracting field values or table rows from authorized documents, receipts, forms or OCR into a typed, auditable output without fabricating missing values.",
+      "bundle": "business-operations",
+      "card": "skills/structured-document-extraction/SKILL.md",
+      "sha256": "1497045415664035e61a50590beb381cb70817659edc0c0b629e655007b92362",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1786,6 +2006,28 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "cloud-account-and-network-ownership",
+      "description": "Use when planning cloud account/project/subscription separation, environment ownership, shared network governance, delegated administration and cross-account trust; not packet-level troubleshooting.",
+      "bundle": "backend-cloud",
+      "card": "skills/cloud-account-and-network-ownership/SKILL.md",
+      "sha256": "75b2b9aaf1721d4e10440d03db82f48fd1bca9439373f948b0829da8dbf08799",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "cloud-cost-allocation-and-budgeting",
+      "description": "Use when reconciling cloud spend by account/workload/team, allocating shared costs and drafting budget alerts or owner reporting; not purchasing or configuring billing services.",
+      "bundle": "backend-cloud",
+      "card": "skills/cloud-cost-allocation-and-budgeting/SKILL.md",
+      "sha256": "d70d64f879c03e23df5a1326bcfeb2833036c37dc4a3b079592d7e02addd4e12",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "cloud-network-path-review",
       "description": "Use when designing or debugging cloud application network reachability, segmentation, DNS, routing, private services, egress and TLS boundaries.",
       "bundle": "backend-cloud",
@@ -1797,11 +2039,44 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "cloud-usage-cost-forecast-review",
+      "description": "Use when estimating future infrastructure spend from usage drivers and unit pricing, comparing workload scenarios or evaluating cost uncertainty; not actual procurement or generic budget allocation.",
+      "bundle": "backend-cloud",
+      "card": "skills/cloud-usage-cost-forecast-review/SKILL.md",
+      "sha256": "ff89428622138e0c82f9c487fd6babd690315975a5e75851106f0abef0419b04",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "database-index-workload-design",
+      "description": "Use when selecting and reviewing a database index portfolio from workload/query patterns, read/write tradeoffs and uniqueness needs; not diagnosing one PostgreSQL query plan.",
+      "bundle": "backend-cloud",
+      "card": "skills/database-index-workload-design/SKILL.md",
+      "sha256": "9b193351c44937f4f9a21dc519aa1b50978e71b4f928dc480ac706f18ad5df9e",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "database-isolation-invariants",
       "description": "Use when selecting relational database transaction isolation, locking, uniqueness constraints and retry behavior for multi-row business invariants; not general language concurrency.",
       "bundle": "backend-cloud",
       "card": "skills/database-isolation-invariants/SKILL.md",
       "sha256": "bbfcf3a70379506f7a3b39fc8dbebc92664df779f557ac950853e3141e1b16c1",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "database-partition-and-shard-planning",
+      "description": "Use when considering database partitioning, sharding or distributed data placement for scale, locality, lifecycle and tenant isolation; not general cloud scaling.",
+      "bundle": "backend-cloud",
+      "card": "skills/database-partition-and-shard-planning/SKILL.md",
+      "sha256": "c1d130cde7b74f157f757f404feaeb3a3e3dd5582d4307209db558667df63f62",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1835,6 +2110,17 @@
       "bundle": "backend-cloud",
       "card": "skills/distributed-trace-propagation/SKILL.md",
       "sha256": "125590f37346036e4eb61bc581a79743b17b657af7f169fae6f2f733e105b3ee",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "document-database-aggregate-modeling",
+      "description": "Use when choosing document-database aggregate boundaries, embedding versus referencing, schema validation, query patterns or bounded document growth; not relational schema migration or generic data flow.",
+      "bundle": "backend-cloud",
+      "card": "skills/document-database-aggregate-modeling/SKILL.md",
+      "sha256": "d1d450c334eab06efa9342f29f9ce55a23124768bf34ddf89bef8fe041012a60",
       "fixtureFiles": [
         "evals/cases.md"
       ],
@@ -1940,6 +2226,17 @@
       "verification": "authored; inspect release evidence for actual validation"
     },
     {
+      "id": "relational-domain-schema-design",
+      "description": "Use when designing relational entities, keys, relationships, constraints and normalization for business data; not migration, query plan, transaction isolation or API contract implementation.",
+      "bundle": "backend-cloud",
+      "card": "skills/relational-domain-schema-design/SKILL.md",
+      "sha256": "dd6312c5ae729703b5a05da5ff0fe4746609974767488410170480a03491f286",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
       "id": "search-index-lifecycle",
       "description": "Use when designing application search indexes for mutable records, lexical ranking, filters, synchronization and zero-downtime reindexing; not generative retrieval or SEO.",
       "bundle": "backend-cloud",
@@ -1989,6 +2286,17 @@
       "bundle": "backend-cloud",
       "card": "skills/transactional-outbox/SKILL.md",
       "sha256": "2c6fbeb91f00e170c9a8266b2b24edc297362245e3daa905c5f48f26a02f94ea",
+      "fixtureFiles": [
+        "evals/cases.md"
+      ],
+      "verification": "authored; inspect release evidence for actual validation"
+    },
+    {
+      "id": "workload-iam-least-privilege",
+      "description": "Use when reviewing service identities, cloud workload roles, resource permissions, trust relationships or least-privilege policies; not end-user authorization or secret rotation.",
+      "bundle": "backend-cloud",
+      "card": "skills/workload-iam-least-privilege/SKILL.md",
+      "sha256": "674bb143b974a5ea814d72e5f33c687094316d74f1ca4769f369c4947dc1bc1c",
       "fixtureFiles": [
         "evals/cases.md"
       ],

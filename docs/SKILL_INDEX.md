@@ -24,6 +24,7 @@ Professional visual craft and design patterns
 ## Design Engineering
 User experience and design engineering
 
+- [accessible-editorial-content](../skills/accessible-editorial-content/SKILL.md): Use when authoring or editing accessible web articles, guidance, public information and landing-page copy; not auditing document structure or design styling.
 - [accessible-interaction](../skills/accessible-interaction/SKILL.md): Use when implementing or auditing accessible web navigation, interactive controls, dialogs, forms, keyboard access, focus, contrast or assistive technology behavior.
 - [api-contract-design](../skills/api-contract-design/SKILL.md): Use when designing or changing an HTTP API, request/response schema, error format, authentication boundary, versioning or compatibility contract.
 - [browser-journey-testing](../skills/browser-journey-testing/SKILL.md): Use when validating deployed or local web user journeys through a real browser, including authentication, UI integration, redirects, failures and role permissions.
@@ -59,10 +60,13 @@ Defensive and secure software engineering
 - [api-authentication](../skills/api-authentication/SKILL.md): Use when designing or auditing authentication middleware, protected APIs, sessions, access tokens, logout, credential handling or service-to-service identity.
 - [audit-event-integrity](../skills/audit-event-integrity/SKILL.md): Use when implementing or auditing administrator action logs, security events, audit trails, correlation, tamper resistance or retention controls.
 - [dependency-provenance](../skills/dependency-provenance/SKILL.md): Use when auditing dependency licenses, vulnerable packages, SBOM, third-party code origin, updates or software supply-chain risk.
+- [export-redaction-verification](../skills/export-redaction-verification/SKILL.md): Use when creating or independently checking a sanitized derivative of authorized PDFs, office files, spreadsheets, CSV/JSON or other structured exports; verify scoped nonrecoverability of removed content without claiming universal anonymity or legal privilege.
 - [input-and-query-safety](../skills/input-and-query-safety/SKILL.md): Use when implementing or reviewing untrusted input validation, contextual encoding, sanitization, database query safety, parameterized queries or mass assignment prevention.
+- [nonproduction-dataset-privacy-gate](../skills/nonproduction-dataset-privacy-gate/SKILL.md): Use when reviewing whether an authorized dataset may enter a nonproduction environment, evaluating residual personal data, pseudonymization, anonymization limits and controlled test access; not generating synthetic fixtures.
 - [privacy-data-flow](../skills/privacy-data-flow/SKILL.md): Use when mapping personal data collection, processing, sharing, retention, access, redaction or privacy boundaries in software.
 - [private-object-storage](../skills/private-object-storage/SKILL.md): Use when designing or auditing private storage buckets, object ACLs, upload/download grants, short-lived signed URLs, tenant object isolation or lifecycle rules.
 - [rate-limit-and-abuse](../skills/rate-limit-and-abuse/SKILL.md): Use when mitigating abusive public forms, OTP/login attempts, resource exhaustion, expensive requests, automated workflow abuse, rate limits or risk-based CAPTCHA.
+- [record-retention-and-deletion-verification](../skills/record-retention-and-deletion-verification/SKILL.md): Use when implementing or auditing structured record retention, deletion, archive, legal-hold handling and downstream propagation; not object-storage lifecycle or legal determination.
 - [secure-config-audit](../skills/secure-config-audit/SKILL.md): Use when checking deployed environment security settings, HTTPS, TLS, CORS, browser headers, production debug behavior, admin exposure or configuration drift.
 - [secure-file-uploads](../skills/secure-file-uploads/SKILL.md): Use when validating upload content, MIME or extension checks, file size, archive processing, image/document transformation, quarantine and safe publication.
 - [security-review](../skills/security-review/SKILL.md): Use when performing independent scoped security review, acceptance evidence review, threat assessment or regression gate for application changes.
@@ -74,6 +78,8 @@ Research, product and professional practice
 
 - [backlog-prioritization](../skills/backlog-prioritization/SKILL.md): Order a product backlog against goals, evidence, capacity and dependencies; use when ranking features or planning a release, not for fabricated precision.
 - [career-research](../skills/career-research/SKILL.md): Research roles, occupations and live job openings against a candidate's actual goals and constraints; not automated or fabricated applications.
+- [competitive-capability-comparison](../skills/competitive-capability-comparison/SKILL.md): Use when comparing competing software/service capabilities using factual public evidence and fit criteria; not customer impersonation, proprietary-code extraction or general factual research.
+- [crawl-directive-release-verification](../skills/crawl-directive-release-verification/SKILL.md): Use when implementing or releasing specific robots, meta/X-Robots-Tag, sitemap and canonical directive changes on a website; not surveying SEO symptoms.
 - [evidence-based-research](../skills/evidence-based-research/SKILL.md): Research a factual question and synthesize traceable findings, limitations and open questions; not a substitute for live primary evidence or expert advice.
 - [experiment-design](../skills/experiment-design/SKILL.md): Design a proportionate product experiment or feasibility test with defined metrics and stopping rules; not clinical trials or unapproved production exposure.
 - [organic-marketing-plan](../skills/organic-marketing-plan/SKILL.md): Plan organic audience discovery, professional content and distribution without paid ads, fake engagement, spam or unapproved publication.
@@ -83,6 +89,8 @@ Research, product and professional practice
 - [project-risk-review](../skills/project-risk-review/SKILL.md): Review project risks, dependencies and mitigations before a delivery decision; not compliance certification or legal/medical/financial advice.
 - [requirements-acceptance](../skills/requirements-acceptance/SKILL.md): Turn an evidenced user need into bounded functional requirements and observable acceptance checks; use for PRDs, stories and failure-path criteria.
 - [resume-evidence-review](../skills/resume-evidence-review/SKILL.md): Review or tailor a resume by linking each claim to verifiable candidate evidence and role requirements; not fabricated ATS scoring or personal screening answers.
+- [site-migration-search-continuity](../skills/site-migration-search-continuity/SKILL.md): Use when planning a domain, CMS or URL structure migration with search visibility preservation, per-URL redirects and post-move validation.
+- [structured-data-eligibility-review](../skills/structured-data-eligibility-review/SKILL.md): Use when implementing or testing JSON-LD structured data for search discovery and rich-result eligibility; not general technical SEO auditing.
 - [technical-documentation](../skills/technical-documentation/SKILL.md): Write or audit a developer procedure, API guide, runbook or handover using verified versions and reproducible examples.
 - [technical-seo-audit](../skills/technical-seo-audit/SKILL.md): Audit a site's technical discoverability and indexing signals against official search guidance; not guaranteed ranking or manipulative SEO.
 - [ux-journey-mapping](../skills/ux-journey-mapping/SKILL.md): Map user journeys from observed actions, touchpoints and outcomes; use for journey gaps and service workflow analysis, not unverified persona invention.
@@ -126,8 +134,10 @@ Agent, AI and data specialist workflows
 - [analytical-metric-validation](../skills/analytical-metric-validation/SKILL.md): Use when auditing SQL analytics, KPI definitions, cohort comparisons, weighted aggregates, denominator consistency and dashboard correctness.
 - [browser-automation-boundaries](../skills/browser-automation-boundaries/SKILL.md): Use when automating authorized browser interactions, forms, account-specific flows, external actions and safe handoffs; not a test assertion workflow alone.
 - [data-lineage-and-provenance](../skills/data-lineage-and-provenance/SKILL.md): Use when tracing data origin, transformations, ownership, versions and derived outputs for audit, incident diagnosis or reproducible analysis.
+- [data-orchestration-dag-scheduling](../skills/data-orchestration-dag-scheduling/SKILL.md): Use when designing scheduled data DAG dependencies, data intervals, backfills, catch-up, late inputs and failure recovery; not generic recurring assistant automation or ETL idempotency.
 - [data-pipeline-idempotency](../skills/data-pipeline-idempotency/SKILL.md): Use when designing batch/stream data pipelines, ETL/ELT retries, backfills, partial failure recovery and atomic data publication.
 - [data-quality-contract](../skills/data-quality-contract/SKILL.md): Use when specifying and validating dataset schema, uniqueness, null semantics, completeness, freshness, range and referential integrity before consumption.
+- [data-transformation-contract-testing](../skills/data-transformation-contract-testing/SKILL.md): Use when verifying SQL/dbt/ETL transformations from source tables to derived datasets, including model logic, joins and incremental parity; not generic dataset quality checks or pipeline retry design.
 - [llm-prompt-injection-defense](../skills/llm-prompt-injection-defense/SKILL.md): Use when threat-modeling generative AI apps against indirect prompt injection, exfiltration attempts, tool misuse and untrusted retrieved content.
 - [mcp-tool-integration-review](../skills/mcp-tool-integration-review/SKILL.md): Use when designing or reviewing MCP client/server capabilities, schemas, transport, authorization, tool result handling and approval boundaries.
 - [ml-experiment-reproducibility](../skills/ml-experiment-reproducibility/SKILL.md): Use when designing or reviewing machine-learning experiments, train/validation/test split strategy, leakage controls and trial tracking.
@@ -138,6 +148,7 @@ Agent, AI and data specialist workflows
 - [retrieval-index-design](../skills/retrieval-index-design/SKILL.md): Use when designing document ingestion, chunking, embedding, metadata filters, lexical/hybrid retrieval and access-aware indexing for retrieval-augmented systems.
 - [scheduled-automation-safety](../skills/scheduled-automation-safety/SKILL.md): Use when implementing recurring or event-driven workflows, monitoring loops, reminders, retries, cancellation and bounded background actions.
 - [visualization-data-integrity](../skills/visualization-data-integrity/SKILL.md): Use when checking the data behind charts or interactive reports: selection, aggregation, missingness, scales, tooltips, filters and accessible tabular equivalence.
+- [warehouse-dimensional-modeling](../skills/warehouse-dimensional-modeling/SKILL.md): Use when designing analytics warehouse facts, dimensions, grain, conformed keys and history for trustworthy business reporting; not product metric definitions or operational schema.
 
 ## Creative Media
 Creative and media specialist workflows
@@ -168,26 +179,35 @@ Creative and media specialist workflows
 Business and operations workflows
 
 - [accounting-record-reconciliation](../skills/accounting-record-reconciliation/SKILL.md): Use when reconciling supplied financial records, invoices, statements or ledger extracts for educational or internal reporting support, without moving funds or giving tax advice.
+- [calendar-integration-conflict-control](../skills/calendar-integration-conflict-control/SKILL.md): Use when preparing or reviewing permissioned calendar integration workflows for availability, time zones, event recurrence, rescheduling and invitation side effects.
+- [commerce-order-state-review](../skills/commerce-order-state-review/SKILL.md): Use when designing or reviewing authorized checkout, order, payment confirmation, fulfillment, cancellation and return/refund state transitions; not executing real purchases or financial advice.
 - [contract-and-policy-issue-spotting](../skills/contract-and-policy-issue-spotting/SKILL.md): Use when reading an authorized contract or policy to identify obligations, dates, unclear clauses or questions for qualified professional review, not to give legal advice.
 - [conversion-funnel-analysis](../skills/conversion-funnel-analysis/SKILL.md): Use when diagnosing funnel drop-off across acquisition, signup, onboarding or purchase using aggregate behavior and defined conversions.
 - [crm-pipeline-hygiene](../skills/crm-pipeline-hygiene/SKILL.md): Use when cleaning or reviewing CRM pipeline records, stage consistency, duplicates, follow-up status and ownership.
 - [customer-support-triage](../skills/customer-support-triage/SKILL.md): Use when classifying inbound support cases, preparing responses, escalating defects or coordinating incident/customer follow-up.
 - [document-accessibility-audit](../skills/document-accessibility-audit/SKILL.md): Use when checking accessibility of documents, PDF exports, spreadsheets or presentation files rather than interactive web UI.
+- [document-conversion-fidelity](../skills/document-conversion-fidelity/SKILL.md): Use when converting existing approved documents between editable office formats, PDF, HTML or images while preserving content/layout and validating export; not authoring new documents.
 - [document-production](../skills/document-production/SKILL.md): Use when preparing a polished report, policy, brief, printable document or editable office deliverable from approved source material.
 - [editorial-accuracy-review](../skills/editorial-accuracy-review/SKILL.md): Use when editing a draft for clarity, factual accuracy, tone, consistency, grammar, citations or publication readiness without changing its authorial intent.
 - [editorial-content-calendar](../skills/editorial-content-calendar/SKILL.md): Use when scheduling original editorial topics across channels, assigning production owners, reviewing dependencies or planning publishing cadence.
 - [employee-onboarding-plan](../skills/employee-onboarding-plan/SKILL.md): Use when preparing role-specific employee onboarding, access request checklist, training sequence and handoff for a new team member.
 - [financial-scenario-modeling](../skills/financial-scenario-modeling/SKILL.md): Use when building educational budgets, cash-flow forecasts, break-even or scenario comparisons from user-supplied assumptions, without securities advice or transactions.
+- [inventory-stock-reconciliation](../skills/inventory-stock-reconciliation/SKILL.md): Use when reconciling sellable inventory against physical stock, reservations, adjustments, returns and warehouse/site scope; not data pipeline or generic accounting reconciliation.
 - [knowledge-base-governance](../skills/knowledge-base-governance/SKILL.md): Use when constructing or maintaining a knowledge base, searchable internal documentation, decision records, ownership or content freshness across teams.
 - [learning-module-design](../skills/learning-module-design/SKILL.md): Use when designing structured learning modules, training exercises, assessments and progression for learners based on approved objectives.
+- [local-business-listing-verification](../skills/local-business-listing-verification/SKILL.md): Use when preparing or reviewing authentic local business profiles, map listings and directory identity across locations; not bulk link placement.
 - [marketing-performance-attribution](../skills/marketing-performance-attribution/SKILL.md): Use when measuring campaign effectiveness, comparing marketing channels, attribution, acquisition costs or engagement from authorized analytics data.
 - [operational-runbook-handoff](../skills/operational-runbook-handoff/SKILL.md): Use when developing a repeatable operational procedure, service ownership handoff, routine maintenance or on-call runbook, distinct from system architecture documentation.
 - [presentation-decision-story](../skills/presentation-decision-story/SKILL.md): Use when creating or revising a presentation for a business decision, stakeholder briefing, training or project review.
+- [product-catalog-variant-integrity](../skills/product-catalog-variant-integrity/SKILL.md): Use when creating or reviewing commerce product catalog variants, identifiers, SKU/GTIN mappings, item fields, media and publication state.
 - [project-dependency-scheduling](../skills/project-dependency-scheduling/SKILL.md): Use when building a project timeline, milestone plan, delivery dependencies, critical path or schedule recovery rather than prioritizing backlog features.
 - [recruitment-process-coordination](../skills/recruitment-process-coordination/SKILL.md): Use when coordinating candidate pipeline, interview scheduling, recruiting status, communications draft and requisition handoffs from employer side.
 - [sales-opportunity-qualification](../skills/sales-opportunity-qualification/SKILL.md): Use when evaluating business prospects or inbound opportunities, preparing discovery briefs and deciding whether a lead is a feasible fit, without sending outreach.
 - [search-performance-analysis](../skills/search-performance-analysis/SKILL.md): Use when investigating organic search performance trends, search queries, pages, impressions, clicks and index visibility rather than auditing technical site configuration.
+- [search-visibility-snapshot](../skills/search-visibility-snapshot/SKILL.md): Use when measuring reproducible observations of search result visibility for defined query/location/device contexts; not Search Console performance diagnosis or personalized ranking promises.
+- [software-plan-pricing-comparison](../skills/software-plan-pricing-comparison/SKILL.md): Use when comparing publicly advertised software plans, subscription tiers or service quote costs for a defined workload; not investment, tax or regulated financial advice.
 - [spreadsheet-model-quality](../skills/spreadsheet-model-quality/SKILL.md): Use when building or auditing spreadsheets with formulas, validation, summaries, reconciliation between sheets or model handoff.
+- [structured-document-extraction](../skills/structured-document-extraction/SKILL.md): Use when extracting field values or table rows from authorized documents, receipts, forms or OCR into a typed, auditable output without fabricating missing values.
 - [structured-interview-design](../skills/structured-interview-design/SKILL.md): Use when designing job-related structured interviews, assessment rubrics, evaluator calibration or fair hiring process without deciding eligibility or selection autonomously.
 
 ## Language Framework
@@ -220,11 +240,17 @@ Language and framework specialist workflows
 Backend services and cloud engineering
 
 - [backup-restore-drill](../skills/backup-restore-drill/SKILL.md): Use when designing and testing backups, restoration, disaster recovery, recovery point/time objectives and data consistency.
+- [cloud-account-and-network-ownership](../skills/cloud-account-and-network-ownership/SKILL.md): Use when planning cloud account/project/subscription separation, environment ownership, shared network governance, delegated administration and cross-account trust; not packet-level troubleshooting.
+- [cloud-cost-allocation-and-budgeting](../skills/cloud-cost-allocation-and-budgeting/SKILL.md): Use when reconciling cloud spend by account/workload/team, allocating shared costs and drafting budget alerts or owner reporting; not purchasing or configuring billing services.
 - [cloud-network-path-review](../skills/cloud-network-path-review/SKILL.md): Use when designing or debugging cloud application network reachability, segmentation, DNS, routing, private services, egress and TLS boundaries.
+- [cloud-usage-cost-forecast-review](../skills/cloud-usage-cost-forecast-review/SKILL.md): Use when estimating future infrastructure spend from usage drivers and unit pricing, comparing workload scenarios or evaluating cost uncertainty; not actual procurement or generic budget allocation.
+- [database-index-workload-design](../skills/database-index-workload-design/SKILL.md): Use when selecting and reviewing a database index portfolio from workload/query patterns, read/write tradeoffs and uniqueness needs; not diagnosing one PostgreSQL query plan.
 - [database-isolation-invariants](../skills/database-isolation-invariants/SKILL.md): Use when selecting relational database transaction isolation, locking, uniqueness constraints and retry behavior for multi-row business invariants; not general language concurrency.
+- [database-partition-and-shard-planning](../skills/database-partition-and-shard-planning/SKILL.md): Use when considering database partitioning, sharding or distributed data placement for scale, locality, lifecycle and tenant isolation; not general cloud scaling.
 - [dead-letter-replay-control](../skills/dead-letter-replay-control/SKILL.md): Use when investigating poison messages, retry exhaustion, dead-letter queues, replay authorization and recovery of failed asynchronous work.
 - [deployment-environment-routing](../skills/deployment-environment-routing/SKILL.md): Use when centralizing dev/test/staging/production endpoint selection, runtime flavor configuration, health targets and cross-service environment isolation.
 - [distributed-trace-propagation](../skills/distributed-trace-propagation/SKILL.md): Use when implementing distributed trace context across services, queues and RPC, parent/child or links, sampling, redaction and correlation.
+- [document-database-aggregate-modeling](../skills/document-database-aggregate-modeling/SKILL.md): Use when choosing document-database aggregate boundaries, embedding versus referencing, schema validation, query patterns or bounded document growth; not relational schema migration or generic data flow.
 - [event-schema-evolution](../skills/event-schema-evolution/SKILL.md): Use when evolving versioned event/stream schemas across independent producers and consumers, including schema registry and replay compatibility.
 - [graphql-schema-resolver-safety](../skills/graphql-schema-resolver-safety/SKILL.md): Use when designing or reviewing typed GraphQL schemas, resolvers, nullability, field authorization, query cost and consumer evolution.
 - [grpc-rpc-resilience](../skills/grpc-rpc-resilience/SKILL.md): Use when defining gRPC or typed RPC service methods, status handling, deadline propagation, streaming cancellation and compatibility.
@@ -234,11 +260,13 @@ Backend services and cloud engineering
 - [oauth-oidc-integration](../skills/oauth-oidc-integration/SKILL.md): Use when integrating OAuth authorization and OpenID Connect authentication through a trusted identity provider, callback validation, token handling and session management; not designing bespoke auth.
 - [object-retention-and-lifecycle](../skills/object-retention-and-lifecycle/SKILL.md): Use when defining object-storage lifecycle, versioning, retention, legal holds, tiering, deletion risk and restoration; not basic private-bucket access setup.
 - [redis-cache-correctness](../skills/redis-cache-correctness/SKILL.md): Use when designing Redis or distributed application caches, cache-aside/write-through invalidation, stale-read limits and stampede prevention; not HTTP cache headers.
+- [relational-domain-schema-design](../skills/relational-domain-schema-design/SKILL.md): Use when designing relational entities, keys, relationships, constraints and normalization for business data; not migration, query plan, transaction isolation or API contract implementation.
 - [search-index-lifecycle](../skills/search-index-lifecycle/SKILL.md): Use when designing application search indexes for mutable records, lexical ranking, filters, synchronization and zero-downtime reindexing; not generative retrieval or SEO.
 - [secret-rotation-lifecycle](../skills/secret-rotation-lifecycle/SKILL.md): Use when planning secure secret creation, distribution, access, expiration, rotation, revocation and incident recovery; not simply scanning a config file.
 - [serverless-capacity-and-cost](../skills/serverless-capacity-and-cost/SKILL.md): Use when designing serverless functions, invocation patterns, limits, concurrency, retries, timeout, cold starts, cost and downstream protection.
 - [service-slo-error-budget](../skills/service-slo-error-budget/SKILL.md): Use when defining service-level indicators, objectives, error budgets, burn-rate alerts and release policies for real user-facing reliability.
 - [transactional-outbox](../skills/transactional-outbox/SKILL.md): Use when a service must atomically persist business changes and corresponding asynchronous event intent without unsafe dual writes.
+- [workload-iam-least-privilege](../skills/workload-iam-least-privilege/SKILL.md): Use when reviewing service identities, cloud workload roles, resource permissions, trust relationships or least-privilege policies; not end-user authorization or secret rotation.
 
 ## Visual Depth
 Advanced visual implementation and media interchange

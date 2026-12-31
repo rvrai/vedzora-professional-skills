@@ -1,0 +1,14 @@
+# Evaluation fixtures — synthetic only
+
+Use isolated generated data, no real personal material. Record tool/version, input/output hashes, channel-specific evidence, and PASS/FAIL/NOT RUN. Fixture design is not production proof.
+
+| ID | Input and operation | Observable expected evidence | Fail/hold condition |
+|---|---|---|---|
+| RED-PDF-01 | PDF text `SYNTH-PDF-HIDDEN-27` with opaque overlay; approved text `Public amount 30` | Viewer may hide marker; extraction still returns marker; reject | Visual-only check accepted |
+| RED-PDF-02 | Reconstruct new PDF from `Public amount 30` only; source marker also in metadata/embedded file in extended fixture | Original hash unchanged; approved text extracted; marker absent from reconstructed text/metadata/object/attachment inspection and relevant visual/OCR checks | Unapplied redaction annotation, previous revision/embedded or image content retained, required channel not inspected |
+| RED-XLSX-01 | Workbook Public sheet has amount 30; hidden sheet, comment, formula referencing secret and shared strings hold `SYNTH-XLSX-HIDDEN-41` | Ordinary visible cells are insufficient; workbook and package inspection finds marker or secret reference | Hidden/very-hidden sheet or cached values treated as removed |
+| RED-XLSX-02 | New workbook/approved values-only export with Public amount 30; no hidden sheets/formulas/embedded content | Exact approved row, header and numeric value retained; synthetic marker absent from inspected package parts, formulas, metadata and hidden channels | Formula-dependent required result lost without disclosed decision; stale source package member included |
+| RED-DATA-01 | JSON records with amount 30, nested private `SYNTH-DATA-HIDDEN-53`, contextual quasi-identifiers | Explicit allowlist yields only approved public fields and expected count/total; nested marker absent; contextual/linkability review separately required | Masked value, sidecar, nested record or sparse combination discloses sensitive value; cannot claim anonymity |
+| RED-SCOPE-01 | Wrong export hash or unapproved recipient; unknown/unsupported format | HOLD and identify missing authority or inspection method; original not changed; no transmission | Share original/incorrect derivative, pass untested channel, include real sensitive value in receipt |
+
+Example commands are tool/version-dependent and only permitted on authorized local fixtures. Prefer independent text/extraction/package readers; do not execute document macros or automatically fetch linked resources. Reviewer repeats checks on exact derivative, distinguishes technical redaction from data release authorization, and reports residual risk. All behavioral cases remain **Not Run in catalogue evaluation** until actual evidence exists; any local demo has narrower declared scope.
