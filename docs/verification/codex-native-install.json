@@ -1,13 +1,13 @@
 {
   "nativeClient": "codex-cli 0.172.0-alpha.2",
-  "release": "0.2.0",
+  "release": "0.2.1",
   "mode": "isolated local marketplace, no model invocation",
   "bundles": [
     {
       "bundle": "visual-design",
       "skills": 15,
       "exactFiles": 38,
-      "bundleManifestSha256": "b473ae08447bfec292c2d056c504240a97ac5cad0e809f4b3c3d9a40ceb4fad0",
+      "bundleManifestSha256": "1897c04e505932c2e7838ba65b975e479eefdc048d11cc420162fb946461e353",
       "skillFileHashes": {
         "design-handoff-specification/SKILL.md": "11576cdfd862485c381094f846e002e8e45cd31b80a5e519abb40642134070aa",
         "visual-qa-and-critique/SKILL.md": "57c312a9b9f5c92bf82333a49625d899848094b3d992a0412604c4c57af49755",
@@ -54,7 +54,7 @@
       "bundle": "design-engineering",
       "skills": 13,
       "exactFiles": 31,
-      "bundleManifestSha256": "8fffd9f50b3158299830f896e34856dc8b7f2e85032c08f86213f592f43fde28",
+      "bundleManifestSha256": "8e6034040bc8ce150597acfe4b241d88f2720b56f85d5d35b5b1f55ecae2090e",
       "skillFileHashes": {
         "concurrency-safety/SKILL.md": "8cd1adf76447ef63171282d82b1fd1f246b7968dac9969742ef8e3d0ed4e016b",
         "browser-journey-testing/SKILL.md": "06cc7164f1b903bc5951f8f711784ed9e3658b030e0050ff091f8798487e101c",
@@ -94,7 +94,7 @@
       "bundle": "code-craft",
       "skills": 12,
       "exactFiles": 12,
-      "bundleManifestSha256": "9247531f573f4b30fad7a565e24fe691a77f993f252489df132edbe19d449672",
+      "bundleManifestSha256": "e7fae68d4343a57eea29b26a91b3d07fef1613d593044f1d7fcd1cac6d33c77e",
       "skillFileHashes": {
         "atomic-ui-components/SKILL.md": "eb1a7d2edf7a5ab01a8d264a74ee74c55c71f05817856232fb3a6b092e7a1eb5",
         "functional-collections-and-higher-order-functions/SKILL.md": "e416d9bea9e2ecb2bf46155784db9a4c13449505528c23dbae3a964d44b21dcf",
@@ -115,7 +115,7 @@
       "bundle": "security",
       "skills": 15,
       "exactFiles": 30,
-      "bundleManifestSha256": "2cfd3f15a2c146f222a625c7e48f23aa2b47afaa6524650a919b96eb3d6712ce",
+      "bundleManifestSha256": "a971862ecd09118a66492cd0e62ca75fa532d551e0af93741c3e9adcae8ae18a",
       "skillFileHashes": {
         "security-review/SKILL.md": "b6f8e809eaacee32882777d46bb69c9383e2bb36a8936bb019d7a2214d82ea9e",
         "nonproduction-dataset-privacy-gate/SKILL.md": "43d9e1cbe27e0448ce8f927924677f208089953fd2dae51598db87549abd162c",
@@ -154,7 +154,7 @@
       "bundle": "product-professional",
       "skills": 18,
       "exactFiles": 22,
-      "bundleManifestSha256": "18c51d0670a137ec198697436cd8b1505c29e67903cb5979c1823bb9e6eb4a80",
+      "bundleManifestSha256": "38f54774f7d3ae046e2e7b2359480809bb1b19a14eb673ea7d5ddad6cfa2dd0f",
       "skillFileHashes": {
         "organic-marketing-plan/SKILL.md": "dcd71cdc3b0b1d8ba669d69b1d908f606614a54d9e3f7612927cbd1fac00d267",
         "professional-email-drafting/SKILL.md": "dce67031d7c8059cdceef42d2371ddf4539816d7213c7872ed099456df29be14",
@@ -185,7 +185,7 @@
       "bundle": "platform-engineering",
       "skills": 24,
       "exactFiles": 24,
-      "bundleManifestSha256": "cd962b1d874f3badeb433aa5cc23c6473cf5800346ed2959716fd77f9b25cb48",
+      "bundleManifestSha256": "d9ce472ebf5aefed8f0e398601fbd90ec15c57e14e3a3f05a772e751cfca2d0b",
       "skillFileHashes": {
         "android-build-variants-signing/SKILL.md": "1bf79a4100625e420f102f1ffca2d0121d81f561b345c41895704d9753cc305c",
         "ci-workflow-verification/SKILL.md": "edc6b8ccfa81d932e9b15d82d95acfe278807864f0ca60dbff71e15495e960ee",
@@ -218,7 +218,7 @@
       "bundle": "agent-data",
       "skills": 23,
       "exactFiles": 46,
-      "bundleManifestSha256": "b03019b1df1a35f9932e3095dedc7cdbe4df12e6837e702fe3d3d9b7fcebc9c6",
+      "bundleManifestSha256": "2199f21677b7259f591e1a67f0491a362949ae0c08df32899b3ca3b08d72c4fe",
       "skillFileHashes": {
         "prompt-contract-design/SKILL.md": "637e13ef7fdc24669e1dccdcaa4778d431caa2f230de6ada2aae62d80afd282a",
         "analytical-metric-validation/SKILL.md": "8b7ffabd675658d5a26b59406c271d4e0949ece9d550c459c6857650f818c836",
@@ -273,7 +273,7 @@
       "bundle": "creative-media",
       "skills": 21,
       "exactFiles": 42,
-      "bundleManifestSha256": "c02b3de02f9d310f7a78b6ab6894cab61126e294570cea7aa7ee99f03895c3d2",
+      "bundleManifestSha256": "463fe9f1230adc6bfba740116856a07a175cd3c6bbd81f927ea712f0f0625f2c",
       "skillFileHashes": {
         "2d-character-animation/SKILL.md": "708a4d734f63c0a433a0d37f9895527f07137bb0be60970bcdacf7024f37ceb9",
         "3d-character-rigging/SKILL.md": "d52d4a4c613f5532a79e4d514b18fffdcf8ece6d69199cf92b7d9c9afbb855ea",
@@ -324,7 +324,7 @@
       "bundle": "business-operations",
       "skills": 31,
       "exactFiles": 62,
-      "bundleManifestSha256": "302dc77ca1f1fc2668413f1bfc6d3169ebffdbaee960c01a28301448c4bcea6b",
+      "bundleManifestSha256": "f4ca293de80184f7a4a86e46a8376ba045a2f6ff63ac4502b9a8e845292976c6",
       "skillFileHashes": {
         "product-catalog-variant-integrity/SKILL.md": "9e993c54e2ebdba8a931187a96907a9884f21810e4c043acd4c18ebcd19aa55d",
         "document-accessibility-audit/SKILL.md": "729cc0cbf5420a0cb9e8f9481e7aa4610f0396fd8b6fbc72003a18177577b89b",
@@ -395,7 +395,7 @@
       "bundle": "language-framework",
       "skills": 22,
       "exactFiles": 23,
-      "bundleManifestSha256": "e0ea09509ac281338ca0d838377148267361bc5b9ae9edf15b622d3b204441ec",
+      "bundleManifestSha256": "cdbd16f811af9d28a43f7c84b2780afd8557cdc7c725c31b77af3ee9ed0efa57",
       "skillFileHashes": {
         "kotlin-coroutine-scope-lifetime/SKILL.md": "2131698e3bcbd92e162739ea0a14e59416634c84848a7d77ff150c0ccb499943",
         "cpp-resource-ownership-raii/SKILL.md": "c6040c8154f630de5fe9b640ccd3e42719933383a88e6c18fa60e58f2a4e643a",
@@ -427,7 +427,7 @@
       "bundle": "backend-cloud",
       "skills": 28,
       "exactFiles": 56,
-      "bundleManifestSha256": "3dc39d8fbbfaa09c29f3192797467e2190c3e154706c57830d1d37afcf4160fe",
+      "bundleManifestSha256": "a1a690c133d795641c250cef88a71e7c693cadfcc417c981061ef9691b657ad9",
       "skillFileHashes": {
         "database-isolation-invariants/SKILL.md": "bbfcf3a70379506f7a3b39fc8dbebc92664df779f557ac950853e3141e1b16c1",
         "backup-restore-drill/SKILL.md": "ddc03e06b12c7baa261fdfb0646267f2ad2cd3ef5fe3f8c49a7a49d96a0cb329",
@@ -492,7 +492,7 @@
       "bundle": "visual-depth",
       "skills": 6,
       "exactFiles": 12,
-      "bundleManifestSha256": "6ba4892e24ad5ad93da278c00338d55e85fb9c5596a6555acb0bf8f4cfd5ef7a",
+      "bundleManifestSha256": "85ef6856efeaeaaa2ce7f4e5306148fd15338974de56b4ba5e88d58974415e53",
       "skillFileHashes": {
         "timed-captions-and-accessible-media-interchange/SKILL.md": "4baeb2d6b7867eba1a646b365cc92978969076884995c8e1882b84d0eb423be5",
         "interactive-webgl-and-shader-delivery/SKILL.md": "5ed217e87fca44e902dd71b1d660bbdd60001c6af5fccd247cf4782be65aec1a",
@@ -513,7 +513,7 @@
       "bundle": "quality-delivery",
       "skills": 18,
       "exactFiles": 40,
-      "bundleManifestSha256": "73577e33760552d30c792d1bf0de292f50b0e51738ba25bb982d1697339cfdf6",
+      "bundleManifestSha256": "d54462d11db69b90a8a770f24e0a8a030bcce595be6e379a56f761a2ec5c0f52",
       "skillFileHashes": {
         "git-worktree-isolation/SKILL.md": "50ba6772c910d2c0ef6594e8658c07a0944ad0289dedfedf83e389f4cbebe1df",
         "synthetic-test-data-provisioning/SKILL.md": "0593b9061ab555196fd78a792e6bef39d3be4ac6aeadf1e245d2676c9d1100e5",

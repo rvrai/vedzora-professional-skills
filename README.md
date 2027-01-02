@@ -39,6 +39,36 @@ python tooling/pack.py --root . install --project /path/to/project --target code
 Add `--apply` only if the selected destination is correct. Existing paths are not
 overwritten. No hidden installation hooks or remote model calls are performed.
 
+## Bring your own model (BYOM)
+
+This is a source-only skill library, not a model provider or inference service.
+The host client chooses and runs the model. Use your existing host account or,
+where your chosen client supports it, select your own approved API provider or
+local model. The library does not collect credentials, run inference or proxy
+requests.
+
+1. Install only the skills you need using the host-specific procedure in
+   [COMPATIBILITY.md](COMPATIBILITY.md).
+2. Configure the model and any required credentials through the host's official
+   account, secure user-level settings or supported local model settings.
+   Never put API keys or tokens into chat prompts, SKILL.md, repository files,
+   shared project settings, generated archives or logs.
+3. Confirm the host's supported models, permissions, privacy and billing terms.
+   Start with a harmless synthetic task and verify skill discovery and output
+   before using sensitive data or relying on the result.
+
+Examples of host configuration are available in the
+[Codex configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference),
+[Claude Code setup guide](https://code.claude.com/docs/en/setup),
+[VS Code/Copilot model providers guide](https://code.visualstudio.com/docs/agent-customization/model-providers),
+and [OpenCode model guide](https://opencode.ai/docs/models).
+
+Model-independent instructions do not mean every model, protocol, runtime,
+host feature, permission or tool is compatible. A host without a suitable
+BYOM option is limited to its documented model choices. Model invocation and
+BYOM interoperability have not been verified for this release; the skills
+do not override host policies or imply free inference.
+
 ## What counts as verified?
 
 Static package validation and deterministic archives are different from native

@@ -347,7 +347,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "17f8e88d78e2802d97a3d6e50f8896209dd57ce537beb6d1fa8ae689706375bc"
+      "sha256": "fdd3e627903914bd2478f9d1c76a9e45ddb726d4e09dc4c2e5f8fcaec320babc"
     },
     {
       "path": "SECURITY.md",
@@ -355,31 +355,35 @@
     },
     {
       "path": "THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "adapters/compatibility.json",
       "sha256": "dca7a9039cd0beeae87c1eedca7c33f991b3fec11bf9974150a3d665879ee7af"
     },
     {
+      "path": "catalog/bundle-readmes.json",
+      "sha256": "0bf5a45e8320b82789649b2813e37a04f837e6fd60b30f5dae5dd33503dc9a8b"
+    },
+    {
       "path": "catalog/bundles.json",
-      "sha256": "1f6484db02ee9b9fe42b48acac8456afe4dff7b09ed8bb8d696fc38c3a8a791d"
+      "sha256": "03abc841cf325a8d4bab8e57bfa1dcb332139ad608d3983c7df9a79ef4be2282"
     },
     {
       "path": "gemini-extension.json",
-      "sha256": "88199e55e92ce88b8af236821353ec2810b52a2d5ee8cf4da886b7826f3d62cd"
+      "sha256": "ce7cb686bc8a774cf2b63e0965820b8578a9d10f6e9aedf71a99c3e9a57357de"
     },
     {
       "path": "plugins/agent-data/.claude-plugin/plugin.json",
-      "sha256": "273734903881f7c647585a013c6920fd3262cd7b430a87527138c3696a227a13"
+      "sha256": "c6084bbc8735cbdc118de45418bf1d15569cd2142b0e423a814d4b86d674f309"
     },
     {
       "path": "plugins/agent-data/.codex-plugin/plugin.json",
-      "sha256": "d67961f04b67001152b0b2f54350d494de3a20a3d08f7d5a8faddc822fb21ff9"
+      "sha256": "21e97be3af5acbc72674754269a22a5c79303364d8dbbb21ee734a74fd920358"
     },
     {
       "path": "plugins/agent-data/.cursor-plugin/plugin.json",
-      "sha256": "273734903881f7c647585a013c6920fd3262cd7b430a87527138c3696a227a13"
+      "sha256": "c6084bbc8735cbdc118de45418bf1d15569cd2142b0e423a814d4b86d674f309"
     },
     {
       "path": "plugins/agent-data/LICENSE",
@@ -390,16 +394,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/agent-data/README.md",
+      "sha256": "3178c827c3c6bf7f9880a3028c9d0f2b8cef5b72a943ad35ea1846ddc0b54ca2"
+    },
+    {
       "path": "plugins/agent-data/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/agent-data/gemini-extension.json",
-      "sha256": "cca0b872a46be7570ee21f7d0a9e5cb0de16282af9e7e7982937f304c1a5b3bf"
+      "sha256": "7b6b0c540b8434a35e94d80b7cf9afe4ffdc71d0d601ae06153e8613b97a05c7"
     },
     {
       "path": "plugins/agent-data/plugin.json",
-      "sha256": "b03019b1df1a35f9932e3095dedc7cdbe4df12e6837e702fe3d3d9b7fcebc9c6"
+      "sha256": "2199f21677b7259f591e1a67f0491a362949ae0c08df32899b3ca3b08d72c4fe"
     },
     {
       "path": "plugins/agent-data/skills/agent-behavior-evaluation/SKILL.md",
@@ -587,15 +595,15 @@
     },
     {
       "path": "plugins/backend-cloud/.claude-plugin/plugin.json",
-      "sha256": "50fd9db2f5cb9982617908947e00d68900c7d8ad39c90b28a0c229a7735a18e3"
+      "sha256": "c0192e61411acbc71f26a7b655b45d19401fa58d755acd0d6d49d30dce690bb8"
     },
     {
       "path": "plugins/backend-cloud/.codex-plugin/plugin.json",
-      "sha256": "d5315bb2ddaa9bd05284d35661f686b2cebebf286a37a5572575461ccb668226"
+      "sha256": "8d2d9e209367505244e918a6ef8d33b856b3e86a1ffc74e0acab139ade531bf3"
     },
     {
       "path": "plugins/backend-cloud/.cursor-plugin/plugin.json",
-      "sha256": "50fd9db2f5cb9982617908947e00d68900c7d8ad39c90b28a0c229a7735a18e3"
+      "sha256": "c0192e61411acbc71f26a7b655b45d19401fa58d755acd0d6d49d30dce690bb8"
     },
     {
       "path": "plugins/backend-cloud/LICENSE",
@@ -606,16 +614,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/backend-cloud/README.md",
+      "sha256": "e92908f7cd67b0be957f6ee70129a57ffca792a42330995f2b77087b8f447bdd"
+    },
+    {
       "path": "plugins/backend-cloud/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/backend-cloud/gemini-extension.json",
-      "sha256": "824d159d1c6297d7030d87e0c22911f34f80490a61077fb2782e795c52b6673c"
+      "sha256": "4912ec462f45b051e6212e551965dc12b00dbd3d9d407a2ede10f69164c98646"
     },
     {
       "path": "plugins/backend-cloud/plugin.json",
-      "sha256": "3dc39d8fbbfaa09c29f3192797467e2190c3e154706c57830d1d37afcf4160fe"
+      "sha256": "a1a690c133d795641c250cef88a71e7c693cadfcc417c981061ef9691b657ad9"
     },
     {
       "path": "plugins/backend-cloud/skills/backup-restore-drill/SKILL.md",
@@ -843,15 +855,15 @@
     },
     {
       "path": "plugins/business-operations/.claude-plugin/plugin.json",
-      "sha256": "4b6638d904d057e94687f9a89dbec67b37d6261a9cb8476e899448b339826957"
+      "sha256": "eb5da3dbb4c410bf1c61f7e5ff3b196212a8534838cccec05c292c66c3a6fb75"
     },
     {
       "path": "plugins/business-operations/.codex-plugin/plugin.json",
-      "sha256": "505c4c1d36afe9a189f4d69458b7bcb83b0dce66ede268d404751e76e4df1877"
+      "sha256": "ed27b4086d139cf90815c082a776c1533a5f9fb829b0597ee29e0a3747e3b2ad"
     },
     {
       "path": "plugins/business-operations/.cursor-plugin/plugin.json",
-      "sha256": "4b6638d904d057e94687f9a89dbec67b37d6261a9cb8476e899448b339826957"
+      "sha256": "eb5da3dbb4c410bf1c61f7e5ff3b196212a8534838cccec05c292c66c3a6fb75"
     },
     {
       "path": "plugins/business-operations/LICENSE",
@@ -862,16 +874,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/business-operations/README.md",
+      "sha256": "06796cbfacb26942c0237134e6d0c55e02e0e9ef52d512de22b4596ad48bc1a9"
+    },
+    {
       "path": "plugins/business-operations/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/business-operations/gemini-extension.json",
-      "sha256": "00f4aed6460ace2433d5563d91491a1e032c6e90d39559166da9b73e1716644f"
+      "sha256": "461e64e0d10d983b35187667aa7c37ee0c023b205749d8f6c7fa369612a98c1b"
     },
     {
       "path": "plugins/business-operations/plugin.json",
-      "sha256": "302dc77ca1f1fc2668413f1bfc6d3169ebffdbaee960c01a28301448c4bcea6b"
+      "sha256": "f4ca293de80184f7a4a86e46a8376ba045a2f6ff63ac4502b9a8e845292976c6"
     },
     {
       "path": "plugins/business-operations/skills/accounting-record-reconciliation/SKILL.md",
@@ -1123,15 +1139,15 @@
     },
     {
       "path": "plugins/code-craft/.claude-plugin/plugin.json",
-      "sha256": "d804e3179431117dae0ad88d88b93918a4cb66ffbada3c589073012d5d158dca"
+      "sha256": "ae161fd09fa4b92d98babafdddf7c0c0c00fba422773068c4dbc22ed4f63ef38"
     },
     {
       "path": "plugins/code-craft/.codex-plugin/plugin.json",
-      "sha256": "c5d0d2f7b855e5490b866ddec5b99615a07fc9b4b5d938d3586497db95de0b3d"
+      "sha256": "19d875f516a833efc41794fd9e74e64568ffd33001a936f5b1912ed8c17b30cb"
     },
     {
       "path": "plugins/code-craft/.cursor-plugin/plugin.json",
-      "sha256": "d804e3179431117dae0ad88d88b93918a4cb66ffbada3c589073012d5d158dca"
+      "sha256": "ae161fd09fa4b92d98babafdddf7c0c0c00fba422773068c4dbc22ed4f63ef38"
     },
     {
       "path": "plugins/code-craft/LICENSE",
@@ -1142,16 +1158,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/code-craft/README.md",
+      "sha256": "cf8b87608835a213cc6051fb5301396d963dd944d327d74a27f4a1af5978b46e"
+    },
+    {
       "path": "plugins/code-craft/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/code-craft/gemini-extension.json",
-      "sha256": "563cfcc702b1a4656e4cf3c9c66e1d18465e10f21791dd3ff773cb1726d7d2c7"
+      "sha256": "0ae437bdd52ca20df27a6e873e22a9266500370a6d6d1ea42688913ac7c93501"
     },
     {
       "path": "plugins/code-craft/plugin.json",
-      "sha256": "9247531f573f4b30fad7a565e24fe691a77f993f252489df132edbe19d449672"
+      "sha256": "e7fae68d4343a57eea29b26a91b3d07fef1613d593044f1d7fcd1cac6d33c77e"
     },
     {
       "path": "plugins/code-craft/skills/atomic-ui-components/SKILL.md",
@@ -1203,15 +1223,15 @@
     },
     {
       "path": "plugins/creative-media/.claude-plugin/plugin.json",
-      "sha256": "2e0b1907e0e484073b856c30080d75f86276396a235b33252432455f9e8eb81d"
+      "sha256": "322d4147375b547738e9d364f202404c45f43e71a723d500617565f3dc3b4dea"
     },
     {
       "path": "plugins/creative-media/.codex-plugin/plugin.json",
-      "sha256": "1ddb4eb9b9993bfdb281547dd4a4865191eca29b6b87ad3ad46526b1d83898d9"
+      "sha256": "f0c96111a4ccae336b8c538a384523fb65de64de5748c4f84f767290c06db08e"
     },
     {
       "path": "plugins/creative-media/.cursor-plugin/plugin.json",
-      "sha256": "2e0b1907e0e484073b856c30080d75f86276396a235b33252432455f9e8eb81d"
+      "sha256": "322d4147375b547738e9d364f202404c45f43e71a723d500617565f3dc3b4dea"
     },
     {
       "path": "plugins/creative-media/LICENSE",
@@ -1222,16 +1242,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/creative-media/README.md",
+      "sha256": "e5da13a22d2dcd709e0e1c124fdffbf8f9ebfea13993edaae9abb7d2a88c8c42"
+    },
+    {
       "path": "plugins/creative-media/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/creative-media/gemini-extension.json",
-      "sha256": "9fd7cdd22bb7c1c74f4168e4c76ca1f1fac9d5422dac47b49e16b50ec5ec29dc"
+      "sha256": "3957d90d8ca6271f86ee64f89d61d66d0653b43e71c373a8b57fc01705fe6d88"
     },
     {
       "path": "plugins/creative-media/plugin.json",
-      "sha256": "c02b3de02f9d310f7a78b6ab6894cab61126e294570cea7aa7ee99f03895c3d2"
+      "sha256": "463fe9f1230adc6bfba740116856a07a175cd3c6bbd81f927ea712f0f0625f2c"
     },
     {
       "path": "plugins/creative-media/skills/2d-character-animation/SKILL.md",
@@ -1403,15 +1427,15 @@
     },
     {
       "path": "plugins/design-engineering/.claude-plugin/plugin.json",
-      "sha256": "1a1a563a2e312f3595a91167f091c0652f943a602df72475b272ff6681b7bf2f"
+      "sha256": "41ab9a1d9f6dd2dadcafed3826cf37f36bb0429be5b98f491f2510865064ec77"
     },
     {
       "path": "plugins/design-engineering/.codex-plugin/plugin.json",
-      "sha256": "d5224c676279df0636e4fbc1bc3314b1a5bdd9a7ca3858dd78698ed75af13997"
+      "sha256": "6e144755157d0cad1ed327e744aced9e6109cf5ec005e53f722571c8d299e840"
     },
     {
       "path": "plugins/design-engineering/.cursor-plugin/plugin.json",
-      "sha256": "1a1a563a2e312f3595a91167f091c0652f943a602df72475b272ff6681b7bf2f"
+      "sha256": "41ab9a1d9f6dd2dadcafed3826cf37f36bb0429be5b98f491f2510865064ec77"
     },
     {
       "path": "plugins/design-engineering/LICENSE",
@@ -1422,16 +1446,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/design-engineering/README.md",
+      "sha256": "f45521fa640c034dfebfd143f4a4914c43466d169c1689b7ad6e65c00686cd79"
+    },
+    {
       "path": "plugins/design-engineering/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/design-engineering/gemini-extension.json",
-      "sha256": "3d229c76ff33f7523e905e9fa5345d296c29b4ccd69d004ba35624efc8996cbc"
+      "sha256": "d1e98142bd41242becbee9e3b38c8fa63cbf9cd677f643bfe0228ec0e1b3ddcd"
     },
     {
       "path": "plugins/design-engineering/plugin.json",
-      "sha256": "8fffd9f50b3158299830f896e34856dc8b7f2e85032c08f86213f592f43fde28"
+      "sha256": "8e6034040bc8ce150597acfe4b241d88f2720b56f85d5d35b5b1f55ecae2090e"
     },
     {
       "path": "plugins/design-engineering/skills/accessible-editorial-content/SKILL.md",
@@ -1559,15 +1587,15 @@
     },
     {
       "path": "plugins/language-framework/.claude-plugin/plugin.json",
-      "sha256": "081485f73ed81e97aaa85c6af4f65dfc08f145dc5d17570dd7b7ffbedcafc530"
+      "sha256": "1429e3f150d17841778d78f15439194154ede4efe62941f3bfe386a9f204b534"
     },
     {
       "path": "plugins/language-framework/.codex-plugin/plugin.json",
-      "sha256": "bbd709b1c1308f36ece5853a0eeaeb6a8edb90ff82e0d89ead4a1b8e50b43abb"
+      "sha256": "e21cb28bef5956d45e1c830380a5319ef5fe30784f72e0d90bd35c0e89e45e19"
     },
     {
       "path": "plugins/language-framework/.cursor-plugin/plugin.json",
-      "sha256": "081485f73ed81e97aaa85c6af4f65dfc08f145dc5d17570dd7b7ffbedcafc530"
+      "sha256": "1429e3f150d17841778d78f15439194154ede4efe62941f3bfe386a9f204b534"
     },
     {
       "path": "plugins/language-framework/LICENSE",
@@ -1578,16 +1606,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/language-framework/README.md",
+      "sha256": "66cc5c31117cb0d23032020cca761a407f00c9fbcb8e6b73ef0df082662ad793"
+    },
+    {
       "path": "plugins/language-framework/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/language-framework/gemini-extension.json",
-      "sha256": "c94b2ca5fcc237e6d758a7b9794fe27454d5dbb075c5a63fc3845d020a1b92e0"
+      "sha256": "1ece1a610b0020a24b878d254ca3076660ac025d922cc789bacdcbe19f113f0f"
     },
     {
       "path": "plugins/language-framework/plugin.json",
-      "sha256": "e0ea09509ac281338ca0d838377148267361bc5b9ae9edf15b622d3b204441ec"
+      "sha256": "cdbd16f811af9d28a43f7c84b2780afd8557cdc7c725c31b77af3ee9ed0efa57"
     },
     {
       "path": "plugins/language-framework/skills/bash-safe-command-arguments/SKILL.md",
@@ -1683,15 +1715,15 @@
     },
     {
       "path": "plugins/platform-engineering/.claude-plugin/plugin.json",
-      "sha256": "b90e732a78b782afba74b8f459a53dd553c9565753a1115aa668ff575180c1b3"
+      "sha256": "9cc4786bd99f1b0f00236c93dda150289ba5373765e1f2a24177ce02cdaa7450"
     },
     {
       "path": "plugins/platform-engineering/.codex-plugin/plugin.json",
-      "sha256": "83c617e767677163136dbfd676fb402402b2852061358991513b127a2bcc9aab"
+      "sha256": "2cd577e811fcd5e953f001b5b1a607f0f6526c4ac77aa9a5d7f3f64c370bcfbc"
     },
     {
       "path": "plugins/platform-engineering/.cursor-plugin/plugin.json",
-      "sha256": "b90e732a78b782afba74b8f459a53dd553c9565753a1115aa668ff575180c1b3"
+      "sha256": "9cc4786bd99f1b0f00236c93dda150289ba5373765e1f2a24177ce02cdaa7450"
     },
     {
       "path": "plugins/platform-engineering/LICENSE",
@@ -1702,16 +1734,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/platform-engineering/README.md",
+      "sha256": "706ab3027c9b0d314a1f42cdcfa3d6a6b797f22e586cc852b924a9671d42ae79"
+    },
+    {
       "path": "plugins/platform-engineering/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/platform-engineering/gemini-extension.json",
-      "sha256": "a09e3895974d8502576f20685981f7ba8c06bf6fbe663b3810aabf3313b7e1e2"
+      "sha256": "4975f074e165e66c5f77dabe7e6542c6b08137a99bb4558a461ab05cd3ad2a54"
     },
     {
       "path": "plugins/platform-engineering/plugin.json",
-      "sha256": "cd962b1d874f3badeb433aa5cc23c6473cf5800346ed2959716fd77f9b25cb48"
+      "sha256": "d9ce472ebf5aefed8f0e398601fbd90ec15c57e14e3a3f05a772e751cfca2d0b"
     },
     {
       "path": "plugins/platform-engineering/skills/android-build-variants-signing/SKILL.md",
@@ -1811,15 +1847,15 @@
     },
     {
       "path": "plugins/product-professional/.claude-plugin/plugin.json",
-      "sha256": "4c8cedb20a5f847069584616c99f232f78e609a509d219820b5783e9653d29b6"
+      "sha256": "54377440e3f10bb5e011354ff291fb067ebec2c56e78ece9c6e407c0d8bf7cbd"
     },
     {
       "path": "plugins/product-professional/.codex-plugin/plugin.json",
-      "sha256": "f492e330eb908fdc39b87a7dcfe26c9f8587ac438a1faa1112636c561aa13701"
+      "sha256": "adc65027d00bab387f204d257310892bbeba6aa030ff145d80500ad988edb381"
     },
     {
       "path": "plugins/product-professional/.cursor-plugin/plugin.json",
-      "sha256": "4c8cedb20a5f847069584616c99f232f78e609a509d219820b5783e9653d29b6"
+      "sha256": "54377440e3f10bb5e011354ff291fb067ebec2c56e78ece9c6e407c0d8bf7cbd"
     },
     {
       "path": "plugins/product-professional/LICENSE",
@@ -1830,16 +1866,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/product-professional/README.md",
+      "sha256": "44e23cb2cf82c427f5a42ef3dc94c1032c16475328b86e8a21c6a206c8385683"
+    },
+    {
       "path": "plugins/product-professional/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/product-professional/gemini-extension.json",
-      "sha256": "cf5b4dd6ec947c122409072b85c359d40a5cbb848d78ec30db404a6c774a3523"
+      "sha256": "999fa23ee24ba613f6e0d002f4693e7bbfe4aff2ae0f5ab65573d592f435c5ce"
     },
     {
       "path": "plugins/product-professional/plugin.json",
-      "sha256": "18c51d0670a137ec198697436cd8b1505c29e67903cb5979c1823bb9e6eb4a80"
+      "sha256": "38f54774f7d3ae046e2e7b2359480809bb1b19a14eb673ea7d5ddad6cfa2dd0f"
     },
     {
       "path": "plugins/product-professional/skills/backlog-prioritization/SKILL.md",
@@ -1931,15 +1971,15 @@
     },
     {
       "path": "plugins/quality-delivery/.claude-plugin/plugin.json",
-      "sha256": "95d253013a857c845dab947e97d224c8c9c1f32054e6d3b54e148b5cec553bf0"
+      "sha256": "248e082ca9082b5902237351d8815be4262a1083cef02007ede4d5ce6c26ceba"
     },
     {
       "path": "plugins/quality-delivery/.codex-plugin/plugin.json",
-      "sha256": "0a05eb812baa5b7aa517bd2d1e75640361043575d0df94fdce3aafcd3d2a74e6"
+      "sha256": "404b3372f781441da0b2682101bf1d0b113bf7026c2754689d05669401fc4c30"
     },
     {
       "path": "plugins/quality-delivery/.cursor-plugin/plugin.json",
-      "sha256": "95d253013a857c845dab947e97d224c8c9c1f32054e6d3b54e148b5cec553bf0"
+      "sha256": "248e082ca9082b5902237351d8815be4262a1083cef02007ede4d5ce6c26ceba"
     },
     {
       "path": "plugins/quality-delivery/LICENSE",
@@ -1950,16 +1990,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/quality-delivery/README.md",
+      "sha256": "a33dcd7db2598e0dad1cb032d383299bd2a1c6ade2674915abbd4e2d0f8191f5"
+    },
+    {
       "path": "plugins/quality-delivery/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/quality-delivery/gemini-extension.json",
-      "sha256": "5ebe2642ffb46c4aea94fb0761b788f4280efee15c087c9a0610315cf0f8772d"
+      "sha256": "1b7766d9480b69d7caf91041c224c2a2592a3ec8391c85917a4a84d00edcf3d8"
     },
     {
       "path": "plugins/quality-delivery/plugin.json",
-      "sha256": "73577e33760552d30c792d1bf0de292f50b0e51738ba25bb982d1697339cfdf6"
+      "sha256": "d54462d11db69b90a8a770f24e0a8a030bcce595be6e379a56f761a2ec5c0f52"
     },
     {
       "path": "plugins/quality-delivery/skills/bounded-parser-fuzz-testing/SKILL.md",
@@ -2123,15 +2167,15 @@
     },
     {
       "path": "plugins/security/.claude-plugin/plugin.json",
-      "sha256": "1bb51be38e9e4eb213237b2b1027545d247388975e6564f582468a36668650b5"
+      "sha256": "83ab6e42050c4759e3b87473f14e67fd79111a25ab511f7ad7c453634d5ffc01"
     },
     {
       "path": "plugins/security/.codex-plugin/plugin.json",
-      "sha256": "52c5023ef94f9b5fd379656b9043ecf84f0238159d369a5cf8005e1c5a5a428c"
+      "sha256": "e27b7aedebeff5ebbdce90809f43a770f19a94212262ff5ede9d5fada06fd561"
     },
     {
       "path": "plugins/security/.cursor-plugin/plugin.json",
-      "sha256": "1bb51be38e9e4eb213237b2b1027545d247388975e6564f582468a36668650b5"
+      "sha256": "83ab6e42050c4759e3b87473f14e67fd79111a25ab511f7ad7c453634d5ffc01"
     },
     {
       "path": "plugins/security/LICENSE",
@@ -2142,16 +2186,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/security/README.md",
+      "sha256": "d01abd225e07d7cc10d8f412fea6587d429c7142cb7f84512933c93408ee9dea"
+    },
+    {
       "path": "plugins/security/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/security/gemini-extension.json",
-      "sha256": "12bba6b657098924d675ef6ac0da5d2baa22947e473fef34268901bf38f8735a"
+      "sha256": "b5cd8dcff30b2b4b33d8a823c03d50b523ab7f7a3314e92f09a9c16b941edcf3"
     },
     {
       "path": "plugins/security/plugin.json",
-      "sha256": "2cfd3f15a2c146f222a625c7e48f23aa2b47afaa6524650a919b96eb3d6712ce"
+      "sha256": "a971862ecd09118a66492cd0e62ca75fa532d551e0af93741c3e9adcae8ae18a"
     },
     {
       "path": "plugins/security/skills/api-authentication/SKILL.md",
@@ -2275,15 +2323,15 @@
     },
     {
       "path": "plugins/visual-depth/.claude-plugin/plugin.json",
-      "sha256": "e63c80fead06229b28474c6966b31b4110fb723632aa58387201ed0b9d876dab"
+      "sha256": "bdb809db142590bb52c189e3f46ef5f8f5de1aa3f96e8cfa4b7fbce683cee35a"
     },
     {
       "path": "plugins/visual-depth/.codex-plugin/plugin.json",
-      "sha256": "5387c401d1f1690d3d10a999ba79ae18b010e2063fd47ca07d2b8838ea49eb79"
+      "sha256": "1f3ccc1de587244d5e7c6cd1bf74f82b5242d6ec0195649cbec48a217384c4dc"
     },
     {
       "path": "plugins/visual-depth/.cursor-plugin/plugin.json",
-      "sha256": "e63c80fead06229b28474c6966b31b4110fb723632aa58387201ed0b9d876dab"
+      "sha256": "bdb809db142590bb52c189e3f46ef5f8f5de1aa3f96e8cfa4b7fbce683cee35a"
     },
     {
       "path": "plugins/visual-depth/LICENSE",
@@ -2294,16 +2342,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/visual-depth/README.md",
+      "sha256": "9cd4736eae5288c2daa88e4e534294025b33ef6e4f6d359c74d6eae5fe45ae76"
+    },
+    {
       "path": "plugins/visual-depth/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/visual-depth/gemini-extension.json",
-      "sha256": "c7b18ee6476d87990580195a37cf19f150969023827ae5b19cb8ee81d6a40480"
+      "sha256": "cd7f3fe066a4074f7411dc8acdb3374e1c0e7bd400d545956ee06e7b59937872"
     },
     {
       "path": "plugins/visual-depth/plugin.json",
-      "sha256": "6ba4892e24ad5ad93da278c00338d55e85fb9c5596a6555acb0bf8f4cfd5ef7a"
+      "sha256": "85ef6856efeaeaaa2ce7f4e5306148fd15338974de56b4ba5e88d58974415e53"
     },
     {
       "path": "plugins/visual-depth/skills/3d-asset-optimization-and-interchange/SKILL.md",
@@ -2355,15 +2407,15 @@
     },
     {
       "path": "plugins/visual-design/.claude-plugin/plugin.json",
-      "sha256": "ce508be4189c9be152dc639b3344f4cd1e82185a68dab2ae8180bb74af321f3c"
+      "sha256": "29fa8620c9aac0f999d7a8dcdcecd16bf053a6e16f220a33d1569c280baa92a9"
     },
     {
       "path": "plugins/visual-design/.codex-plugin/plugin.json",
-      "sha256": "1da2c21e2818f5ad6e525ac0016ae17c9696903e5343a8ffaac74067c4798117"
+      "sha256": "ff82ea7daae812a12643e545b53412fc2235bdb5fbc1b3f05e69135a6212c663"
     },
     {
       "path": "plugins/visual-design/.cursor-plugin/plugin.json",
-      "sha256": "ce508be4189c9be152dc639b3344f4cd1e82185a68dab2ae8180bb74af321f3c"
+      "sha256": "29fa8620c9aac0f999d7a8dcdcecd16bf053a6e16f220a33d1569c280baa92a9"
     },
     {
       "path": "plugins/visual-design/LICENSE",
@@ -2374,16 +2426,20 @@
       "sha256": "4adc3267fd2ee7a6770665af7718200d0072bb07d56bb20ba63440cec0d23b5f"
     },
     {
+      "path": "plugins/visual-design/README.md",
+      "sha256": "94918c246317431ac8eb490617a8cb313f309fd89b2234b1940d63c6bc07c3f7"
+    },
+    {
       "path": "plugins/visual-design/THIRD_PARTY.md",
-      "sha256": "c61779ed53e0f12d3f7801ed88300096b2a5d594b24e814e626db45f2effef8a"
+      "sha256": "c0bd29e9b98a6f74822e3ce8d940484e382a1f20c6975a0387145a8ebaaf055c"
     },
     {
       "path": "plugins/visual-design/gemini-extension.json",
-      "sha256": "51f88c14fc8bef17beedd50002f9ec43805c2a7175e0fb64b8e694c85a5a3d20"
+      "sha256": "681967b0326a6982219c74c9e7ff06b7c2112100e8e876126cb48ef84b75b710"
     },
     {
       "path": "plugins/visual-design/plugin.json",
-      "sha256": "b473ae08447bfec292c2d056c504240a97ac5cad0e809f4b3c3d9a40ceb4fad0"
+      "sha256": "1897c04e505932c2e7838ba65b975e479eefdc048d11cc420162fb946461e353"
     },
     {
       "path": "plugins/visual-design/skills/color-science-and-palette/SKILL.md",
@@ -4291,11 +4347,11 @@
     },
     {
       "path": "verification/codex-native-install.json",
-      "sha256": "b118583981c7b1d098ec1d2f19b759d6f2992d9b927619d6209bd0c01024d26e"
+      "sha256": "6208342a39f85d9d6bbcd35e8086a787c373bbd462b92e0a29d91e20343342c0"
     }
   ],
   "license": "MIT",
   "schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "schema_sha256": "0a4aad95ce337878ad38802ebf0daa3fde76abe3f65400c86bcbb1ec0b3ab883",
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

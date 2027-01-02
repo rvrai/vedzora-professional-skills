@@ -2,7 +2,7 @@
   "bundles": [
     {
       "bundle": "visual-design",
-      "bundleManifestSha256": "b473ae08447bfec292c2d056c504240a97ac5cad0e809f4b3c3d9a40ceb4fad0",
+      "bundleManifestSha256": "1897c04e505932c2e7838ba65b975e479eefdc048d11cc420162fb946461e353",
       "exactFiles": 38,
       "install": "pass",
       "skillFileHashes": {
@@ -49,7 +49,7 @@
     },
     {
       "bundle": "design-engineering",
-      "bundleManifestSha256": "8fffd9f50b3158299830f896e34856dc8b7f2e85032c08f86213f592f43fde28",
+      "bundleManifestSha256": "8e6034040bc8ce150597acfe4b241d88f2720b56f85d5d35b5b1f55ecae2090e",
       "exactFiles": 31,
       "install": "pass",
       "skillFileHashes": {
@@ -89,7 +89,7 @@
     },
     {
       "bundle": "code-craft",
-      "bundleManifestSha256": "9247531f573f4b30fad7a565e24fe691a77f993f252489df132edbe19d449672",
+      "bundleManifestSha256": "e7fae68d4343a57eea29b26a91b3d07fef1613d593044f1d7fcd1cac6d33c77e",
       "exactFiles": 12,
       "install": "pass",
       "skillFileHashes": {
@@ -110,7 +110,7 @@
     },
     {
       "bundle": "security",
-      "bundleManifestSha256": "2cfd3f15a2c146f222a625c7e48f23aa2b47afaa6524650a919b96eb3d6712ce",
+      "bundleManifestSha256": "a971862ecd09118a66492cd0e62ca75fa532d551e0af93741c3e9adcae8ae18a",
       "exactFiles": 30,
       "install": "pass",
       "skillFileHashes": {
@@ -149,7 +149,7 @@
     },
     {
       "bundle": "product-professional",
-      "bundleManifestSha256": "18c51d0670a137ec198697436cd8b1505c29e67903cb5979c1823bb9e6eb4a80",
+      "bundleManifestSha256": "38f54774f7d3ae046e2e7b2359480809bb1b19a14eb673ea7d5ddad6cfa2dd0f",
       "exactFiles": 22,
       "install": "pass",
       "skillFileHashes": {
@@ -180,7 +180,7 @@
     },
     {
       "bundle": "platform-engineering",
-      "bundleManifestSha256": "cd962b1d874f3badeb433aa5cc23c6473cf5800346ed2959716fd77f9b25cb48",
+      "bundleManifestSha256": "d9ce472ebf5aefed8f0e398601fbd90ec15c57e14e3a3f05a772e751cfca2d0b",
       "exactFiles": 24,
       "install": "pass",
       "skillFileHashes": {
@@ -213,7 +213,7 @@
     },
     {
       "bundle": "agent-data",
-      "bundleManifestSha256": "b03019b1df1a35f9932e3095dedc7cdbe4df12e6837e702fe3d3d9b7fcebc9c6",
+      "bundleManifestSha256": "2199f21677b7259f591e1a67f0491a362949ae0c08df32899b3ca3b08d72c4fe",
       "exactFiles": 46,
       "install": "pass",
       "skillFileHashes": {
@@ -268,7 +268,7 @@
     },
     {
       "bundle": "creative-media",
-      "bundleManifestSha256": "c02b3de02f9d310f7a78b6ab6894cab61126e294570cea7aa7ee99f03895c3d2",
+      "bundleManifestSha256": "463fe9f1230adc6bfba740116856a07a175cd3c6bbd81f927ea712f0f0625f2c",
       "exactFiles": 42,
       "install": "pass",
       "skillFileHashes": {
@@ -319,7 +319,7 @@
     },
     {
       "bundle": "business-operations",
-      "bundleManifestSha256": "302dc77ca1f1fc2668413f1bfc6d3169ebffdbaee960c01a28301448c4bcea6b",
+      "bundleManifestSha256": "f4ca293de80184f7a4a86e46a8376ba045a2f6ff63ac4502b9a8e845292976c6",
       "exactFiles": 62,
       "install": "pass",
       "skillFileHashes": {
@@ -390,7 +390,7 @@
     },
     {
       "bundle": "language-framework",
-      "bundleManifestSha256": "e0ea09509ac281338ca0d838377148267361bc5b9ae9edf15b622d3b204441ec",
+      "bundleManifestSha256": "cdbd16f811af9d28a43f7c84b2780afd8557cdc7c725c31b77af3ee9ed0efa57",
       "exactFiles": 23,
       "install": "pass",
       "skillFileHashes": {
@@ -422,7 +422,7 @@
     },
     {
       "bundle": "backend-cloud",
-      "bundleManifestSha256": "3dc39d8fbbfaa09c29f3192797467e2190c3e154706c57830d1d37afcf4160fe",
+      "bundleManifestSha256": "a1a690c133d795641c250cef88a71e7c693cadfcc417c981061ef9691b657ad9",
       "exactFiles": 56,
       "install": "pass",
       "skillFileHashes": {
@@ -487,7 +487,7 @@
     },
     {
       "bundle": "visual-depth",
-      "bundleManifestSha256": "6ba4892e24ad5ad93da278c00338d55e85fb9c5596a6555acb0bf8f4cfd5ef7a",
+      "bundleManifestSha256": "85ef6856efeaeaaa2ce7f4e5306148fd15338974de56b4ba5e88d58974415e53",
       "exactFiles": 12,
       "install": "pass",
       "skillFileHashes": {
@@ -508,7 +508,7 @@
     },
     {
       "bundle": "quality-delivery",
-      "bundleManifestSha256": "73577e33760552d30c792d1bf0de292f50b0e51738ba25bb982d1697339cfdf6",
+      "bundleManifestSha256": "d54462d11db69b90a8a770f24e0a8a030bcce595be6e379a56f761a2ec5c0f52",
       "exactFiles": 40,
       "install": "pass",
       "skillFileHashes": {
@@ -561,6 +561,6 @@
   "modelInvocation": "Not Run",
   "nativeClient": "codex-cli 0.172.0-alpha.2",
   "publicMarketplaceListed": false,
-  "release": "0.2.0",
+  "release": "0.2.1",
   "totalSkills": 246
 }

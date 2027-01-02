@@ -162,6 +162,17 @@ def payload(root):
             st=path.lstat()
             demand(stat.S_ISREG(st.st_mode) and st.st_nlink==1 and st.st_size<=2_000_000,f'unsafe root documentation: {name}')
             bs=path.read_bytes(); demand(not SECRET.search(bs),f'secret-like content blocked in {name}'); f[name]=bs
+    readmes={}
+    readme_path=no_links(root/'catalog/bundle-readmes.json')
+    if readme_path.exists():
+        st=readme_path.lstat()
+        demand(stat.S_ISREG(st.st_mode) and st.st_nlink==1 and st.st_size<=500_000,'unsafe bundle README catalog')
+        readmes=read_json(readme_path)
+        demand(isinstance(readmes,dict) and set(readmes)=={b['id'] for b in cat['bundles']},'bundle README catalog must match bundles')
+        for ident, value in readmes.items():
+            demand(isinstance(value,str) and 40<=len(value.split()) and len(value.encode())<=32000,'invalid bundle README length')
+            demand(not SECRET.search(value.encode()),'secret-like content blocked in bundle README')
+        f['catalog/bundle-readmes.json']=dump(readmes)
     claude=[]; cursor=[]; codex=[]; copilot=[]
     for id,files in skills.items():
         for p,bs in files.items(): f[f'skills/{id}/{p}']=bs
@@ -181,6 +192,7 @@ def payload(root):
         f[f'{base}/.codex-plugin/plugin.json']=dump({**core,'skills':'./skills/','interface':plugin['extensions']['com.openai']['interface']})
         f[base+'/gemini-extension.json']=dump({'name':id,'version':cat['version'],'description':b['description']})
         f[base+'/LICENSE']=lic
+        if id in readmes: f[base+'/README.md']=readmes[id].encode()
         for notice in ('NOTICE','NOTICE.md','THIRD_PARTY.md','THIRD_PARTY_NOTICES.md','ATTRIBUTION.md','PROVENANCE.md'):
             if notice in f: f[f'{base}/{notice}']=f[notice]
         for skill in b['skills']:

@@ -125,6 +125,16 @@ class PackTests(unittest.TestCase):
         p=self.root/'THIRD_PARTY_NOTICES.md';p.write_text('Synthetic attribution')
         _,f=pack.payload(self.root)
         self.assertEqual(f['THIRD_PARTY_NOTICES.md'],f['plugins/audit/THIRD_PARTY_NOTICES.md'])
+    def test_bundle_readme_source_preserved(self):
+        readme = "# Synthetic guidance\n\n" + "Review the structure and evidence. " * 10
+        (self.root/'catalog'/'bundle-readmes.json').write_text(json.dumps({'audit':readme}))
+        _,files=pack.payload(self.root)
+        self.assertEqual(files['plugins/audit/README.md'],readme.encode())
+        self.assertIn('catalog/bundle-readmes.json',files)
+    def test_bundle_readme_invalid(self):
+        for rows in ({'other':'a '*50},{'audit':'too short'},{'audit':'review this data '*40+'-----BEGIN PRIVATE KEY-----'}):
+            (self.root/'catalog'/'bundle-readmes.json').write_text(json.dumps(rows))
+            with self.assertRaises(pack.Error):pack.payload(self.root)
     def test_scoped_native_receipt(self):
         # Synthetic receipt tests conditional report shape, not an actual client run.
         _,f=pack.payload(self.root)

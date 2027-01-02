@@ -14,5 +14,5 @@
   "name": "platform-engineering",
   "repository": "https://github.com/rvrai/vedzora-professional-skills",
   "skills": "./skills/",
-  "version": "0.2.0"
+  "version": "0.2.1"
 }
